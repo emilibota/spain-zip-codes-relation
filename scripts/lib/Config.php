@@ -3,12 +3,12 @@
 class Config
 {
 
-    const URL = "http://www.ine.es/prodyser/callejero/caj_esp/caj_esp_01%d.zip";
+    const URL = "http://www.ine.es/prodyser/callejero/caj_esp/caj_esp_0%d%d.zip";
 
-    const YEAR_START = 2013; //existe desde 2012, pero usa doble compresión. To do.
+    const YEAR_START = 2013; //existe desde 2012, pero usa doble compresión. ToDo.
     const DATA_FOLDER ="data";
     const ARCHIVE_FOLDER = "archive";
-    const SOURCE_FILE = "caj_esp_01%d.zip";
+    const SOURCE_FILE = "caj_esp_0%d%d.zip";
     const DEST_FILE = "codigos_postales_municipios";
     const DEST_HISTORICAL_FILE = "codigos_postales_municipios_historical";
 
@@ -25,8 +25,7 @@ class Config
             ]
         ],
         "author" => [
-            "name" => "Code for Spain",
-            "web" => "http://www.codeforspain.org"
+            "name" => "Iñigo Flores"
         ],
         "keywords" => [ "Codigo Postal"],
 
@@ -67,7 +66,7 @@ class Config
             ],
             [
                 "name" => "ds_codigos_postales_municipios_historical",
-                "title"=> "Histórico de codigos postales por municipio (desde 2012)",
+                "title"=> "Histórico de codigos postales por municipio (desde 2013)",
                 "format"=> "csv",
                 "path"=> "data/codigos_postales_municipios_historical.csv",
                 "schema"=> [
@@ -94,6 +93,12 @@ class Config
                             "type" => "number",
                             "description" => "Año del dato",
                         ],
+                        [
+                            "name" => "month",
+                            "type" => "number",
+                            "description" => "Mes del dato",
+                        ]
+
                     ]
                 ]
             ]

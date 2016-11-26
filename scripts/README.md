@@ -1,6 +1,6 @@
 # Script
 
-Procesa los archivos fuente con los tipos impositivos municipales alojados en `../archive`.
+Procesa los archivos fuente del callejero INE alojado en `../archive`.
 
 Si no los encuentra, los descarga.
 
@@ -25,7 +25,7 @@ Si se invoca sin subcomandos o argumentos, executa:
 
                                 Se puede especificar opcionalmente un subcomando:
                     
-            year YEAR           Descarga únicamente el año YEAR
+            year YEAR MONTH     Descarga únicamente el periodo YEAR MONTH (Month es 1 ó 7)
             all                 Descarga todos los años
             
                        

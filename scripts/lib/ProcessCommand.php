@@ -34,7 +34,7 @@ class ProcessCommand extends ConsoleKit\Command
         $this->executeHistorical($args,$options);
 
         $args[0]='last';
-        $this->executeYear($args,$options);
+        $this->executePeriod($args,$options);
     }
 
 
@@ -48,13 +48,13 @@ class ProcessCommand extends ConsoleKit\Command
         $box = new ConsoleKit\Widgets\Box($this->getConsole(), 'Generando Histórico');
         $box->write();$this->getConsole()->writeln("");
 
-        $file = fopen(BASE_PATH . DS . Config::DATA_FOLDER . DS . Config::DEST_HISTORICAL_FILE . ".csv", 'w+');
+        $dest = fopen(BASE_PATH . DS . Config::DATA_FOLDER . DS . Config::DEST_HISTORICAL_FILE . ".csv", 'w+');
+        $this->writeHeaderToFile($dest,Config::$datapackage['resources']['1']['schema']['fields']);
 
-        $this->writeHeaderToFile($file,Config::$datapackage['resources']['1']['schema']['fields']);
-
-        for ($year = Config::YEAR_START; $year <= date('Y'); $year++) {
-            $this->parseYearToFile($year,$file);
+        foreach (glob(BASE_PATH . DS . Config::ARCHIVE_FOLDER . DS . "*.zip") as $source) {
+            $this->parseSourceToFile($source,$dest);
         }
+
 
     }
 
@@ -66,22 +66,28 @@ class ProcessCommand extends ConsoleKit\Command
      * @opt year año a procesar
      *
      */
-    public function executeYear(array $args, array $options = array()){
+    public function executePeriod(array $args, array $options = array()){
 
         if (empty($args[0])) {
             $this->writeerr("Error: Year missing\n");
             die();
         }
+        if (empty($args[1])) {
+            $args[1] = 'last';
+        }
 
-        $year=($args[0]=='last')?date('Y'):$args[0];
+        $lastMonth = (date('m') >= 7) ? 7 : 1;
+        $year = ($args[0]=='last') ? date('Y') : $args[0];
+        $month = ($args[0]=='last') ? $lastMonth : $args[1];
+        $source = sprintf(Config::SOURCE_FILE, $month, $year);
 
-        $box = new ConsoleKit\Widgets\Box($this->getConsole(), "Generando Año - {$year}");
+        $box = new ConsoleKit\Widgets\Box($this->getConsole(), "Generando - {$year}-{$month}");
         $box->write();$this->getConsole()->writeln("");
 
         $file = fopen(BASE_PATH . DS . Config::DATA_FOLDER . DS . Config::DEST_FILE . ".csv", 'w+');
 
         $this->writeHeaderToFile($file,Config::$datapackage['resources']['0']['schema']['fields']);
-        $this->parseYearToFile($year,$file,false);
+        $this->parseSourceToFile(BASE_PATH . DS . Config::ARCHIVE_FOLDER . DS . $source, $file, false);
     }
 
 
@@ -104,24 +110,30 @@ class ProcessCommand extends ConsoleKit\Command
      * Procesa el archivo fuente del año especificado y lo graba a disco
      *
      * @param int $year año a procesar
+     * @param int $month mes a procesar
      * @param resource $file identificador del archivo
      *
      */
-    private function parseYearToFile($year,$file,$includeYear=true){
+    private function parseSourceToFile($source,$file,$includeYear=true){
 
-        $fileName = BASE_PATH . DS . Config::ARCHIVE_FOLDER . DS . sprintf(Config::SOURCE_FILE, $year);
+        //$fileName = BASE_PATH . DS . Config::ARCHIVE_FOLDER . DS . sprintf(Config::SOURCE_FILE, $year);
+
+        $temp = explode("caj_esp_",basename($source))[1];
+        $month = substr($temp,0,2);
+        $year = substr($temp,2,4);
 
         $zip = new ZipArchive;
-        $zip->open($fileName);
+        $zip->open($source);
+
         for( $i = 0; $i < $zip->numFiles; $i++ ) {
-            if (strstr($zip->statIndex($i)['name'], 'TRAMOS-NAL')) {
+            if (strstr($zip->statIndex($i)['name'], 'TRAM')) {
                 $zippedSourceFileName = $zip->statIndex($i)['name'];
                 break;
             }
         }
 
         if (!isset($zippedSourceFileName)){
-            $this->writeerr("Error: TRAMOS-NAL source not found in {$fileName}\n");
+            $this->writeerr("Error: TRAM* source not found in {$source}\n");
             die();
         }
 
@@ -135,6 +147,7 @@ class ProcessCommand extends ConsoleKit\Command
 
             if ($includeYear) {
                 $output[$codigo_postal][$municipio_id]['year'] = $year;
+                $output[$codigo_postal][$municipio_id]['month'] = $month;
             }
             $i++;
         }
