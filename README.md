@@ -1,182 +1,122 @@
-# ds-codigos-postales-ine-es
+# Spain zip codes
 
-Dataset que proporciona un listado de todos los códigos postales de España asociados a los municipios y unidades poblacionales.
+[Leer en español](README.es.md)
 
-Usa como fuente el Callejero del Censo Electoral (INE).
+Every Spanish zip code linked to its municipality, province, autonomous community (CCAA) and population units, ready to use as JSON or CSV. A Python script exports the exact levels and fields you need.
 
+Source: Spain's National Statistics Institute (INE), from the [electoral roll street directory](https://www.ine.es/prodyser/callejero/) and the [list of municipalities](https://www.ine.es/daco/daco42/codmun/). INE publishes new data twice a year, and this repository updates itself.
 
+## Data
 
-## Codigos Postales y Municipios Asociados
-- Fuente: [Callejero del Censo Electoral (INE)](https://www.ine.es/prodyser/callejero/)
-- URL: `http://www.ine.es/prodyser/callejero/caj_esp/caj_esp_[MM][YYYY].zip` donde `MM` es el mes (01 ó 07) y la cadena `YYYY` es el último año
-- Tipo: Texto de ancho fijo comprimido (.zip)
-- Datos procesados: [/data/codigos_postales_municipios.csv](data/codigos_postales_municipios.csv)
+The files in [data/](data/) are uncompressed, so you can use them straight from GitHub:
 
+    https://raw.githubusercontent.com/emilibota/spain-zip-codes-relation/master/data/spain_municipality_zipcodes.json
 
-### Formato de los datos
+| File | Contents |
+|---|---|
+| `spain_municipality_zipcodes.json` | Zip codes of each municipality: `{"29076": ["29610", "29612"], ...}` |
+| `spain_all_levels_structure.csv` | `ccaa_code`, `province_code`, `municipality_code`, `unit_code`, `zipcode` |
+| `spain_ccaa.csv` | `ccaa_code`, `name`, `iso` |
+| `spain_provinces.csv` | `province_code`, `ccaa_code`, `name`, `iso` |
+| `spain_municipalities.csv` | `municipality_code`, `name` |
+| `spain_units.csv` | `municipality_code`, `unit_code`, `name` (nucleus), `entity` (singular entity) |
 
+Good to know:
 
-Ejemplo en CSV:
+- Codes are text: keep the leading zeros. Excel and pandas drop them by default.
+- A zip code can belong to several municipalities, sometimes in different provinces.
+- `unit_code` is only unique within its municipality, so join on `municipality_code` and `unit_code`.
+- `*Diseminado*` as a unit name means scattered housing outside any nucleus.
+- Codes are published as INE provides them, including its mistakes: `56662` (municipality `45006`) is not a possible zip code.
+- ISO 3166-2 has no province code for Ceuta and Melilla; their autonomous city code is used instead.
 
-|codigo_postal|municipio_id|municipio_nombre|
-|-------------|------------|----------------|
-|29601        |29069       |Marbella        |
-|29602        |29069       |Marbella        |
-|29603        |29069       |Marbella        |
-|29604        |29069       |Marbella        |
-|29610        |29076       |Ojén            |
-|29611        |29061       |Istán           |
-|29612        |29076       |Ojén            |
-|29620        |29067       |Málaga          |
-|29620        |29901       |Torremolinos    |
-|29630        |29025       |Benalmádena     |
-|29631        |29025       |Benalmádena     |
-|29639        |29025       |Benalmádena     |
-|29640        |29054       |Fuengirola      |
-|29649        |29070       |Mijas           |
+## Export
 
+Requires Python 3.11 or later, with no dependencies.
 
+    python scripts/export.py --levels LEVEL,... [--info LEVEL=FIELD,...] [--format json|csv] [--gzip] [-o FILE]
 
-## Codigos Postales y Unidades Poblacionales Asociadas
-- Fuente: [Callejero del Censo Electoral (INE)](https://www.ine.es/prodyser/callejero/)
-- URL: `http://www.ine.es/prodyser/callejero/caj_esp/caj_esp_[MM][YYYY].zip` donde `MM` es el mes (01 ó 07) y la cadena `YYYY` es el último año
-- Tipo: Texto de ancho fijo comprimido (.zip)
-- Datos procesados: [/data/codigos_postales_municipios_entidades.csv](data/codigos_postales_municipios_entidades.csv)
+`--levels` sets the levels, nested in the order given:
 
+| Level | Contents | Fields for `--info` |
+|---|---|---|
+| `ccaa` | Autonomous community | `name`, `iso` |
+| `province` | Province | `name`, `iso` |
+| `municipality` | Municipality | `name` |
+| `zipcode` | Zip code | |
+| `unit` | Population unit (needs `municipality` before it) | `name`, `entity` |
 
-### Formato de los datos
+- `--info` can be repeated, once per level. Without it, the last level is a plain list of codes.
+- `--format` is `json` (default) or `csv`, with one row per combination.
+- `--gzip` compresses the output. Without `-o`, it goes to standard output.
 
+For example:
 
-Ejemplo en CSV:
+    python scripts/export.py --levels ccaa,province,municipality,zipcode \
+        --info ccaa=name,iso --info municipality=name -o output.json
 
-|codigo_postal|municipio_id|municipio_nombre|codigo_unidad_poblacional|entidad_singular_nombre  |nucleo_nombre            |
-|-------------|------------|----------------|-------------------------|-------------------------|-------------------------|
-|29601        |29069       |Marbella        |0009401                  |Marbella                 |Marbella                 |
-|29602        |29069       |Marbella        |0009401                  |Marbella                 |Marbella                 |
-|29602        |29069       |Marbella        |0009404                  |Marbella                 |Monteros (Los)           |
-|29603        |29069       |Marbella        |0009401                  |Marbella                 |Marbella                 |
-|29603        |29069       |Marbella        |0009404                  |Marbella                 |Monteros (Los)           |
-|29603        |29069       |Marbella        |0009405                  |Marbella                 |Ricmar                   |
-|29603        |29069       |Marbella        |0009406                  |Marbella                 |Rio Real                 |
-|29603        |29069       |Marbella        |0010801                  |Nueva Andalucia          |Nueva Andalucia          |
-|29604        |29069       |Marbella        |0009402                  |Marbella                 |Artola                   |
-|29604        |29069       |Marbella        |0009403                  |Marbella                 |Elviria                  |
-|29604        |29069       |Marbella        |0009405                  |Marbella                 |Ricmar                   |
-|29604        |29069       |Marbella        |0009407                  |Marbella                 |Rosario (El)             |
-|29604        |29069       |Marbella        |0009499                  |Marbella                 |*diseminado*             |
-|29610        |29076       |Ojén            |0001701                  |Ojen                     |Ojen                     |
-|29610        |29076       |Ojén            |0001702                  |Ojen                     |Mairena (La)             |
-|29610        |29076       |Ojén            |0001799                  |Ojen                     |*diseminado*             |
-|29611        |29061       |Istán           |0001701                  |Istan                    |Istan                    |
-|29611        |29061       |Istán           |0001702                  |Istan                    |Balcones del Lago        |
-|29611        |29061       |Istán           |0001703                  |Istan                    |Cerros del Lago          |
-|29611        |29061       |Istán           |0001799                  |Istan                    |*diseminado*             |
-|29612        |29076       |Ojén            |0001702                  |Ojen                     |Mairena (La)             |
-|29620        |29067       |Málaga          |0002203                  |Churriana                |Cortijo de Maza-El Olivar|
-|29620        |29067       |Málaga          |0002299                  |Churriana                |*diseminado*             |
-|29620        |29901       |Torremolinos    |0001706                  |Torremolinos             |Torremolinos             |
-|29620        |29901       |Torremolinos    |0001799                  |Torremolinos             |*diseminado*             |
-|29630        |29025       |Benalmádena     |0001701                  |Arroyo de la Miel-Benalma|Arroyo de la Miel-Benalma|
-|29630        |29025       |Benalmádena     |0001702                  |Arroyo de la Miel-Benalma|Torrequebrada            |
-|29630        |29025       |Benalmádena     |0002202                  |Benalmadena              |Capellania (La)          |
-|29630        |29025       |Benalmádena     |0002204                  |Benalmadena              |Perla-Torremuelle (La)   |
-|29631        |29025       |Benalmádena     |0001701                  |Arroyo de la Miel-Benalma|Arroyo de la Miel-Benalma|
-|29639        |29025       |Benalmádena     |0002201                  |Benalmadena              |Benalmadena              |
-|29639        |29025       |Benalmádena     |0002202                  |Benalmadena              |Capellania (La)          |
-|29639        |29025       |Benalmádena     |0002203                  |Benalmadena              |Carvajal                 |
-|29639        |29025       |Benalmádena     |0002204                  |Benalmadena              |Perla-Torremuelle (La)   |
-|29639        |29025       |Benalmádena     |0002205                  |Benalmadena              |Santana                  |
-|29639        |29025       |Benalmádena     |0002206                  |Benalmadena              |Sierrezuela (La)         |
-|29639        |29025       |Benalmádena     |0002299                  |Benalmadena              |*diseminado*             |
-|29640        |29054       |Fuengirola      |0001701                  |Fuengirola               |Fuengirola               |
-|29649        |29070       |Mijas           |0006999                  |Entrerrios               |*diseminado*             |
-|29649        |29070       |Mijas           |0007504                  |Lagunas (Las)            |Mijas Golf               |
-|29649        |29070       |Mijas           |0016701                  |Calahonda-Chaparral      |Cala (La)                |
-|29649        |29070       |Mijas           |0016702                  |Calahonda-Chaparral      |Cerros del Aguila        |
-|29649        |29070       |Mijas           |0016703                  |Calahonda-Chaparral      |Chaparral                |
-|29649        |29070       |Mijas           |0016704                  |Calahonda-Chaparral      |Sitio de Calahonda       |
-|29649        |29070       |Mijas           |0016799                  |Calahonda-Chaparral      |*diseminado*             |
+```json
+[{"code": "01", "name": "Andalucía", "iso": "ES-AN", "children": [
+  {"code": "29", "children": [
+    {"code": "29069", "name": "Marbella", "children": ["29601", "29602"]}]}]}]
+```
 
+    # Zip codes of each municipality, as compressed CSV
+    python scripts/export.py --levels municipality,zipcode --info municipality=name --format csv --gzip -o zipcodes.csv.gz
 
+    # Municipalities of each zip code
+    python scripts/export.py --levels zipcode,municipality --info municipality=name
 
+    # Population units in each zip code
+    python scripts/export.py --levels municipality,zipcode,unit --info unit=name
 
-## Codigos Postales y Municipios Asociados (Histórico)
-- Fuente: [Callejero del Censo Electoral (INE)](https://www.ine.es/prodyser/callejero/)
-- URL: `http://www.ine.es/prodyser/callejero/caj_esp/caj_esp_[MM][YYYY].zip` donde `MM` es el mes (01 ó 07) y la cadena `YYYY` es el año, (desde 2013 hasta la actualidad))
-- Tipo: Texto de ancho fijo comprimido (.zip)
-- Datos procesados: [/data/codigos_postales_municipiosid_historical.csv](data/codigos_postales_municipiosid_historical.csv)
+## Update
 
-En este caso no se incluye el nombre del municipio. 
+The [update-data.yml](.github/workflows/update-data.yml) workflow checks INE every Monday and commits the new data, if any. You can also start it from the Actions tab, or run the script yourself:
 
-### Formato de los datos
+    python scripts/update.py [--force]
 
+It finds the latest period published by INE. If it is new, or INE has reissued it, the script rewrites `data/` (except `spain_ccaa.csv` and `spain_provinces.csv`, which are fixed), adds the changes to `CHANGELOG.csv` and updates `datapackage.json`. Otherwise it changes nothing. It never commits.
 
-Ejemplo en CSV:
+`--force` updates even if there is nothing new. On failure it exits with a non-zero code and leaves the files as they were. If the machine is cut off in the middle of an update, run `git checkout -- data CHANGELOG.csv datapackage.json` and try again.
 
-|codigo_postal|municipio_id|year        |month|
-|-------------|------------|------------|-----|
-|29610        |29076       |2013        |01   |
-|29620        |29076       |2013        |01   |
-|29610        |29076       |2013        |07   |
-|29612        |29076       |2013        |07   |
+## Changelog
 
+[CHANGELOG.csv](CHANGELOG.csv) has one row per change, so other processes can update their own records. New periods are added at the end. Apply the rows in order: records are created before anything that depends on them, and deleted after it.
 
-En el ejemplo se aprecia como en julio de 2013 desaparece el código postal 29620 y aparece el código postal 29612 para el municipio 29076.
+| Column | Contents |
+|---|---|
+| `period`, `date` | INE period and date of the update |
+| `action` | `create`, `update` or `delete` |
+| `record` | What kind of record changed (next table) |
+| `zipcode`, `municipality_code`, `unit_code` | Key of the record |
+| `name`, `entity` | New values (for `delete`, the last known ones) |
+| `previous_name`, `previous_entity` | Previous values, only for `update` |
 
+| `record` | Key | Values |
+|---|---|---|
+| `municipality` | `municipality_code` | `name` |
+| `unit` | `municipality_code`, `unit_code` | `name`, `entity` |
+| `zipcode_municipality` | `zipcode`, `municipality_code` | |
+| `zipcode_unit` | `zipcode`, `municipality_code`, `unit_code` | |
 
-## Codigos Postales y Unidades Poblacionales Asociadas
-- Fuente: [Callejero del Censo Electoral (INE)](https://www.ine.es/prodyser/callejero/)
-- URL: `http://www.ine.es/prodyser/callejero/caj_esp/caj_esp_[MM][YYYY].zip` donde `MM` es el mes (01 ó 07) y la cadena `YYYY` es el año, (desde 2013 hasta la actualidad))
-- Tipo: Texto de ancho fijo comprimido (.zip)
-- Datos procesados: [/data/codigos_postales_municipiosid_entidades_historical.csv](data/codigos_postales_municipiosid_entidades_historical.csv)
+Columns that do not apply to a record are empty. INE can reissue a period, so the same `period` may appear with several dates.
 
-En este caso no se incluye el nombre del municipio. 
+## Matching other INE datasets
 
-### Formato de los datos
+`unit_code` has 7 digits, while other INE datasets, such as [population by population unit](https://www.ine.es/nomen2/index.do), use 6. The extra one is a check digit. The structure is `CCSSDNN`: `CC` collective entity, `SS` singular entity, `D` check digit and `NN` nucleus (99 is scattered housing). Remove the fifth digit to get the 6-digit code.
 
+## Tests
 
-Ejemplo en CSV:
+    python -m unittest discover -s scripts
 
-|codigo_postal|municipio_id|codigo_unidad_poblacional|entidad_singular_nombre|nucleo_nombre|year|month|
-|-------------|------------|-------------------------|-----------------------|-------------|----|-----|
-|29610        |29076       |0001701                  |Ojen                   |Ojen         |2013|01   |
-|29610        |29076       |0001799                  |Ojen                   |*diseminado* |2013|01   |
-|29620        |29076       |0001799                  |Ojen                   |*diseminado* |2013|01   |
-|29610        |29076       |0001701                  |Ojen                   |Ojen         |2013|07   |
-|29610        |29076       |0001702                  |Ojen                   |Mairena (La) |2013|07   |
-|29610        |29076       |0001799                  |Ojen                   |*diseminado* |2013|07   |
-|29612        |29076       |0001702                  |Ojen                   |Mairena (La) |2013|07   |
+## License and credits
 
-Siguiendo el ejemplo anterior, se aprecia como en Julio de 2013 aparece una nueva unidad poblacional (La Mairena), a la que se le asigna los códigos postales 29610 y 29612.
+Free to use, also commercially:
 
+- **Code:** [MIT](LICENSE).
+- **Data:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), under [INE's terms](https://www.ine.es/dyngs/AYU/index.htm?cid=125). If you reuse it, credit INE: "Elaboración propia con datos extraídos del sitio web del INE: www.ine.es". INE does not take part in or endorse this project. The date of INE's source file is under `ine_source` in [datapackage.json](datapackage.json).
 
-## Script
+By Emili Bota, based on the original dataset by Iñigo Flores and its contributors.
 
-El script se puede encontrar en [/scripts/](/scripts/).
-
-
-## Merge con ds-organizacion-administrativa
-
-Para aquellos conjuntos de datos que no incluan el nombre del municipio asociado al codigo INE, este se puede obtener 
-haciendo un merge con `ds-organizacion-administrativa/ds-oa-municipios` mediante `csvjoin`. 
-
-Un ejemplo:
-
-    $ curl https://raw.githubusercontent.com/codeforspain/ds-organizacion-administrativa/master/data/municipios.csv \
-        | csvcut -c 'municipio_id,nombre' \
-        | csvjoin --snifflimit 0 -I -c "municipio_id" ../data/codigos_postales_municipiosid_entidades.csv - \
-        | csvcut -c "codigo_postal,municipio_id,nombre,codigo_unidad_poblacional,entidad_singular_nombre,nucleo_nombre" \
-        > ../data/codigos_postales_municipios_entidades.csv
-
-
-## Compatibilidad del Código de Unidad Poblacional con otros datasets del INE
-
-Este dataset incorpora un Código de Unidad Poblacional (CUN) que consta de 7 digitos, mientras que otros conjuntos de datos del INE, como el de [Población del Padrón Continuo por Unidad Poblacional](https://www.ine.es/nomen2/index.do) están referenciados a un CUN de tan solo 6 digitos. 
-
-El problema viene de que el INE añade un dígito de control. Esto está explicado en el [diseño de registro](https://www.ine.es/ss/Satellite?blobcol=urldata&blobheader=application%2Fmsword&blobheadername1=Content-Disposition&blobheadervalue1=attachment%3B+filename%3Ddisenocallejero.doc&blobkey=urldata&blobtable=MungoBlobs&blobwhere=817%2F26%2Fdisenocallejero%2C1.doc&ssbinary=true):
-
-> _1. El campo CUN será cumplimentado por el INE, que remitirá periódicamente a los Ayuntamientos la codificación asignada.
-> Este campo presenta la estructura CCSSDNN, donde CC= Código de entidad colectiva, SS= Código de entidad singular, D= Dígito de control obtenido por el método ABC a partir del conjunto formado por CC y SS y NN= Código de núcleo (Si = 99, es DISEMINADO)._
-
-Por lo tanto, si se elimina el 5º dígito, quedará un CUN de 6 dígitos con el que se deberían poder establecer asociaciones.
-
+If this saves you some time, please [buy me a coffee](https://buymeacoffee.com/emilibota)! ☕
