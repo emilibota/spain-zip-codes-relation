@@ -2,9 +2,9 @@
 
 [Read in English](README.md)
 
-Todos los códigos postales de España con su municipio, provincia, comunidad autónoma (CCAA) y unidades poblacionales, listos para usar en JSON o CSV. Un script de Python exporta los niveles y campos que se necesiten.
+Todos los códigos postales de España con su municipio, provincia, comunidad autónoma (CCAA) y unidades poblacionales, listos para usar en JSON o CSV. Un script de Python exporta los niveles, campos y zonas que se necesiten, también en GeoJSON con sus formas.
 
-Fuente: Instituto Nacional de Estadística (INE), a partir del [Callejero del Censo Electoral](https://www.ine.es/prodyser/callejero/) y la [relación de municipios](https://www.ine.es/daco/daco42/codmun/). El INE publica datos nuevos dos veces al año, y este repositorio se actualiza solo.
+Fuente: Instituto Nacional de Estadística (INE), a partir del [Callejero del Censo Electoral](https://www.ine.es/prodyser/callejero/) y la [relación de municipios](https://www.ine.es/daco/daco42/codmun/), completado con códigos postales de [GeoNames](https://www.geonames.org). El INE publica datos nuevos dos veces al año, y este repositorio se actualiza solo.
 
 ## Datos
 
@@ -15,7 +15,7 @@ Los archivos de [data/](data/) están sin comprimir, para poder usarlos directam
 | Archivo | Contenido |
 |---|---|
 | `spain_municipality_zipcodes.json` | Códigos postales de cada municipio: `{"29076": ["29610", "29612"], ...}` |
-| `spain_all_levels_structure.csv` | `ccaa_code`, `province_code`, `municipality_code`, `unit_code`, `zipcode` |
+| `spain_all_levels_structure.csv` | `ccaa_code`, `province_code`, `municipality_code`, `unit_code`, `zipcode`, `source` (`ine` o `geonames`) |
 | `spain_ccaa.csv` | `ccaa_code`, `name`, `iso` |
 | `spain_provinces.csv` | `province_code`, `ccaa_code`, `name`, `iso` |
 | `spain_municipalities.csv` | `municipality_code`, `name` |
@@ -26,6 +26,8 @@ A tener en cuenta:
 
 - Los códigos son texto: hay que conservar los ceros iniciales. Excel y pandas los eliminan por defecto.
 - Un código postal puede pertenecer a varios municipios, a veces de provincias distintas.
+- El INE solo tiene los códigos postales de las direcciones del censo electoral. Unos 420 más vienen de GeoNames, marcados como `geonames` en `source`. No tienen `unit_code`, y su municipio se deduce a partir de códigos, nombres y coordenadas, así que puede ser erróneo. Algunos pueden ser códigos ya en desuso.
+- Cuando no se ha podido deducir el municipio de un código de GeoNames (unos 60), `municipality_code` está vacío en `spain_all_levels_structure.csv`, y el código no aparece en `spain_municipality_zipcodes.json`.
 - `unit_code` solo es único dentro de su municipio, así que hay que cruzar por `municipality_code` y `unit_code`.
 - `*Diseminado*` como nombre de unidad indica viviendas dispersas fuera de cualquier núcleo.
 - Los códigos se publican tal como los da el INE, errores incluidos: `56662` (municipio `45006`) no es un código postal posible.
@@ -35,7 +37,7 @@ A tener en cuenta:
 
 Requiere Python 3.11 o superior, sin dependencias.
 
-    python scripts/export.py --levels NIVEL,... [--info NIVEL=CAMPO,...] [--format json|csv] [--gzip] [--data CARPETA] [-o ARCHIVO]
+    python scripts/export.py --levels NIVEL,... [--info NIVEL=CAMPO,...] [--format json|csv|geojson] [--filter NIVEL=VALOR,...] [--only-ine] [--gzip] [--data CARPETA] [-o ARCHIVO]
 
 `--levels` define los niveles, anidados en el orden indicado:
 
@@ -48,7 +50,9 @@ Requiere Python 3.11 o superior, sin dependencias.
 | `unit` | Unidad poblacional (requiere `municipality` antes) | `name`, `entity` |
 
 - `--info` se puede repetir, una vez por nivel. Sin él, el último nivel es una simple lista de códigos.
-- `--format` es `json` (por defecto) o `csv`, con una fila por combinación.
+- `--format` es `json` (por defecto), `csv`, con una fila por combinación, o `geojson` (ver [Formas](#formas)).
+- `--filter` deja solo algunos códigos o nombres, sin distinguir mayúsculas ni acentos. Varios valores de un nivel, separados por comas o repitiendo la opción, se suman; los filtros de niveles distintos deben cumplirse todos. El nivel no tiene por qué estar en `--levels`.
+- `--only-ine` excluye los códigos postales que vienen de GeoNames. Por defecto se incluyen, salvo por debajo de un `unit` o `municipality` que no tengan.
 - `--gzip` comprime la salida. Sin `-o`, se escribe en la salida estándar.
 
 Por ejemplo:
@@ -68,8 +72,28 @@ Por ejemplo:
     # Municipios de cada código postal
     python scripts/export.py --levels zipcode,municipality --info municipality=name
 
+    # Códigos postales de dos provincias
+    python scripts/export.py --levels zipcode --filter province=28,Barcelona
+
+    # Mapa de los códigos postales de un municipio (ver Formas)
+    python scripts/export.py --levels zipcode --filter municipality="Boadilla del Monte" --format geojson -o boadilla.geojson
+
     # Unidades poblacionales de cada código postal
     python scripts/export.py --levels municipality,zipcode,unit --info unit=name
+
+## Formas
+
+Las formas no están en este repositorio. Para exportar en GeoJSON, genéralas una vez (menos de un minuto; necesita [Node.js](https://nodejs.org)):
+
+    python scripts/build_shapes.py
+
+Se guardan en `data/shapes/`, que git ignora. Vuelve a ejecutarlo para renovarlas, por ejemplo una vez al año.
+
+Después, `--format geojson` escribe un único archivo con las formas del último nivel de `--levels`: `ccaa`, `province`, `municipality` o `zipcode` (las unidades no tienen). Cada elemento es una combinación de los niveles, con sus códigos y `--info` como propiedades. Con `municipality,zipcode`, un código postal compartido por dos municipios aparece dos veces, ambas con su forma completa; usa solo `zipcode` para obtener cada uno una vez.
+
+- Los límites de municipios, provincias y CCAA son del Instituto Geográfico Nacional (IGN), simplificados para mapas de una ciudad o más grandes.
+- Las formas de los códigos postales son **estimaciones** hechas a partir de direcciones oficiales por el proyecto [Códigos postales de España](https://dieghernan.github.io/codigospostales/). Correos, propietaria de las oficiales, no las publica gratis. Unos 375 códigos postales no tienen forma: se incluyen con geometría nula.
+- Las formas son siempre las actuales, aunque exportes un periodo anterior.
 
 ## Actualizar
 
@@ -83,7 +107,7 @@ Busca el último periodo publicado por el INE. Si es nuevo, o el INE lo ha vuelt
 
 ## Registro de cambios
 
-[data/changelog/](data/changelog/) tiene un CSV por año, desde 2012 (que empieza con los cambios de julio), con una fila por cambio. Los periodos nuevos se añaden al final del archivo de su año.
+[data/changelog/](data/changelog/) tiene un CSV por año, desde 2012 (que empieza con los cambios de julio), con una fila por cambio en los datos del INE. Los códigos postales de GeoNames no se registran. Los periodos nuevos se añaden al final del archivo de su año.
 
 - **Para mantener tus registros al día,** aplica las filas nuevas en orden: cada registro se crea antes que lo que depende de él, y se borra después.
 - **Para reconstruir un periodo anterior,** usa `rebuild.py` (sección siguiente). Para hacerlo con tus propias herramientas, parte de los archivos actuales de `data/` y deshaz las filas de la más nueva a la más antigua: un `create` borrando el registro, un `delete` añadiéndolo de nuevo con sus valores, y un `update` restaurando los valores `previous_`.
@@ -112,7 +136,7 @@ No todos los cambios ocurrieron sobre el terreno. El INE ha cambiado muchas unid
 
     python scripts/rebuild.py 2015-07 -o data-2015-07
 
-Escribe los mismos archivos que `data/`, tal como eran en ese periodo, en una carpeta nueva. Vale cualquier periodo desde `2012-01` (mes `01` o `07`). Para exportar a partir de ella, añade `--data`:
+Escribe los mismos archivos que `data/`, tal como eran en ese periodo, en una carpeta nueva y solo con datos del INE. Vale cualquier periodo desde `2012-01` (mes `01` o `07`). Para exportar a partir de ella, añade `--data`:
 
     python scripts/export.py --data data-2015-07 --levels municipality,zipcode
 
@@ -129,7 +153,7 @@ Escribe los mismos archivos que `data/`, tal como eran en ese periodo, en una ca
 De uso libre, también comercial:
 
 - **Código:** [MIT](LICENSE).
-- **Datos:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), según las [condiciones del INE](https://www.ine.es/dyngs/AYU/index.htm?cid=125). Si los reutilizas, cita al INE: "Elaboración propia con datos extraídos del sitio web del INE: www.ine.es". El INE no participa en este proyecto ni lo respalda. La fecha del archivo original del INE está en `ine_source`, dentro de [datapackage.json](datapackage.json).
+- **Datos:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), según las [condiciones del INE](https://www.ine.es/dyngs/AYU/index.htm?cid=125). Si los reutilizas, cita al INE: "Elaboración propia con datos extraídos del sitio web del INE: www.ine.es". Los códigos postales marcados como `geonames` son de [GeoNames](https://www.geonames.org), también CC BY 4.0: cítalo si los usas. Si compartes las formas, cita también sus fuentes: derivan de datos del IGN ("Obra derivada de Líneas Límite Municipales CC-BY 4.0 ign.es") y de [Códigos postales de España](https://doi.org/10.5281/zenodo.23698418), de Diego Hernangómez, ambos CC BY 4.0. El INE no participa en este proyecto ni lo respalda. La fecha del archivo original del INE está en `ine_source`, dentro de [datapackage.json](datapackage.json).
 
 Por Emili Bota, a partir del dataset original de Iñigo Flores y sus colaboradores.
 

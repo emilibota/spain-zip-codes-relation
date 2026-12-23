@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh data/, including its changelog, and datapackage.json from INE. Meant for cron."""
+"""Refresh data/, including its changelog, and datapackage.json from INE and GeoNames. Meant for cron."""
 import argparse
 import csv
 import datetime
@@ -17,6 +17,7 @@ import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import geonames
 from export import INFO, STRUCTURE, read_csv, read_info
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,7 +27,7 @@ TIMEOUT = 60
 MIN_MUNICIPALITIES = 8000  # Spain has about 8,130; fewer means a truncated or changed source
 MAX_MISSING_NAMES = 50  # a few new municipalities may lack a name; more means INE's names file is broken
 
-STRUCTURE_COLUMNS = ["ccaa_code", "province_code", "municipality_code", "unit_code", "zipcode"]
+STRUCTURE_COLUMNS = ["ccaa_code", "province_code", "municipality_code", "unit_code", "zipcode", "source"]
 CHANGELOG_RECORDS = {  # record: (key columns, value columns)
     "municipality": INFO["municipality"][1:],
     "unit": INFO["unit"][1:],
@@ -131,9 +132,10 @@ def make_tables(units, names):
 
 
 def read_tables(data):
-    """The same as make_tables, from the current files."""
+    """The same as make_tables, from the current files. Only INE's data: the changelog does not track the rest."""
     municipalities, units = read_info(data, "municipality"), read_info(data, "unit")
-    links = [(r["zipcode"], r["municipality_code"], r["unit_code"]) for r in read_csv(data / STRUCTURE)]
+    links = [(r["zipcode"], r["municipality_code"], r["unit_code"]) for r in read_csv(data / STRUCTURE)
+             if r["source"] == "ine"]
     return make_tables({link: (units[link[1:]]["name"], units[link[1:]]["entity"]) for link in links},
                        {code: r["name"] for (code,), r in municipalities.items()})
 
@@ -163,13 +165,18 @@ def to_csv(columns, rows):
     return out.getvalue().encode()
 
 
-def make_files(tables, ccaa_by_province):
-    """{file name: content} for data/."""
+def make_files(tables, ccaa_by_province, extra=()):
+    """{file name: content} for data/. extra: (zipcode, municipality or "") pairs from GeoNames."""
     zipcodes = {}
-    for zipcode, mun in sorted(tables["zipcode_municipality"]):
-        zipcodes.setdefault(mun, []).append(zipcode)
-    structure = sorted((ccaa_by_province[mun[:2]], mun[:2], mun, unit, zipcode)
-                       for zipcode, mun, unit in tables["zipcode_unit"])
+    for zipcode, mun in sorted([*tables["zipcode_municipality"], *extra]):
+        if mun:
+            zipcodes.setdefault(mun, []).append(zipcode)
+    structure = [(ccaa_by_province[mun[:2]], mun[:2], mun, unit, zipcode, "ine")
+                 for zipcode, mun, unit in tables["zipcode_unit"]]
+    for zipcode, mun in extra:
+        province = (mun or zipcode)[:2]
+        structure.append((ccaa_by_province[province], province, mun, "", zipcode, "geonames"))
+    structure.sort()
     files = {
         # one municipality per line keeps git diffs readable
         "spain_municipality_zipcodes.json": (
@@ -227,12 +234,14 @@ def update(root, force=False):
     print(f"Updating to {candidate}")
     year, month = candidate.split("-")
     with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor() as pool:
-        zip_path, names_path = Path(tmp, "callejero.zip"), Path(tmp, "names.xlsx")
+        zip_path, names_path, geonames_path = (Path(tmp, n) for n in ("callejero.zip", "names.xlsx", "geonames.zip"))
         downloads = [pool.submit(download, ZIP_URL.format(year=year, month=month), zip_path),
-                     pool.submit(download_names, int(year), names_path)]
+                     pool.submit(download_names, int(year), names_path),
+                     pool.submit(download, geonames.URL, geonames_path)]
         for d in downloads:
             d.result()
         units, names = read_zip(zip_path), read_names(names_path)
+        extra = geonames.extra_zipcodes(geonames_path, units, names)
 
     municipalities = {mun for _, mun, _ in units}
     if len(municipalities) < MIN_MUNICIPALITIES:
@@ -265,12 +274,13 @@ def update(root, force=False):
     package["ine_source"] = {"period": candidate, "last_modified": modified}
 
     ccaa_by_province = {code: r["ccaa_code"] for (code,), r in read_info(data, "province").items()}
-    contents = {data / name: content for name, content in make_files(tables, ccaa_by_province).items()}
+    contents = {data / name: content for name, content in make_files(tables, ccaa_by_province, extra).items()}
     contents[changelog] = (changelog.read_bytes() if changelog.exists() else b"") + log.getvalue().encode()
     # last: an interrupted run keeps the old period here and is retried
     contents[package_path] = (json.dumps(package, ensure_ascii=False, indent=4) + "\n").encode()
     replace_files(contents)
-    print(f"Done: {len(municipalities)} municipalities, {len(units)} rows, {len(changes)} changes")
+    print(f"Done: {len(municipalities)} municipalities, {len(units)} rows, {len(changes)} changes, "
+          f"{len({z for z, _ in extra})} zip codes from GeoNames ({sum(not m for _, m in extra)} without municipality)")
 
 
 def main():

@@ -1,6 +1,6 @@
 {
     "name": "spain-zip-codes-relation",
-    "title": "Spain zip codes (INE)",
+    "title": "Spain zip codes (INE and GeoNames)",
     "licenses": [
         {
             "name": "CC-BY-4.0",
@@ -32,6 +32,10 @@
         {
             "title": "INE list of municipalities",
             "web": "https://www.ine.es/daco/daco42/codmun/"
+        },
+        {
+            "title": "GeoNames postal codes",
+            "web": "https://download.geonames.org/export/zip/"
         }
     ],
     "resources": [
@@ -86,6 +90,17 @@
                         "description": "Zip code",
                         "constraints": {
                             "pattern": "[0-9]{5}"
+                        }
+                    },
+                    {
+                        "name": "source",
+                        "type": "string",
+                        "description": "Where the zip code comes from",
+                        "constraints": {
+                            "enum": [
+                                "ine",
+                                "geonames"
+                            ]
                         }
                     }
                 ]
@@ -216,10 +231,10 @@
         }
     ],
     "last_updated": "2026-12-23",
-    "version": "2.0.0",
+    "version": "2.2.0",
     "ine_source": {
         "period": "2026-07",
         "last_modified": "Fri, 14 Aug 2026 13:46:24 GMT"
     },
-    "description": "Spanish zip codes linked to municipalities, provinces, autonomous communities and population units, from INE"
+    "description": "Spanish zip codes linked to municipalities, provinces, autonomous communities and population units, from INE and completed with GeoNames"
 }
