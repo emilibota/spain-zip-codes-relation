@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh data/, CHANGELOG.csv and datapackage.json from INE. Meant for cron."""
+"""Refresh data/, including its changelog, and datapackage.json from INE. Meant for cron."""
 import argparse
 import csv
 import datetime
@@ -111,12 +111,13 @@ def read_names(path):
         strings = ["".join(t.text or "" for t in si.iter(ns + "t"))
                    for si in ET.fromstring(z.read("xl/sharedStrings.xml"))]
         sheet = ET.fromstring(z.read("xl/worksheets/sheet1.xml"))
-    rows = [[strings[int(c.findtext(ns + "v"))] if c.get("t") == "s" else c.findtext(ns + "v") for c in row]
+    # stripped: some years the header is "NOMBRE " with a trailing space
+    rows = [[(strings[int(c.findtext(ns + "v"))] if c.get("t") == "s" else c.findtext(ns + "v") or "").strip() for c in row]
             for row in sheet.iter(ns + "row")]
     header = ["CODAUTO", "CPRO", "CMUN", "DC", "NOMBRE"]
     if header not in rows:
         raise ValueError("INE municipality dictionary has changed format")
-    return {r[1] + r[2]: r[4].strip() for r in rows[rows.index(header) + 1:] if len(r) == 5 and r[4]}
+    return {r[1] + r[2]: r[4] for r in rows[rows.index(header) + 1:] if len(r) == 5 and r[4]}
 
 
 def make_tables(units, names):
@@ -250,7 +251,8 @@ def update(root, force=False):
         names = {mun: name for (mun,), (name,) in current["municipality"].items()} | names
     tables = make_tables(units, names)
     changes = changelog_rows(current, tables, candidate, today) if current else []
-    changelog = root / "CHANGELOG.csv"
+    changelog = data / "changelog" / f"{year}.csv"
+    changelog.parent.mkdir(exist_ok=True)
     log = io.StringIO()
     writer = csv.DictWriter(log, CHANGELOG_COLUMNS, lineterminator="\n")
     if not changelog.exists():

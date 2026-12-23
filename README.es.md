@@ -20,6 +20,7 @@ Los archivos de [data/](data/) están sin comprimir, para poder usarlos directam
 | `spain_provinces.csv` | `province_code`, `ccaa_code`, `name`, `iso` |
 | `spain_municipalities.csv` | `municipality_code`, `name` |
 | `spain_units.csv` | `municipality_code`, `unit_code`, `name` (núcleo), `entity` (entidad singular) |
+| `changelog/AAAA.csv` | Todos los cambios desde enero de 2012, un archivo por año ([formato](#registro-de-cambios)) |
 
 A tener en cuenta:
 
@@ -34,7 +35,7 @@ A tener en cuenta:
 
 Requiere Python 3.11 o superior, sin dependencias.
 
-    python scripts/export.py --levels NIVEL,... [--info NIVEL=CAMPO,...] [--format json|csv] [--gzip] [-o ARCHIVO]
+    python scripts/export.py --levels NIVEL,... [--info NIVEL=CAMPO,...] [--format json|csv] [--gzip] [--data CARPETA] [-o ARCHIVO]
 
 `--levels` define los niveles, anidados en el orden indicado:
 
@@ -76,17 +77,20 @@ El workflow [update-data.yml](.github/workflows/update-data.yml) consulta el INE
 
     python scripts/update.py [--force]
 
-Busca el último periodo publicado por el INE. Si es nuevo, o el INE lo ha vuelto a publicar, reescribe `data/` (salvo `spain_ccaa.csv` y `spain_provinces.csv`, que son fijos), añade los cambios a `CHANGELOG.csv` y actualiza `datapackage.json`. Si no, no cambia nada. Nunca hace commit.
+Busca el último periodo publicado por el INE. Si es nuevo, o el INE lo ha vuelto a publicar, reescribe `data/` (salvo `spain_ccaa.csv` y `spain_provinces.csv`, que son fijos), añade los cambios a `data/changelog/` y actualiza `datapackage.json`. Si no, no cambia nada. Nunca hace commit.
 
-`--force` actualiza aunque no haya novedades. Si falla, termina con un código distinto de cero y deja los archivos como estaban. Si la máquina se apaga en mitad de una actualización, ejecuta `git checkout -- data CHANGELOG.csv datapackage.json` y vuelve a intentarlo.
+`--force` actualiza aunque no haya novedades. Si falla, termina con un código distinto de cero y deja los archivos como estaban. Si la máquina se apaga en mitad de una actualización, ejecuta `git checkout -- data datapackage.json` y vuelve a intentarlo.
 
 ## Registro de cambios
 
-[CHANGELOG.csv](CHANGELOG.csv) tiene una fila por cambio, para que otros procesos puedan actualizar sus registros. Los periodos nuevos se añaden al final. Las filas se aplican en orden: cada registro se crea antes que lo que depende de él, y se borra después.
+[data/changelog/](data/changelog/) tiene un CSV por año, desde 2012 (que empieza con los cambios de julio), con una fila por cambio. Los periodos nuevos se añaden al final del archivo de su año.
+
+- **Para mantener tus registros al día,** aplica las filas nuevas en orden: cada registro se crea antes que lo que depende de él, y se borra después.
+- **Para reconstruir un periodo anterior,** usa `rebuild.py` (sección siguiente). Para hacerlo con tus propias herramientas, parte de los archivos actuales de `data/` y deshaz las filas de la más nueva a la más antigua: un `create` borrando el registro, un `delete` añadiéndolo de nuevo con sus valores, y un `update` restaurando los valores `previous_`.
 
 | Columna | Contenido |
 |---|---|
-| `period`, `date` | Periodo del INE y fecha de la actualización |
+| `period`, `date` | Periodo del INE, y fecha en que se añadió la fila aquí (de 2012 a 2026-07 se añadieron juntas) |
 | `action` | `create`, `update` o `delete` |
 | `record` | Qué tipo de registro cambia (tabla siguiente) |
 | `zipcode`, `municipality_code`, `unit_code` | Clave del registro |
@@ -101,6 +105,16 @@ Busca el último periodo publicado por el INE. Si es nuevo, o el INE lo ha vuelt
 | `zipcode_unit` | `zipcode`, `municipality_code`, `unit_code` | |
 
 Las columnas que no corresponden al registro quedan vacías. El INE puede volver a publicar un periodo, así que un mismo `period` puede aparecer con varias fechas.
+
+No todos los cambios ocurrieron sobre el terreno. El INE ha cambiado muchas unidades a su nombre oficial, y dos grandes saltos se deben probablemente a cambios en su archivo original: julio de 2021 elimina unas 3.500 unidades, y julio de 2023 unas 700 relaciones entre código postal y municipio.
+
+## Reconstruir un periodo anterior
+
+    python scripts/rebuild.py 2015-07 -o data-2015-07
+
+Escribe los mismos archivos que `data/`, tal como eran en ese periodo, en una carpeta nueva. Vale cualquier periodo desde `2012-01` (mes `01` o `07`). Para exportar a partir de ella, añade `--data`:
+
+    python scripts/export.py --data data-2015-07 --levels municipality,zipcode
 
 ## Cruce con otros datos del INE
 

@@ -1,0 +1,1929 @@
+period,date,action,record,zipcode,municipality_code,unit_code,name,entity,previous_name,previous_entity
+2022-01,2026-12-23,update,municipality,,03007,,Alcosser,,Alcocer de Planes,
+2022-01,2026-12-23,update,municipality,,03067,,Fageca,,Facheca,
+2022-01,2026-12-23,update,municipality,,03136,,"Vall de Gallinera, la",,Vall de Gallinera,
+2022-01,2026-12-23,update,municipality,,07032,,Maó,,Maó-Mahón,
+2022-01,2026-12-23,update,municipality,,08023,,Bigues i Riells del Fai,,Bigues i Riells,
+2022-01,2026-12-23,update,municipality,,10097,,Higuera de Albalat,,Higuera,
+2022-01,2026-12-23,update,municipality,,31156,,Lizoain-Arriasgoiti/Lizoainibar-Arriasgoiti,,Lizoáin-Arriasgoiti,
+2022-01,2026-12-23,update,municipality,,31207,,Pueyo/Puiu,,Pueyo,
+2022-01,2026-12-23,update,municipality,,46119,,"Énova, l'",,"Ènova, l'",
+2022-01,2026-12-23,create,unit,,01055,0014199,*Diseminado*,Gurendes,,
+2022-01,2026-12-23,create,unit,,04050,0007599,*Diseminado*,Cortijo Alto (El),,
+2022-01,2026-12-23,create,unit,,04082,0003899,*Diseminado*,Senes,,
+2022-01,2026-12-23,create,unit,,05066,0001799,*Diseminado*,Cuevas del Valle,,
+2022-01,2026-12-23,create,unit,,05207,0001799,*Diseminado*,San Esteban del Valle,,
+2022-01,2026-12-23,create,unit,,06044,0007599,*Diseminado*,Valdehornillos,,
+2022-01,2026-12-23,create,unit,,08105,0001799,*Diseminado*,Llagosta (La),,
+2022-01,2026-12-23,create,unit,,09395,0003899,*Diseminado*,San Felices,,
+2022-01,2026-12-23,create,unit,,11020,0002201,Añina,Añina-Polila,,
+2022-01,2026-12-23,create,unit,,11020,0002202,Polila,Añina-Polila,,
+2022-01,2026-12-23,create,unit,,12106,0001799,Diseminado,Soneja,,
+2022-01,2026-12-23,create,unit,,14025,0001799,*Diseminado*,Espejo,,
+2022-01,2026-12-23,create,unit,,15006,0107499,*Diseminado*,Iglesia,,
+2022-01,2026-12-23,create,unit,,15016,0122799,*Diseminado*,Lago,,
+2022-01,2026-12-23,create,unit,,15032,0155401,Outeiro (O),Outeiro (O),,
+2022-01,2026-12-23,create,unit,,15041,0105599,*Diseminado*,Cacharra (A),,
+2022-01,2026-12-23,create,unit,,15041,0107499,*Diseminado*,Cancelo de Abaixo (O),,
+2022-01,2026-12-23,create,unit,,15041,0108099,*Diseminado*,Cancelo de Arriba (O),,
+2022-01,2026-12-23,create,unit,,15041,0109399,*Diseminado*,Cancelo Do Medio (O),,
+2022-01,2026-12-23,create,unit,,15041,0111499,*Diseminado*,Casanova (A),,
+2022-01,2026-12-23,create,unit,,15041,0112999,*Diseminado*,Castro (O),,
+2022-01,2026-12-23,create,unit,,15041,0113599,*Diseminado*,Costa (A),,
+2022-01,2026-12-23,create,unit,,15041,0114099,*Diseminado*,Cuartel (O),,
+2022-01,2026-12-23,create,unit,,15041,0115399,*Diseminado*,Chamusco (O),,
+2022-01,2026-12-23,create,unit,,15041,0117299,*Diseminado*,Fermelle,,
+2022-01,2026-12-23,create,unit,,15041,0122799,*Diseminado*,Mouriños (Os),,
+2022-01,2026-12-23,create,unit,,15041,0129999,*Diseminado*,Ribas (As),,
+2022-01,2026-12-23,create,unit,,15041,0131099,*Diseminado*,Salgueiral (O),,
+2022-01,2026-12-23,create,unit,,15041,0135999,*Diseminado*,Torre (A),,
+2022-01,2026-12-23,create,unit,,15041,0136299,*Diseminado*,Trasande,,
+2022-01,2026-12-23,create,unit,,15041,0137899,*Diseminado*,Vilar (O),,
+2022-01,2026-12-23,create,unit,,15041,0139799,*Diseminado*,Abeleiras (As),,
+2022-01,2026-12-23,create,unit,,15041,0140199,*Diseminado*,Agriño (O),,
+2022-01,2026-12-23,create,unit,,15041,0142399,*Diseminado*,Barreira (A),,
+2022-01,2026-12-23,create,unit,,15041,0143999,*Diseminado*,Bragueixa (A),,
+2022-01,2026-12-23,create,unit,,15041,0144499,*Diseminado*,Carredo (O),,
+2022-01,2026-12-23,create,unit,,15041,0145799,*Diseminado*,Fraga (A),,
+2022-01,2026-12-23,create,unit,,15041,0146001,Monte Claro,Monte Claro,,
+2022-01,2026-12-23,create,unit,,15041,0148299,*Diseminado*,Piñeiro (O),,
+2022-01,2026-12-23,create,unit,,15041,0149599,*Diseminado*,Vixia (A),,
+2022-01,2026-12-23,create,unit,,15041,1314599,*Diseminado*,Lamela (A),,
+2022-01,2026-12-23,create,unit,,15041,1338999,*Diseminado*,Canedos (Os),,
+2022-01,2026-12-23,create,unit,,15050,0306699,*Diseminado*,Barral,,
+2022-01,2026-12-23,create,unit,,15061,1021099,*Diseminado*,Veiga (A),,
+2022-01,2026-12-23,create,unit,,15081,0440899,*Diseminado*,Penela,,
+2022-01,2026-12-23,create,unit,,15901,0514699,*Diseminado*,Oural,,
+2022-01,2026-12-23,create,unit,,16276,0001799,*Diseminado*,Yemeda,,
+2022-01,2026-12-23,create,unit,,17159,0001703,Gaserans,Gaserans,,
+2022-01,2026-12-23,create,unit,,18046,0003803,Manuel Diaz,Cebas,,
+2022-01,2026-12-23,create,unit,,19008,0001799,*Diseminado*,Albendiego,,
+2022-01,2026-12-23,create,unit,,19041,0001799,*Diseminado*,Armuña de Tajuña,,
+2022-01,2026-12-23,create,unit,,20064,0002299,*Diseminado*,Pasai San Pedro,,
+2022-01,2026-12-23,create,unit,,21078,0001799,*Diseminado*,Buitron (El),,
+2022-01,2026-12-23,create,unit,,22247,0006999,*Diseminado*,Fet,,
+2022-01,2026-12-23,create,unit,,22904,0001799,*Diseminado*,Anies,,
+2022-01,2026-12-23,create,unit,,25043,0004399,*Diseminado*,Coll,,
+2022-01,2026-12-23,create,unit,,25192,0008101,Altadill,Altadill,,
+2022-01,2026-12-23,create,unit,,27011,3201399,*Diseminado*,Soutomerille,,
+2022-01,2026-12-23,create,unit,,27011,3202899,*Diseminado*,Pallota (A),,
+2022-01,2026-12-23,create,unit,,27016,1101399,*Diseminado*,Asper,,
+2022-01,2026-12-23,create,unit,,27021,0412699,*Diseminado*,Escoriscada,,
+2022-01,2026-12-23,create,unit,,27022,1837899,*Diseminado*,Vilariño (O),,
+2022-01,2026-12-23,create,unit,,28085,0005699,*Diseminado*,Raserillos Y El Carrascal,,
+2022-01,2026-12-23,create,unit,,28120,0002203,Paular (El),Rascafria,,
+2022-01,2026-12-23,create,unit,,28132,0008199,*Diseminado*,Pajares,,
+2022-01,2026-12-23,create,unit,,28145,0008101,Perdigones (Los),San Bartolome,,
+2022-01,2026-12-23,create,unit,,28172,0010801,Mirador (El),Mirador (El),,
+2022-01,2026-12-23,create,unit,,30005,0001799,*Diseminado*,Alcantarilla,,
+2022-01,2026-12-23,create,unit,,30016,1003599,*Diseminado*,Carmoli (El),,
+2022-01,2026-12-23,create,unit,,31011,0009499,*Diseminado*,Muneta,,
+2022-01,2026-12-23,create,unit,,31040,0402899,*Diseminado*,Erice,,
+2022-01,2026-12-23,create,unit,,31123,0002299,*Diseminado*,Uharte-Arakil,,
+2022-01,2026-12-23,create,unit,,31124,0006999,*Diseminado*,Salinas de Ibargoiti,,
+2022-01,2026-12-23,create,unit,,32001,1401001,Bouzas (As),Bouzas (As),,
+2022-01,2026-12-23,create,unit,,32009,0201599,*Diseminado*,Barco (O),,
+2022-01,2026-12-23,create,unit,,32070,0902399,*Diseminado*,Castiñeiro,,
+2022-01,2026-12-23,create,unit,,33007,0206799,*Diseminado*,Rebollal (El),,
+2022-01,2026-12-23,create,unit,,33011,3803899,*Diseminado*,Zrame,,
+2022-01,2026-12-23,create,unit,,33019,0802499,*Diseminado*,Llue,,
+2022-01,2026-12-23,create,unit,,33027,0203699,*Diseminado*,Toucedo (El),,
+2022-01,2026-12-23,create,unit,,33037,0708499,*Diseminado*,Carba (La),,
+2022-01,2026-12-23,create,unit,,33037,1315899,*Diseminado*,Candanal,,
+2022-01,2026-12-23,create,unit,,33044,1603999,*Diseminado*,Cárcova (La),,
+2022-01,2026-12-23,create,unit,,33066,1407899,*Diseminado*,Granda,,
+2022-01,2026-12-23,create,unit,,33073,3108899,*Diseminado*,Socarrera,,
+2022-01,2026-12-23,create,unit,,33074,0310501,Trabas (As),Trabas (As),,
+2022-01,2026-12-23,create,unit,,34027,0003802,Valle (El),Cillamayor,,
+2022-01,2026-12-23,create,unit,,34135,0003899,*Diseminado*,Cezura,,
+2022-01,2026-12-23,create,unit,,36002,0305301,Outeda,Outeda,,
+2022-01,2026-12-23,create,unit,,36016,0501299,*Diseminado*,Bouzas,,
+2022-01,2026-12-23,create,unit,,37239,0002299,*Diseminado*,Pedroso de la Armuña (El),,
+2022-01,2026-12-23,create,unit,,40126,0001799,*Diseminado*,Melque de Cercos,,
+2022-01,2026-12-23,create,unit,,43043,0001702,Masia Boronat,Catllar (El),,
+2022-01,2026-12-23,create,unit,,43043,0001703,Eixample (L'),Catllar (El),,
+2022-01,2026-12-23,create,unit,,43043,0006902,Cocons Mas de Pastoret,Cocons (Els),,
+2022-01,2026-12-23,create,unit,,43043,0008102,Guinardera (La),Mas de Blanc,,
+2022-01,2026-12-23,create,unit,,43043,0021302,Parc de Llevant 2,Parc de Llevant,,
+2022-01,2026-12-23,create,unit,,44143,0002299,*Diseminado*,Alhambras (Las),,
+2022-01,2026-12-23,create,unit,,44264,0002299,*Diseminado*,Villel,,
+2022-01,2026-12-23,create,unit,,44268,0001799,*Diseminado*,Zoma (La),,
+2022-01,2026-12-23,create,unit,,45142,0001799,*Diseminado*,Quintanar de la Orden,,
+2022-01,2026-12-23,create,unit,,45199,0003899,*Diseminado*,Guadarrama Oeste,,
+2022-01,2026-12-23,create,unit,,45201,0003899,*Diseminado*,Cisneros,,
+2022-01,2026-12-23,create,unit,,46096,0001799,*Diseminado*,Cerda,,
+2022-01,2026-12-23,create,unit,,46214,0006903,P.I. Sector 12,Poligono Industrial Sur,,
+2022-01,2026-12-23,create,unit,,47163,0002299,*Diseminado*,Tiedra,,
+2022-01,2026-12-23,create,unit,,48006,0002201,Olarra,Olarra,,
+2022-01,2026-12-23,create,unit,,48006,0003801,Arantzazugoiti,Arantzazugoiti,,
+2022-01,2026-12-23,create,unit,,49085,0007599,*Diseminado*,Rabanillo,,
+2022-01,2026-12-23,create,unit,,49134,0001799,*Diseminado*,Donado,,
+2022-01,2026-12-23,create,unit,,50096,0002299,*Diseminado*,Embid de Ariza,,
+2022-01,2026-12-23,update,unit,,07002,0002201,Cala En Porter,Cala En Porter,Cala'N Porter,Cala'N Porter
+2022-01,2026-12-23,update,unit,,15045,0204101,Xunqueira (A),Xunqueira (A),Xunqueira,Xunqueira
+2022-01,2026-12-23,update,unit,,15045,0304099,*Diseminado*,Curra (A),*Diseminado*,Curra
+2022-01,2026-12-23,update,unit,,15045,0305301,Enxilde (O),Enxilde (O),Enxilde,Enxilde
+2022-01,2026-12-23,update,unit,,15045,0306699,*Diseminado*,Fieiro (O),*Diseminado*,Fieiro
+2022-01,2026-12-23,update,unit,,15045,0312799,*Diseminado*,Lugariño (O),*Diseminado*,Lugariño
+2022-01,2026-12-23,update,unit,,15045,0313399,*Diseminado*,Noveira (A),*Diseminado*,Noveira
+2022-01,2026-12-23,update,unit,,15045,0315199,*Diseminado*,Ribeiratorta (A),*Diseminado*,Ribeiratorta
+2022-01,2026-12-23,update,unit,,15045,0316499,*Diseminado*,Señorio (O),*Diseminado*,Señorio
+2022-01,2026-12-23,update,unit,,15045,0318699,*Diseminado*,Furiño (O),*Diseminado*,Furiño
+2022-01,2026-12-23,update,unit,,15045,0401301,Abeleiras (As),Abeleiras (As),Abeleiras,Abeleiras
+2022-01,2026-12-23,update,unit,,15045,0402899,*Diseminado*,Niñan (O),*Diseminado*,Niñan
+2022-01,2026-12-23,update,unit,,15045,0403499,*Diseminado*,Pazos de Vaos,*Diseminado*,Pazos
+2022-01,2026-12-23,update,unit,,15045,0510301,Vilariño de Beba,Vilariño de Beba,Vilariño,Vilariño
+2022-01,2026-12-23,update,unit,,15045,0610201,Manda (A),Manda (A),Manda,Manda
+2022-01,2026-12-23,update,unit,,15045,0614501,San Cristovo,San Cristovo,San Cristobo,San Cristobo
+2022-01,2026-12-23,update,unit,,15045,0616199,*Diseminado*,Vilar de Coiro,*Diseminado*,Vilar
+2022-01,2026-12-23,update,unit,,15045,0619699,*Diseminado*,Paxareiras (As),*Diseminado*,Paxareiras
+2022-01,2026-12-23,update,unit,,15045,0706299,*Diseminado*,Choupana (A),*Diseminado*,Choupana
+2022-01,2026-12-23,update,unit,,15045,0709799,*Diseminado*,Pontenova (A),*Diseminado*,Pontenova
+2022-01,2026-12-23,update,unit,,15045,0712399,*Diseminado*,Vilarcovo,*Diseminado*,Vilarcobo
+2022-01,2026-12-23,update,unit,,15045,0801999,*Diseminado*,Abeleiroas (As),*Diseminado*,Abeleiroas
+2022-01,2026-12-23,update,unit,,15045,0805899,*Diseminado*,Lugarnovo (O),*Diseminado*,Lugarnovo
+2022-01,2026-12-23,update,unit,,15045,0806199,*Diseminado*,Ponte Olveira (A),*Diseminado*,Ponte Olveira
+2022-01,2026-12-23,update,unit,,15045,0809601,Vilargueimonde,Vilargueimonde,Vilar,Vilar
+2022-01,2026-12-23,update,unit,,15045,0906001,Pino de Val (O),Pino de Val (O),Pino de Val,Pino de Val
+2022-01,2026-12-23,update,unit,,15045,0907699,*Diseminado*,Santa Baia,*Diseminado*,Santabaia
+2022-01,2026-12-23,update,unit,,15045,0909599,*Diseminado*,Vilariño de Chacin,*Diseminado*,Vilariño
+2022-01,2026-12-23,update,unit,,15045,1002901,Corveira,Corveira,Corbeira,Corbeira
+2022-01,2026-12-23,update,unit,,15045,1006699,*Diseminado*,Outeiro (O),*Diseminado*,Outeiro
+2022-01,2026-12-23,update,unit,,15045,1102899,*Diseminado*,Castro (O),*Diseminado*,Castro
+2022-01,2026-12-23,update,unit,,15045,1104999,*Diseminado*,Gueima (A),*Diseminado*,Gueima
+2022-01,2026-12-23,update,unit,,15045,1106599,*Diseminado*,Mamoas (As),*Diseminado*,Mamoas
+2022-01,2026-12-23,update,unit,,15045,1107101,Maroñas (As),Maroñas (As),Maroñas,Maroñas
+2022-01,2026-12-23,update,unit,,15045,1206499,*Diseminado*,Picaraña (A),*Diseminado*,Picaraña
+2022-01,2026-12-23,update,unit,,24115,0031199,*Diseminado*,Toral de Merayo,Diseminado,Toral de Merayo
+2022-01,2026-12-23,update,unit,,24209,0008101,Prado de la Somoza,Prado de la Somoza,Prado de Paradiñas,Prado de la Somoza
+2022-01,2026-12-23,update,unit,,28172,0008101,Valdelaguila-El Robledal,Valdelaguila-El Robledal,Valdelaguila-El Robledal-,Valdelaguila-El Robledal-
+2022-01,2026-12-23,update,unit,,32028,0202001,Mercedes (As),Mercedes (As),Mercedes,Mercedes
+2022-01,2026-12-23,update,unit,,32028,0501201,Xironda (A),Xironda (A),Xironda,Xironda
+2022-01,2026-12-23,update,unit,,32028,0702501,Santa Baia de Montes,Santa Baia de Montes,Montes,Montes
+2022-01,2026-12-23,update,unit,,32028,0801901,Pena Verde,Pena Verde,Penaverde,Penaverde
+2022-01,2026-12-23,update,unit,,33044,0102199,*Diseminado*,Molín (El),*Diseminado*,Molino (El)
+2022-01,2026-12-23,update,unit,,33044,0105501,Tudela Agüeria,Tudela Agüeria,Tudela de Agueria,Tudela de Agueria
+2022-01,2026-12-23,update,unit,,33044,0202099,*Diseminado*,Carbayal,*Diseminado*,Carbajal
+2022-01,2026-12-23,update,unit,,33044,0203699,*Diseminado*,Cases de la Carretera Les,*Diseminado*,Casas de la Carretera
+2022-01,2026-12-23,update,unit,,33044,0205499,*Diseminado*,Llobera,*Diseminado*,Llovera
+2022-01,2026-12-23,update,unit,,33044,0206799,*Diseminado*,Polléu (El),*Diseminado*,Polledo (El)
+2022-01,2026-12-23,update,unit,,33044,0208999,*Diseminado*,Rozabilar,*Diseminado*,Rozavillar
+2022-01,2026-12-23,update,unit,,33044,0303599,*Diseminado*,Arguañes,*Diseminado*,Argollanes
+2022-01,2026-12-23,update,unit,,33044,0304001,Argomal (L'),Argomal (L'),Argumal (El),Argumal (El)
+2022-01,2026-12-23,update,unit,,33044,0307299,*Diseminado*,Caborniu (El),*Diseminado*,Cabornio (El)
+2022-01,2026-12-23,update,unit,,33044,0308899,*Diseminado*,Cutulapila (El),*Diseminado*,Coto la Pila
+2022-01,2026-12-23,update,unit,,33044,0310501,Entrepeñes,Entrepeñes,Entrepeñas,Entrepeñas
+2022-01,2026-12-23,update,unit,,33044,0314899,*Diseminado*,Quintanes (Les),*Diseminado*,Quintanas (Las)
+2022-01,2026-12-23,update,unit,,33044,0316401,Veguín,Veguín,Tudela Veguin,Tudela Veguin
+2022-01,2026-12-23,update,unit,,33044,0318601,Veguín de Baxo,Veguín de Baxo,Veguin de Abajo,Veguin de Abajo
+2022-01,2026-12-23,update,unit,,33044,0319999,*Diseminado*,Veguín de Riba,*Diseminado*,Veguin de Arriba
+2022-01,2026-12-23,update,unit,,33044,0401399,*Diseminado*,Axuyán,*Diseminado*,Ajuyan
+2022-01,2026-12-23,update,unit,,33044,0403499,*Diseminado*,Cabañes (Les),*Diseminado*,Cabañas (Las)
+2022-01,2026-12-23,update,unit,,33044,0404999,*Diseminado*,Castiello,*Diseminado*,Castiello (El)
+2022-01,2026-12-23,update,unit,,33044,0405299,*Diseminado*,Escontriella,*Diseminado*,Escontiella
+2022-01,2026-12-23,update,unit,,33044,0502701,Pando (El),Pando (El),Pando,Pando
+2022-01,2026-12-23,update,unit,,33044,0503301,Pozobal,Pozobal,Pozoval,Pozoval
+2022-01,2026-12-23,update,unit,,33044,0704601,Calderu (El),Calderu (El),Caldero (El),Caldero (El)
+2022-01,2026-12-23,update,unit,,33044,0705999,*Diseminado*,Covadonga (La),*Diseminado*,Covadonga
+2022-01,2026-12-23,update,unit,,33044,0707801,Cruces (Les),Cruces (Les),Cruces (Las),Cruces (Las)
+2022-01,2026-12-23,update,unit,,33044,0708401,Lloxu El),Lloxu (El),Lugido,Lugido
+2022-01,2026-12-23,update,unit,,33044,0712399,*Diseminado*,Paderne,*Diseminado*,Paderni
+2022-01,2026-12-23,update,unit,,33044,0715701,Monte San Cristoba (El),Monte San Cristoba (El),San Cristobal,San Cristobal
+2022-01,2026-12-23,update,unit,,33044,0716001,Cases (Les),Cases (Les),San Rafael,San Rafael
+2022-01,2026-12-23,update,unit,,33044,0802401,Sotu,Sotu,Soto,Soto
+2022-01,2026-12-23,update,unit,,33044,0902399,*Diseminado*,Belonga (La),*Diseminado*,Belonga
+2022-01,2026-12-23,update,unit,,33044,0903999,*Diseminado*,Caleyu (El),*Diseminado*,Caleyo (El)
+2022-01,2026-12-23,update,unit,,33044,0904401,Latores/Llatores,Latores/Llatores,Latores,Latores
+2022-01,2026-12-23,update,unit,,33044,0905799,*Diseminado*,Cellagú,*Diseminado*,Llagu (El)
+2022-01,2026-12-23,update,unit,,33044,0906099,*Diseminado*,Santu Medero,*Diseminado*,Santo Medero
+2022-01,2026-12-23,update,unit,,33044,1001499,*Diseminado*,Campes (Les),*Diseminado*,Campas (Las)
+2022-01,2026-12-23,update,unit,,33044,1003599,*Diseminado*,Contriz (El),*Diseminado*,Contriz (La)
+2022-01,2026-12-23,update,unit,,33044,1004001,Llampaya,Llampaya,Lampaya,Lampaya
+2022-01,2026-12-23,update,unit,,33044,1005399,*Diseminado*,Llano,*Diseminado*,Llano (El)
+2022-01,2026-12-23,update,unit,,33044,1007201,Villarmosén,Villarmosén,Villamorsen,Villamorsen
+2022-01,2026-12-23,update,unit,,33044,1101399,*Diseminado*,Monte (El),*Diseminado*,Barreros
+2022-01,2026-12-23,update,unit,,33044,1103499,*Diseminado*,Barreru (El),*Diseminado*,Faro de Abajo
+2022-01,2026-12-23,update,unit,,33044,1104901,Faro,Faro,Faro de Arriba,Faro de Arriba
+2022-01,2026-12-23,update,unit,,33044,1105299,*Diseminado*,Rebollá (La),*Diseminado*,Rebollada
+2022-01,2026-12-23,update,unit,,33044,1106501,Roces de Riba,Roces de Riba,Roces,Roces
+2022-01,2026-12-23,update,unit,,33044,1201299,*Diseminado*,Fabarín,*Diseminado*,Faberin
+2022-01,2026-12-23,update,unit,,33044,1202799,*Diseminado*,Llampaxuga,*Diseminado*,Lampajua
+2022-01,2026-12-23,update,unit,,33044,1203301,Lloriana,Lloriana,Loriana,Loriana
+2022-01,2026-12-23,update,unit,,33044,1204899,*Diseminado*,Llubrió,*Diseminado*,Lubrio
+2022-01,2026-12-23,update,unit,,33044,1206499,*Diseminado*,Peñanora,*Diseminado*,Peña Nora
+2022-01,2026-12-23,update,unit,,33044,1208699,*Diseminado*,Rebollal (El),*Diseminado*,Rebollal
+2022-01,2026-12-23,update,unit,,33044,1209999,*Diseminado*,Requexu,*Diseminado*,Requejo
+2022-01,2026-12-23,update,unit,,33044,1213199,*Diseminado*,Campiellu (El),*Diseminado*,Campiello
+2022-01,2026-12-23,update,unit,,33044,1301101,Barreros (Los),Barreros (Los),Barredos (Los),Barredos (Los)
+2022-01,2026-12-23,update,unit,,33044,1306399,*Diseminado*,Fonte'L Forno (La),*Diseminado*,Fuente del Forno
+2022-01,2026-12-23,update,unit,,33044,1308501,Llamascura,Llamascura,Llamaoscura,Llamaoscura
+2022-01,2026-12-23,update,unit,,33044,1309801,Quintana'L Medio (La),Quintana'L Medio (La),Medio (El),Medio (El)
+2022-01,2026-12-23,update,unit,,33044,1311901,Rodá (La),Rodá (La),Rodada (La),Rodada (La)
+2022-01,2026-12-23,update,unit,,33044,1312499,*Diseminado*,San Turcao,*Diseminado*,San Torcuato
+2022-01,2026-12-23,update,unit,,33044,1401001,Coxal (El),Coxal (El),Codejal,Codejal
+2022-01,2026-12-23,update,unit,,33044,1402501,Manzanea,Manzanea,Manzaneda,Manzaneda
+2022-01,2026-12-23,update,unit,,33044,1403199,*Diseminado*,Picu la Viña (El),*Diseminado*,Pico la Viña
+2022-01,2026-12-23,update,unit,,33044,1404601,Santolaya,Santolaya,Santa Eulalia,Santa Eulalia
+2022-01,2026-12-23,update,unit,,33044,1501999,*Diseminado*,Costante,*Diseminado*,Constante
+2022-01,2026-12-23,update,unit,,33044,1502499,*Diseminado*,Peña'L Fuelle (La),*Diseminado*,Peña El Fuelle
+2022-01,2026-12-23,update,unit,,33044,1503099,*Diseminado*,Pebidal (El),*Diseminado*,Pevidal (El)
+2022-01,2026-12-23,update,unit,,33044,1602399,*Diseminado*,Campo la Ilesia (El),*Diseminado*,Campo (El)
+2022-01,2026-12-23,update,unit,,33044,1608299,*Diseminado*,Llanu'L Río,*Diseminado*,Llano del Rio
+2022-01,2026-12-23,update,unit,,33044,1704301,San Pedru,San Pedru,San Pedro,San Pedro
+2022-01,2026-12-23,update,unit,,33044,1803799,*Diseminado*,Fócara (La),*Diseminado*,Focara
+2022-01,2026-12-23,update,unit,,33044,1807401,Olloniego/Lluniego,Olloniego/Lluniego,Olloniego,Olloniego
+2022-01,2026-12-23,update,unit,,33044,1808099,*Diseminado*,Portalgo (El),*Diseminado*,Portazgo (El)
+2022-01,2026-12-23,update,unit,,33044,1809399,*Diseminado*,San Flechoso,*Diseminado*,San Frechoso
+2022-01,2026-12-23,update,unit,,33044,1810701,Armatía de Baxo,Armatía de Baxo,Armatilla de Abajo,Armatilla de Abajo
+2022-01,2026-12-23,update,unit,,33044,1811401,Armatía de Riba,Armatía de Riba,Armatilla de Arriba,Armatilla de Arriba
+2022-01,2026-12-23,update,unit,,33044,1816601,Cobadielles (Les),Cobadielles (Les),Escobadielles,Escobadielles
+2022-01,2026-12-23,update,unit,,33044,1817201,Averu (L'),Averu (L'),Laberu,Laberu
+2022-01,2026-12-23,update,unit,,33044,1818801,Llandellena,Llandellena,Llandellena de Abajo,Llandellena de Abajo
+2022-01,2026-12-23,update,unit,,33044,1819199,*Diseminado*,Acebal (L'),*Diseminado*,Llandellena de Arriba
+2022-01,2026-12-23,update,unit,,33044,1820501,Monegro (El),Monegro (El),Monegro,Monegro
+2022-01,2026-12-23,update,unit,,33044,1822701,Quintanal (El),Quintanal (El),Quintanal,Quintanal
+2022-01,2026-12-23,update,unit,,33044,1825199,*Diseminado*,Ventanín (El),*Diseminado*,Ventanin (El)
+2022-01,2026-12-23,update,unit,,33044,1901501,Oviedo/Uviéu,Oviedo/Uviéu,Oviedo,Oviedo
+2022-01,2026-12-23,update,unit,,33044,1905401,Colloto/Cualloto,Colloto/Cualloto,Colloto,Colloto
+2022-01,2026-12-23,update,unit,,33044,1906701,Corredoria (La),Corredoria (La),Corredoria,Corredoria
+2022-01,2026-12-23,update,unit,,33044,1906799,*Diseminado*,Corredoria (La),*Diseminado*,Corredoria
+2022-01,2026-12-23,update,unit,,33044,1911399,*Diseminado*,Monte Rei (El),*Diseminado*,Monterrey
+2022-01,2026-12-23,update,unit,,33044,1912899,*Diseminado*,Nonín,*Diseminado*,Nonin
+2022-01,2026-12-23,update,unit,,33044,1914901,Pontón de Vaqueros (El),Pontón de Vaqueros (El),Ponton de Vaqueros,Ponton de Vaqueros
+2022-01,2026-12-23,update,unit,,33044,1914999,*Diseminado*,Pontón de Vaqueros (El),*Diseminado*,Ponton de Vaqueros
+2022-01,2026-12-23,update,unit,,33044,1915201,Villamaxil,Villamaxil,Villamejil,Villamejil
+2022-01,2026-12-23,update,unit,,33044,2101801,Atroyo (L'),Atroyo (L'),Atrollo (El),Atrollo (El)
+2022-01,2026-12-23,update,unit,,33044,2102399,*Diseminado*,Caxigal,*Diseminado*,Cagigal
+2022-01,2026-12-23,update,unit,,33044,2104499,*Diseminado*,Condao (El),*Diseminado*,Condado (El)
+2022-01,2026-12-23,update,unit,,33044,2105799,*Diseminado*,Llusiella,*Diseminado*,Lusiella
+2022-01,2026-12-23,update,unit,,33044,2106099,*Diseminado*,Llamascura,*Diseminado*,Llamaoscura
+2022-01,2026-12-23,update,unit,,33044,2107699,*Diseminado*,Perera,*Diseminado*,Pereda
+2022-01,2026-12-23,update,unit,,33044,2108299,*Diseminado*,Samiguel,*Diseminado*,San Miguel
+2022-01,2026-12-23,update,unit,,33044,2109501,Segaes (Les),Segaes (Les),Segadas (Las),Segadas (Las)
+2022-01,2026-12-23,update,unit,,33044,2110999,*Diseminado*,Venta L'Aire (La),*Diseminado*,Venta del Aire
+2022-01,2026-12-23,update,unit,,33044,2204301,Santa Mariña,Santa Mariña,Santa Marina,Santa Marina
+2022-01,2026-12-23,update,unit,,33044,2301699,*Diseminado*,Picayu (El),*Diseminado*,Pando Picayo
+2022-01,2026-12-23,update,unit,,33044,2501401,Caldes (Les),Caldes (Les),Caldas (Las),Caldas (Las)
+2022-01,2026-12-23,update,unit,,33044,2503599,*Diseminado*,Cuesta Ayones (La),*Diseminado*,Cuesta Ayones
+2022-01,2026-12-23,update,unit,,33044,2504001,Piñera,Piñera,Piñera (La),Piñera (La)
+2022-01,2026-12-23,update,unit,,33044,2601399,*Diseminado*,Arquera (L'),*Diseminado*,Arquera (La)
+2022-01,2026-12-23,update,unit,,33044,2602801,Cantayu (El),Cantayu (El),Cantaju (El),Cantaju (El)
+2022-01,2026-12-23,update,unit,,33044,2706401,Cimavilla,Cimavilla,Cimadevilla,Cimadevilla
+2022-01,2026-12-23,update,unit,,33044,2710301,Eres (Les),Eres (Les),Heras (Las),Heras (Las)
+2022-01,2026-12-23,update,unit,,33044,2713101,Maxa,Maxa,Maja (La),Maja (La)
+2022-01,2026-12-23,update,unit,,33044,2714601,Maces (Les),Maces (Les),Mazas (Las),Mazas (Las)
+2022-01,2026-12-23,update,unit,,33044,2715999,*Diseminado*,Navaliega (La),*Diseminado*,Navaliega
+2022-01,2026-12-23,update,unit,,33044,2717899,*Diseminado*,Omedo (L'),*Diseminado*,Omedo
+2022-01,2026-12-23,update,unit,,33044,2718401,Ataruelo (L'),Ataruelo (L'),Oteruelo,Oteruelo
+2022-01,2026-12-23,update,unit,,33044,2720101,Ribero,Ribero,Rivero,Rivero
+2022-01,2026-12-23,update,unit,,33044,2722399,*Diseminado*,Tresllames,*Diseminado*,Tresllamas
+2022-01,2026-12-23,update,unit,,33044,2727601,San Claudio/San Cloyo,San Claudio/San Cloyo,San Claudio,San Claudio
+2022-01,2026-12-23,update,unit,,33044,2902501,Carbayinos (Los),Carbayinos (Los),Carballinos (Los),Carballinos (Los)
+2022-01,2026-12-23,update,unit,,33044,2904699,*Diseminado*,Martine (La),*Diseminado*,Martinez (La)
+2022-01,2026-12-23,update,unit,,33044,2905901,Sograndio Baxo,Sograndio Baxo,Sograndio de Abajo,Sograndio de Abajo
+2022-01,2026-12-23,update,unit,,33044,2906201,Sograndio Riba,Sograndio Riba,Sograndio de Arriba,Sograndio de Arriba
+2022-01,2026-12-23,update,unit,,33044,3006701,Fábrica (La),Fábrica (La),Trubia,Trubia
+2022-01,2026-12-23,update,unit,,33044,3006799,*Diseminado*,Fábrica (La),*Diseminado*,Trubia
+2022-01,2026-12-23,update,unit,,33044,3007301,Quintana,Quintana,Quintana (La),Quintana (La)
+2022-01,2026-12-23,update,unit,,33044,3008901,Trubia,Trubia,Riera (La),Riera (La)
+2022-01,2026-12-23,update,unit,,33044,3008999,*Diseminado*,Trubia,*Diseminado*,Riera (La)
+2022-01,2026-12-23,update,unit,,33044,3009201,Veiga Trubia,Veiga Trubia,Vega (La),Vega (La)
+2022-01,2026-12-23,update,unit,,33044,3201399,*Diseminado*,Carriles (Les),*Diseminado*,Carriles (Los)
+2022-01,2026-12-23,update,unit,,33044,3202899,*Diseminado*,Folgueres,*Diseminado*,Folgueras
+2022-01,2026-12-23,update,unit,,33044,3203499,*Diseminado*,Lladines,*Diseminado*,Ladines
+2022-01,2026-12-23,update,unit,,33044,3204901,Llaviada,Llaviada,Laviada,Laviada
+2022-01,2026-12-23,update,unit,,33044,3205201,Llugarín,Llugarín,Lugarin,Lugarin
+2022-01,2026-12-23,update,unit,,34056,0009401,Ligüérzana,Ligüérzana,Liguerzana,Liguerzana
+2022-01,2026-12-23,update,unit,,35019,0066601,Sonnenland,Sonnenland,Sonneland,Sonnenland
+2022-01,2026-12-23,update,unit,,46136,0001704,Alto del Royo,Godelleta,Alto Royo,Godelleta
+2022-01,2026-12-23,update,unit,,46136,0001708,Cañada del Fraile,Godelleta,Cañada Fraile,Godelleta
+2022-01,2026-12-23,update,unit,,46136,0001710,Cañada del Terrero,Godelleta,Cañada Terrero,Godelleta
+2022-01,2026-12-23,update,unit,,46136,0001722,Loma de Los Caballeros,Godelleta,Loma Caballeros,Godelleta
+2022-01,2026-12-23,create,zipcode_municipality,00085,49064,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,00633,26005,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,05198,05189,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,05413,05132,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,05631,05901,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,08184,08187,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,08204,08121,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,08241,08053,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,08698,08242,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,10450,10104,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,18292,18022,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,18349,18044,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,19283,19011,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,21100,21002,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,24456,24007,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,25370,25034,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,31693,31098,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,35300,35006,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,35651,35014,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,42149,42173,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,42181,42054,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,42342,42086,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,42351,42007,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,45576,45010,,,,,
+2022-01,2026-12-23,create,zipcode_municipality,48850,48902,,,,,
+2022-01,2026-12-23,create,zipcode_unit,00085,49064,0005699,,,,
+2022-01,2026-12-23,create,zipcode_unit,00633,26005,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,01427,01055,0014199,,,,
+2022-01,2026-12-23,create,zipcode_unit,02049,02003,0001703,,,,
+2022-01,2026-12-23,create,zipcode_unit,02409,02037,0014199,,,,
+2022-01,2026-12-23,create,zipcode_unit,04213,04082,0003899,,,,
+2022-01,2026-12-23,create,zipcode_unit,04270,04086,0207301,,,,
+2022-01,2026-12-23,create,zipcode_unit,04550,04050,0007599,,,,
+2022-01,2026-12-23,create,zipcode_unit,05198,05189,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,05268,05093,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,05412,05207,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,05413,05132,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,05414,05066,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,05631,05901,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,06410,06044,0007599,,,,
+2022-01,2026-12-23,create,zipcode_unit,08120,08105,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,08184,08187,0002201,,,,
+2022-01,2026-12-23,create,zipcode_unit,08204,08121,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,08241,08053,0017301,,,,
+2022-01,2026-12-23,create,zipcode_unit,08269,08141,0004399,,,,
+2022-01,2026-12-23,create,zipcode_unit,08269,08229,0003801,,,,
+2022-01,2026-12-23,create,zipcode_unit,08698,08242,0004399,,,,
+2022-01,2026-12-23,create,zipcode_unit,09145,09395,0003899,,,,
+2022-01,2026-12-23,create,zipcode_unit,10450,10104,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,11400,11020,0002201,,,,
+2022-01,2026-12-23,create,zipcode_unit,11400,11020,0002202,,,,
+2022-01,2026-12-23,create,zipcode_unit,12480,12106,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,13600,13005,0003801,,,,
+2022-01,2026-12-23,create,zipcode_unit,14029,14021,0011501,,,,
+2022-01,2026-12-23,create,zipcode_unit,14512,14056,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,14830,14025,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,15123,15016,0122799,,,,
+2022-01,2026-12-23,create,zipcode_unit,15145,15041,1314599,,,,
+2022-01,2026-12-23,create,zipcode_unit,15145,15041,1338999,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0105599,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0107499,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0108099,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0109399,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0111499,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0112999,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0113599,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0114099,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0115399,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0117299,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0122799,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0129999,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0131099,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0135999,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0136299,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0137899,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0139799,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0140199,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0142399,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0143999,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0144499,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0145799,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0146001,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0148299,,,,
+2022-01,2026-12-23,create,zipcode_unit,15146,15041,0149599,,,,
+2022-01,2026-12-23,create,zipcode_unit,15189,15031,0105501,,,,
+2022-01,2026-12-23,create,zipcode_unit,15310,15032,0155401,,,,
+2022-01,2026-12-23,create,zipcode_unit,15332,15061,1021099,,,,
+2022-01,2026-12-23,create,zipcode_unit,15369,15901,0514699,,,,
+2022-01,2026-12-23,create,zipcode_unit,15565,15081,0440899,,,,
+2022-01,2026-12-23,create,zipcode_unit,15619,15050,0306699,,,,
+2022-01,2026-12-23,create,zipcode_unit,15819,15006,0107499,,,,
+2022-01,2026-12-23,create,zipcode_unit,16373,16276,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,17451,17159,0001703,,,,
+2022-01,2026-12-23,create,zipcode_unit,18101,18911,0004301,,,,
+2022-01,2026-12-23,create,zipcode_unit,18292,18022,0003801,,,,
+2022-01,2026-12-23,create,zipcode_unit,18339,18059,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,18349,18044,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,18816,18046,0003803,,,,
+2022-01,2026-12-23,create,zipcode_unit,19135,19041,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,19275,19008,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,19283,19011,0003801,,,,
+2022-01,2026-12-23,create,zipcode_unit,20110,20064,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,21100,21002,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,21640,21078,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,21647,21078,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,22160,22904,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,22585,22247,0006999,,,,
+2022-01,2026-12-23,create,zipcode_unit,24401,24115,0021399,,,,
+2022-01,2026-12-23,create,zipcode_unit,24456,24007,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,25270,25192,0007501,,,,
+2022-01,2026-12-23,create,zipcode_unit,25271,25192,0008101,,,,
+2022-01,2026-12-23,create,zipcode_unit,25283,25124,0006999,,,,
+2022-01,2026-12-23,create,zipcode_unit,25370,25034,0003801,,,,
+2022-01,2026-12-23,create,zipcode_unit,25516,25161,0013601,,,,
+2022-01,2026-12-23,create,zipcode_unit,25517,25161,0003801,,,,
+2022-01,2026-12-23,create,zipcode_unit,25526,25043,0004399,,,,
+2022-01,2026-12-23,create,zipcode_unit,26111,26012,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,27142,27011,3201399,,,,
+2022-01,2026-12-23,create,zipcode_unit,27142,27011,3202899,,,,
+2022-01,2026-12-23,create,zipcode_unit,27307,27022,1837899,,,,
+2022-01,2026-12-23,create,zipcode_unit,27519,27016,1101399,,,,
+2022-01,2026-12-23,create,zipcode_unit,27824,27021,0412699,,,,
+2022-01,2026-12-23,create,zipcode_unit,28160,28145,0008101,,,,
+2022-01,2026-12-23,create,zipcode_unit,28195,28902,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,28330,28132,0008199,,,,
+2022-01,2026-12-23,create,zipcode_unit,28740,28120,0002203,,,,
+2022-01,2026-12-23,create,zipcode_unit,28792,28085,0005699,,,,
+2022-01,2026-12-23,create,zipcode_unit,28810,28172,0010801,,,,
+2022-01,2026-12-23,create,zipcode_unit,29200,29015,0011599,,,,
+2022-01,2026-12-23,create,zipcode_unit,29651,29070,0016703,,,,
+2022-01,2026-12-23,create,zipcode_unit,29670,29069,0009406,,,,
+2022-01,2026-12-23,create,zipcode_unit,30368,30016,1003599,,,,
+2022-01,2026-12-23,create,zipcode_unit,30820,30005,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,31290,31011,0009499,,,,
+2022-01,2026-12-23,create,zipcode_unit,31472,31124,0006999,,,,
+2022-01,2026-12-23,create,zipcode_unit,31693,31098,0020699,,,,
+2022-01,2026-12-23,create,zipcode_unit,31840,31123,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,31867,31040,0402899,,,,
+2022-01,2026-12-23,create,zipcode_unit,32300,32009,0201599,,,,
+2022-01,2026-12-23,create,zipcode_unit,32664,32001,1401001,,,,
+2022-01,2026-12-23,create,zipcode_unit,32779,32070,0902399,,,,
+2022-01,2026-12-23,create,zipcode_unit,33171,33044,1603999,,,,
+2022-01,2026-12-23,create,zipcode_unit,33340,33019,0802499,,,,
+2022-01,2026-12-23,create,zipcode_unit,33518,33066,1407899,,,,
+2022-01,2026-12-23,create,zipcode_unit,33610,33037,1315899,,,,
+2022-01,2026-12-23,create,zipcode_unit,33617,33037,0708499,,,,
+2022-01,2026-12-23,create,zipcode_unit,33727,33007,0206799,,,,
+2022-01,2026-12-23,create,zipcode_unit,33730,33027,0203699,,,,
+2022-01,2026-12-23,create,zipcode_unit,33779,33074,0310501,,,,
+2022-01,2026-12-23,create,zipcode_unit,33819,33011,3803899,,,,
+2022-01,2026-12-23,create,zipcode_unit,33875,33073,3108899,,,,
+2022-01,2026-12-23,create,zipcode_unit,34486,34114,0004301,,,,
+2022-01,2026-12-23,create,zipcode_unit,34813,34135,0003899,,,,
+2022-01,2026-12-23,create,zipcode_unit,34829,34027,0003802,,,,
+2022-01,2026-12-23,create,zipcode_unit,35300,35006,0006902,,,,
+2022-01,2026-12-23,create,zipcode_unit,35651,35014,0004301,,,,
+2022-01,2026-12-23,create,zipcode_unit,36518,36016,0501299,,,,
+2022-01,2026-12-23,create,zipcode_unit,36692,36002,0305301,,,,
+2022-01,2026-12-23,create,zipcode_unit,37251,37014,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,37410,37239,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,39812,39067,0006999,,,,
+2022-01,2026-12-23,create,zipcode_unit,39815,39067,0004301,,,,
+2022-01,2026-12-23,create,zipcode_unit,40444,40126,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,41890,41031,0007501,,,,
+2022-01,2026-12-23,create,zipcode_unit,42149,42173,0004301,,,,
+2022-01,2026-12-23,create,zipcode_unit,42181,42054,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0003801,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0004301,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0005601,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0006901,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0007501,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0008101,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0009401,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0010801,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0011501,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0012001,,,,
+2022-01,2026-12-23,create,zipcode_unit,42250,42025,0013601,,,,
+2022-01,2026-12-23,create,zipcode_unit,42311,42043,0015401,,,,
+2022-01,2026-12-23,create,zipcode_unit,42313,42195,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,42342,42086,0002201,,,,
+2022-01,2026-12-23,create,zipcode_unit,42351,42007,0002201,,,,
+2022-01,2026-12-23,create,zipcode_unit,43422,43021,0002201,,,,
+2022-01,2026-12-23,create,zipcode_unit,43529,43133,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,43764,43043,0001702,,,,
+2022-01,2026-12-23,create,zipcode_unit,43764,43043,0001703,,,,
+2022-01,2026-12-23,create,zipcode_unit,43764,43043,0006902,,,,
+2022-01,2026-12-23,create,zipcode_unit,43764,43043,0008102,,,,
+2022-01,2026-12-23,create,zipcode_unit,43764,43043,0021302,,,,
+2022-01,2026-12-23,create,zipcode_unit,44131,44264,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,44423,44143,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,44707,44268,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,45215,45199,0003899,,,,
+2022-01,2026-12-23,create,zipcode_unit,45220,45201,0003899,,,,
+2022-01,2026-12-23,create,zipcode_unit,45576,45010,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,45800,45142,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,46190,46214,0006903,,,,
+2022-01,2026-12-23,create,zipcode_unit,46409,46105,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,46813,46096,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,47870,47163,0002299,,,,
+2022-01,2026-12-23,create,zipcode_unit,48140,48006,0002201,,,,
+2022-01,2026-12-23,create,zipcode_unit,48140,48006,0003801,,,,
+2022-01,2026-12-23,create,zipcode_unit,48850,48902,0006999,,,,
+2022-01,2026-12-23,create,zipcode_unit,48990,48044,0001701,,,,
+2022-01,2026-12-23,create,zipcode_unit,49344,49134,0001799,,,,
+2022-01,2026-12-23,create,zipcode_unit,49360,49085,0007599,,,,
+2022-01,2026-12-23,create,zipcode_unit,50011,50297,0008199,,,,
+2022-01,2026-12-23,create,zipcode_unit,50239,50096,0002299,,,,
+2022-01,2026-12-23,delete,zipcode_unit,00040,40223,0002201,,,,
+2022-01,2026-12-23,delete,zipcode_unit,00041,41012,0001799,,,,
+2022-01,2026-12-23,delete,zipcode_unit,00548,05047,0001799,,,,
+2022-01,2026-12-23,delete,zipcode_unit,02600,02025,0001701,,,,
+2022-01,2026-12-23,delete,zipcode_unit,05513,05041,0001799,,,,
+2022-01,2026-12-23,delete,zipcode_unit,08269,08229,0005601,,,,
+2022-01,2026-12-23,delete,zipcode_unit,19284,19011,0003801,,,,
+2022-01,2026-12-23,delete,zipcode_unit,21280,21046,0002299,,,,
+2022-01,2026-12-23,delete,zipcode_unit,21459,21063,0001701,,,,
+2022-01,2026-12-23,delete,zipcode_unit,21760,21005,0001701,,,,
+2022-01,2026-12-23,delete,zipcode_unit,23530,23052,0002299,,,,
+2022-01,2026-12-23,delete,zipcode_unit,28160,28145,0008199,,,,
+2022-01,2026-12-23,delete,zipcode_unit,28223,28123,0018901,,,,
+2022-01,2026-12-23,delete,zipcode_unit,28755,28070,0003899,,,,
+2022-01,2026-12-23,delete,zipcode_unit,29650,29070,0007503,,,,
+2022-01,2026-12-23,delete,zipcode_unit,29651,29070,0007504,,,,
+2022-01,2026-12-23,delete,zipcode_unit,30812,30024,0301499,,,,
+2022-01,2026-12-23,delete,zipcode_unit,30812,30024,0304099,,,,
+2022-01,2026-12-23,delete,zipcode_unit,33314,33076,3004101,,,,
+2022-01,2026-12-23,delete,zipcode_unit,33314,33076,3112701,,,,
+2022-01,2026-12-23,delete,zipcode_unit,38639,38006,0007502,,,,
+2022-01,2026-12-23,delete,zipcode_unit,45930,45099,0002201,,,,
+2022-01,2026-12-23,delete,zipcode_unit,45930,45099,0005601,,,,
+2022-01,2026-12-23,delete,zipcode_unit,45930,45099,0006901,,,,
+2022-01,2026-12-23,delete,zipcode_unit,45930,45099,0010801,,,,
+2022-01,2026-12-23,delete,zipcode_unit,45930,45099,0010802,,,,
+2022-01,2026-12-23,delete,zipcode_unit,45930,45099,0011501,,,,
+2022-01,2026-12-23,delete,zipcode_unit,45930,45099,0014101,,,,
+2022-01,2026-12-23,delete,zipcode_unit,47239,47192,0001701,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,00040,40223,,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,00041,41012,,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,00548,05047,,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,02600,02025,,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,19284,19011,,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,21280,21046,,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,21459,21063,,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,28223,28123,,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,38639,38006,,,,,
+2022-01,2026-12-23,delete,zipcode_municipality,47239,47192,,,,,
+2022-01,2026-12-23,delete,unit,,23052,0002299,*Diseminado*,Caniles,,
+2022-01,2026-12-23,delete,unit,,28070,0003899,*Diseminado*,Cercados-El Lomo (Los),,
+2022-01,2026-12-23,delete,unit,,28145,0008199,*Diseminado*,San Bartolome,,
+2022-01,2026-12-23,delete,unit,,30024,0301499,*Diseminado*,Aviles,,
+2022-01,2026-12-23,delete,unit,,30024,0304099,*Diseminado*,Canaleja (La) Y El Pardo,,
+2022-01,2026-12-23,delete,unit,,33076,3004101,Quintes,Quintes,,
+2022-01,2026-12-23,delete,unit,,33076,3112701,Quintueles,Quintueles,,
+2022-01,2026-12-23,delete,unit,,45099,0002201,Alameda de Mentrida,Alameda de Mentrida,,
+2022-01,2026-12-23,delete,unit,,45099,0005601,Castaño (El),Camino del Cerro,,
+2022-01,2026-12-23,delete,unit,,45099,0006901,Dehesa del Caño,Dehesa del Caño,,
+2022-01,2026-12-23,delete,unit,,45099,0010801,Cerro del Caño,Cerro del Caño,,
+2022-01,2026-12-23,delete,unit,,45099,0010802,Cerro Alto (La Viña),Cerro del Caño,,
+2022-01,2026-12-23,delete,unit,,45099,0011501,Mirador (El),Mirador (El),,
+2022-01,2026-12-23,delete,unit,,45099,0014101,San Nicolas,San Nicolas,,
+2022-07,2026-12-23,create,unit,,01054,0004399,*Diseminado*,Beluntza,,
+2022-07,2026-12-23,create,unit,,01054,0005699,*Diseminado*,Goiuri-Ondona,,
+2022-07,2026-12-23,create,unit,,01054,0006999,*Diseminado*,Inoso,,
+2022-07,2026-12-23,create,unit,,01054,0007599,*Diseminado*,Izarra,,
+2022-07,2026-12-23,create,unit,,01054,0010899,*Diseminado*,Oiardo,,
+2022-07,2026-12-23,create,unit,,02007,0004399,*Diseminado*,Gila (La),,
+2022-07,2026-12-23,create,unit,,03065,0008101,Altamira,Carrus,,
+2022-07,2026-12-23,create,unit,,04006,0006901,Locaiba,Locaiba,,
+2022-07,2026-12-23,create,unit,,06018,0003899,*Diseminado*,Nava (La),,
+2022-07,2026-12-23,create,unit,,09073,0001799,*Diseminado*,Cardeñadijo,,
+2022-07,2026-12-23,create,unit,,09134,0002299,*Diseminado*,Quintanaseca,,
+2022-07,2026-12-23,create,unit,,09256,0001799,*Diseminado*,Boada de Roa,,
+2022-07,2026-12-23,create,unit,,10153,0001799,*Diseminado*,Puerto de Santa Cruz,,
+2022-07,2026-12-23,create,unit,,14028,0001799,*Diseminado*,Fuente la Lancha,,
+2022-07,2026-12-23,create,unit,,15019,0527699,*Diseminado*,Rio de Loenzo (O),,
+2022-07,2026-12-23,create,unit,,15023,0303501,Granxa (A),Granxa (A),,
+2022-07,2026-12-23,create,unit,,15023,0306601,Pallares,Pallares,,
+2022-07,2026-12-23,create,unit,,15023,0307201,Raices de Abaixo,Raices de Abaixo,,
+2022-07,2026-12-23,create,unit,,15023,0308801,Raices de Arriba,Raices de Arriba,,
+2022-07,2026-12-23,create,unit,,15023,0608501,Toba de Abaixo,Toba de Abaixo,,
+2022-07,2026-12-23,create,unit,,15032,0252901,Mingueiras (As),Mingueiras (As),,
+2022-07,2026-12-23,create,unit,,15041,0351399,*Diseminado*,Avieira (A),,
+2022-07,2026-12-23,create,unit,,15041,0817599,*Diseminado*,Areal (O),,
+2022-07,2026-12-23,create,unit,,15041,0818199,*Diseminado*,Aveneira (A),,
+2022-07,2026-12-23,create,unit,,15041,0819499,*Diseminado*,Braña (A),,
+2022-07,2026-12-23,create,unit,,15041,0820899,*Diseminado*,Chanceira (A),,
+2022-07,2026-12-23,create,unit,,15041,0821599,*Diseminado*,Corredoira (A),,
+2022-07,2026-12-23,create,unit,,15041,0822099,*Diseminado*,Feal (O),,
+2022-07,2026-12-23,create,unit,,15041,0823699,*Diseminado*,Peon (O),,
+2022-07,2026-12-23,create,unit,,15041,0824199,*Diseminado*,Rabadeira (A),,
+2022-07,2026-12-23,create,unit,,15074,0705999,*Diseminado*,Oin,,
+2022-07,2026-12-23,create,unit,,15081,0216501,Lameira (A),Lameira (A),,
+2022-07,2026-12-23,create,unit,,15081,0419801,Foxo (O),Foxo (O),,
+2022-07,2026-12-23,create,unit,,15081,0442001,Poelle,Poelle,,
+2022-07,2026-12-23,create,unit,,15081,0448901,Santo Estevo,Santo Estevo,,
+2022-07,2026-12-23,create,unit,,15081,0456401,Vilachave,Vilachave,,
+2022-07,2026-12-23,create,unit,,17163,0005601,Sant Medir,Sant Medir,,
+2022-07,2026-12-23,create,unit,,19188,0001799,*Diseminado*,Mochales,,
+2022-07,2026-12-23,create,unit,,20011,0002299,*Diseminado*,Basalde,,
+2022-07,2026-12-23,create,unit,,20011,0003899,*Diseminado*,Galartza,,
+2022-07,2026-12-23,create,unit,,20011,0004399,*Diseminado*,Irimoegibarrena,,
+2022-07,2026-12-23,create,unit,,20011,0005699,*Diseminado*,Irimoegigoena,,
+2022-07,2026-12-23,create,unit,,20011,0006999,*Diseminado*,Lizarraga,,
+2022-07,2026-12-23,create,unit,,20011,0007599,*Diseminado*,Uzarraga,,
+2022-07,2026-12-23,create,unit,,20074,0008199,*Diseminado*,Aldaiegia,,
+2022-07,2026-12-23,create,unit,,20074,0009499,*Diseminado*,Agirre,,
+2022-07,2026-12-23,create,unit,,20074,0010899,*Diseminado*,Arane,,
+2022-07,2026-12-23,create,unit,,20074,0011599,*Diseminado*,Aritzeta,,
+2022-07,2026-12-23,create,unit,,20074,0012099,*Diseminado*,Askarruntz,,
+2022-07,2026-12-23,create,unit,,20074,0013699,*Diseminado*,Goiauzoa,,
+2022-07,2026-12-23,create,unit,,20074,0014199,*Diseminado*,San Juan,,
+2022-07,2026-12-23,create,unit,,21018,0002299,*Diseminado*,Traslasierra,,
+2022-07,2026-12-23,create,unit,,22189,0006999,*Diseminado*,Puyarruego,,
+2022-07,2026-12-23,create,unit,,23091,0005699,*Diseminado*,Torres de Albanchez,,
+2022-07,2026-12-23,create,unit,,24076,0011599,*Diseminado*,Ruiforco de Torio,,
+2022-07,2026-12-23,create,unit,,25161,0005699,*Diseminado*,Hortoneda,,
+2022-07,2026-12-23,create,unit,,25161,0006999,*Diseminado*,Pessonada,,
+2022-07,2026-12-23,create,unit,,25192,0008199,*Diseminado*,Altadill,,
+2022-07,2026-12-23,create,unit,,27016,1813599,*Diseminado*,Fixos,,
+2022-07,2026-12-23,create,unit,,27020,1707599,*Diseminado*,Corda (A),,
+2022-07,2026-12-23,create,unit,,27048,0307299,*Diseminado*,Cruces (As),,
+2022-07,2026-12-23,create,unit,,27048,0308899,*Diseminado*,Vides (As),,
+2022-07,2026-12-23,create,unit,,27048,0611999,*Diseminado*,Couso (O),,
+2022-07,2026-12-23,create,unit,,27048,0612401,Ermida de Vilaboa,Ermida de Vilaboa,,
+2022-07,2026-12-23,create,unit,,27052,0519701,Veiga (A),Veiga (A),,
+2022-07,2026-12-23,create,unit,,28009,0011501,Dehesa Nueva,Dehesa Nueva,,
+2022-07,2026-12-23,create,unit,,28145,0008102,Tesoro (El),San Bartolome,,
+2022-07,2026-12-23,create,unit,,29008,0001711,Alhaurín Golf,Alhaurin El Grande,,
+2022-07,2026-12-23,create,unit,,31003,0001799,*Diseminado*,Abaurregaina / Abaurrea A,,
+2022-07,2026-12-23,create,unit,,31040,0301499,*Diseminado*,Amalain / Amaláin,,
+2022-07,2026-12-23,create,unit,,31159,0001799,*Diseminado*,Lumbier,,
+2022-07,2026-12-23,create,unit,,32009,1301101,Vilobal,Vilobal,,
+2022-07,2026-12-23,create,unit,,32015,0001799,*Diseminado*,Outardepregos,,
+2022-07,2026-12-23,create,unit,,32015,0301499,*Diseminado*,Cambela,,
+2022-07,2026-12-23,create,unit,,32021,0602601,Ribas,Ribas,,
+2022-07,2026-12-23,create,unit,,33021,0412699,*Diseminado*,Gayuelos,,
+2022-07,2026-12-23,create,unit,,33031,0813899,*Diseminado*,Llaneces,,
+2022-07,2026-12-23,create,unit,,33037,0906099,*Diseminado*,Collá (La),,
+2022-07,2026-12-23,create,unit,,33049,1218499,*Diseminado*,Solapeñe,,
+2022-07,2026-12-23,create,unit,,33049,1510099,*Diseminado*,Villanueva,,
+2022-07,2026-12-23,create,unit,,33049,1907399,*Diseminado*,Villar de Güergu,,
+2022-07,2026-12-23,create,unit,,33051,0113599,*Diseminado*,Devesa (La),,
+2022-07,2026-12-23,create,unit,,33051,0114099,*Diseminado*,Rebollal (El),,
+2022-07,2026-12-23,create,unit,,33071,0304099,*Diseminado*,Arruñada (A),,
+2022-07,2026-12-23,create,unit,,33076,3306499,*Diseminado*,Cueva (La),,
+2022-07,2026-12-23,create,unit,,34174,0002299,*Diseminado*,Santoyo,,
+2022-07,2026-12-23,create,unit,,40030,0001799,*Diseminado*,Bernardos,,
+2022-07,2026-12-23,create,unit,,40069,0001799,*Diseminado*,Donhierro,,
+2022-07,2026-12-23,create,unit,,40905,0001799,*Diseminado*,Cuevas de Provanco,,
+2022-07,2026-12-23,create,unit,,44088,0001799,*Diseminado*,Cuba (La),,
+2022-07,2026-12-23,create,unit,,44167,0001799,*Diseminado*,Obon,,
+2022-07,2026-12-23,create,unit,,45038,0004399,*Diseminado*,Chaparral,,
+2022-07,2026-12-23,create,unit,,46169,0001702,Paz (La),Mislata,,
+2022-07,2026-12-23,create,unit,,46213,0030499,*Diseminado*,El Rebollar,,
+2022-07,2026-12-23,create,unit,,49029,0001799,*Diseminado*,Burganes de Valverde,,
+2022-07,2026-12-23,create,unit,,49071,0003899,*Diseminado*,Brandilanes,,
+2022-07,2026-12-23,create,unit,,49170,0001799,*Diseminado*,Quintanilla de Urz,,
+2022-07,2026-12-23,update,unit,,03027,0001701,Beniardà,Beniardà,Beniarda,Beniarda
+2022-07,2026-12-23,update,unit,,03027,0001799,*Diseminado*,Beniardà,*Diseminado*,Beniarda
+2022-07,2026-12-23,update,unit,,03042,0001701,Alcasar,"Poble Nou de Benitatxell,",Alcasar,Benitachell/Poble Nou de
+2022-07,2026-12-23,update,unit,,03042,0001702,"Poble Nou de Benitatxell,","Poble Nou de Benitatxell,",Benitachell/Poble Nou de,Benitachell/Poble Nou de
+2022-07,2026-12-23,update,unit,,03042,0001703,Calistros-Asegador,"Poble Nou de Benitatxell,",Calistros-Asegador,Benitachell/Poble Nou de
+2022-07,2026-12-23,update,unit,,03042,0001704,Cumbre del Sol,"Poble Nou de Benitatxell,",Cumbre del Sol,Benitachell/Poble Nou de
+2022-07,2026-12-23,update,unit,,03042,0001705,Fonts (Les),"Poble Nou de Benitatxell,",Fonts (Les),Benitachell/Poble Nou de
+2022-07,2026-12-23,update,unit,,03042,0001706,Raco Nadal,"Poble Nou de Benitatxell,",Raco Nadal,Benitachell/Poble Nou de
+2022-07,2026-12-23,update,unit,,03042,0001799,*Diseminado*,"Poble Nou de Benitatxell,",*Diseminado*,Benitachell/Poble Nou de
+2022-07,2026-12-23,update,unit,,03051,0001701,"Camp de Mirra, El/Campo D","Camp de Mirra, El/Campo",Campo de Mirra/Camp de Mi,Campo de Mirra/Camp de Mi
+2022-07,2026-12-23,update,unit,,03051,0001799,*Diseminado*,"Camp de Mirra, El/Campo",*Diseminado*,Campo de Mirra/Camp de Mi
+2022-07,2026-12-23,update,unit,,03083,0001701,Xixona/Jijona,Xixona/Jijona,Xixona,Xixona
+2022-07,2026-12-23,update,unit,,03083,0001799,*Diseminado*,Xixona/Jijona,*Diseminado*,Xixona
+2022-07,2026-12-23,update,unit,,03084,0001701,"Orxa, L'/Lorcha","Orxa, L'/Lorcha",Lorcha/Orxa (L'),Lorcha/Orxa (L')
+2022-07,2026-12-23,update,unit,,03084,0001799,*Diseminado*,"Orxa, L'/Lorcha",*Diseminado*,Lorcha/Orxa (L')
+2022-07,2026-12-23,update,unit,,03089,0004301,Monòver/Monóvar,Monòver/Monóvar,Monóvar/Monòver,Monóvar/Monòver
+2022-07,2026-12-23,update,unit,,03089,0004302,Alquebla,Monòver/Monóvar,Alquebla,Monóvar/Monòver
+2022-07,2026-12-23,update,unit,,03089,0004399,*Diseminado*,Monòver/Monóvar,*Diseminado*,Monóvar/Monòver
+2022-07,2026-12-23,update,unit,,03132,0001701,"Torre de Les Maçanes, La/","Torre de Les Maçanes, La/",Torremanzanas/Torre de Le,Torremanzanas/Torre de Le
+2022-07,2026-12-23,update,unit,,03132,0001799,*Diseminado*,"Torre de Les Maçanes, La/",*Diseminado*,Torremanzanas/Torre de Le
+2022-07,2026-12-23,update,unit,,08062,0004301,Pinedes de Castellnou,Pinedes de Castellnou,Pinedas de Castellnou,Pinedas de Castellnou
+2022-07,2026-12-23,update,unit,,08107,0001701,Nucli Urbà,Pla (El),Nucli Urba,Pla (El)
+2022-07,2026-12-23,update,unit,,08107,0001704,Barri Ballestà,Pla (El),Barri Ballesta,Pla (El)
+2022-07,2026-12-23,update,unit,,08107,0002204,Pineda del Vallès,Serra (La),Pineda del Valles,Serra (La)
+2022-07,2026-12-23,update,unit,,08107,0019201,Can Lledó,Palaudàries,Can Lledo,Palaudàries
+2022-07,2026-12-23,update,unit,,12104,0003801,Peñalva,Peñalba,Peñalva,Peñalva
+2022-07,2026-12-23,update,unit,,15007,0102101,Castro (O),Castro (O),Castro,Castro
+2022-07,2026-12-23,update,unit,,15007,0110701,San Vicenzo,San Vicenzo,San Vicente,San Vicente
+2022-07,2026-12-23,update,unit,,15007,0203601,Tarroeira (A),Tarroeira (A),Tarroeira,Tarroeira
+2022-07,2026-12-23,update,unit,,15007,0304001,Lameiro (O),Lameiro (O),Lameiro,Lameiro
+2022-07,2026-12-23,update,unit,,15007,0401301,Barro de Abaixo (O),Barro de Abaixo (O),Barro de Abaixo,Barro de Abaixo
+2022-07,2026-12-23,update,unit,,15007,0402801,Barro de Arriba (O),Barro de Arriba (O),Barro de Arriba,Barro de Arriba
+2022-07,2026-12-23,update,unit,,15007,0403499,*Diseminado*,Campo (O),*Diseminado*,Campo
+2022-07,2026-12-23,update,unit,,15007,0404999,*Diseminado*,Sino (O),*Diseminado*,Sino
+2022-07,2026-12-23,update,unit,,15007,0504801,Pazo (O),Pazo (O),Pazo,Pazo
+2022-07,2026-12-23,update,unit,,15007,0601101,Agromaior,Agromaior,Agramaior,Agramaior
+2022-07,2026-12-23,update,unit,,15007,0602699,*Diseminado*,Barreiros (Os),*Diseminado*,Barreiros
+2022-07,2026-12-23,update,unit,,15007,0606301,Outeiro (O),Outeiro (O),Outeiro,Outeiro
+2022-07,2026-12-23,update,unit,,15007,0607999,*Diseminado*,Piolla (A),*Diseminado*,Piolla
+2022-07,2026-12-23,update,unit,,15007,0701001,Hedreira (A),Hedreira (A),Edreira,Edreira
+2022-07,2026-12-23,update,unit,,15007,0702501,Ermida (A),Ermida (A),Ermida,Ermida
+2022-07,2026-12-23,update,unit,,15007,0801901,Alde (O),Alde (O),Alde,Alde
+2022-07,2026-12-23,update,unit,,15007,0802499,*Diseminado*,Estibadiña,*Diseminado*,Estivadiña
+2022-07,2026-12-23,update,unit,,15007,0902301,Castro (O),Castro (O),Castro,Castro
+2022-07,2026-12-23,update,unit,,15007,1102801,Seilan (O),Seilan (O),Seilan,Seilan
+2022-07,2026-12-23,update,unit,,15007,1106599,*Diseminado*,Rucheiro (O),*Diseminado*,Rucheiro
+2022-07,2026-12-23,update,unit,,15007,1202799,*Diseminado*,Canle (O),*Diseminado*,Canle
+2022-07,2026-12-23,update,unit,,15007,1204801,Couto Carballo (O),Couto Carballo (O),Couto Carballo,Couto Carballo
+2022-07,2026-12-23,update,unit,,15007,1205101,Cruceiro (O),Cruceiro (O),Cruceiro,Cruceiro
+2022-07,2026-12-23,update,unit,,15007,1301199,*Diseminado*,Bafaduira,*Diseminado*,Bafadoira
+2022-07,2026-12-23,update,unit,,15007,1303201,Carballeira (A),Carballeira (A),Carballeira,Carballeira
+2022-07,2026-12-23,update,unit,,15007,1304799,*Diseminado*,Costa (A),*Diseminado*,Costa
+2022-07,2026-12-23,update,unit,,15007,1307999,*Diseminado*,Loureiro Pequeno (O),*Diseminado*,Loureiro
+2022-07,2026-12-23,update,unit,,15007,1309801,Riba (A),Riba (A),Riba,Riba
+2022-07,2026-12-23,update,unit,,15007,1401001,Cruz (A),Cruz (A),Cruz,Cruz
+2022-07,2026-12-23,update,unit,,15007,1402599,*Diseminado*,Choupana (A),*Diseminado*,Choupana
+2022-07,2026-12-23,update,unit,,15007,1404699,*Diseminado*,Failde (O),*Diseminado*,Failde
+2022-07,2026-12-23,update,unit,,15008,0404999,*Diseminado*,Corral Da Igrexa (O),*Diseminado*,Corral de Igrexa (O)
+2022-07,2026-12-23,update,unit,,15029,0803001,Piñeiro (O),Piñeiro (O),Piñeiro,Piñeiro
+2022-07,2026-12-23,update,unit,,15032,0230299,*Diseminado*,Eirixe (A),*Diseminado*,Eirexe (A)
+2022-07,2026-12-23,update,unit,,15034,0102101,Boudañeira (A),Boudañeira (A),Boudañeira,Boudañeira
+2022-07,2026-12-23,update,unit,,15034,0103701,Campo de Berdeogas (O),Campo de Berdeogas (O),Campo de Berdeogas,Campo de Berdeogas
+2022-07,2026-12-23,update,unit,,15034,0105501,Farrapa (A),Farrapa (A),Farrapa,Farrapa
+2022-07,2026-12-23,update,unit,,15034,0107401,Pedriña (A),Pedriña (A),Pedriña,Pedriña
+2022-07,2026-12-23,update,unit,,15034,0110701,Vacariza (A),Vacariza (A),Vacariza,Vacariza
+2022-07,2026-12-23,update,unit,,15034,0202099,*Diseminado*,Brazal (O),*Diseminado*,Brazal
+2022-07,2026-12-23,update,unit,,15034,0204199,*Diseminado*,Carballa (A),*Diseminado*,Carballa
+2022-07,2026-12-23,update,unit,,15034,0205401,Carboal (O),Carboal (O),Carboal,Carboal
+2022-07,2026-12-23,update,unit,,15034,0206701,Casanova (A),Casanova (A),Casanova,Casanova
+2022-07,2026-12-23,update,unit,,15034,0210601,Filgueira (A),Filgueira (A),Filgueira,Filgueira
+2022-07,2026-12-23,update,unit,,15034,0216599,*Diseminado*,Teixoeiras (As),*Diseminado*,Teixoeiras
+2022-07,2026-12-23,update,unit,,15034,0304099,*Diseminado*,Carizas (As),*Diseminado*,Carizas
+2022-07,2026-12-23,update,unit,,15034,0401399,*Diseminado*,Covas (As),*Diseminado*,Covas
+2022-07,2026-12-23,update,unit,,15034,0402801,Ezaro (O),Ezaro (O),Ezaro,Ezaro
+2022-07,2026-12-23,update,unit,,15034,0501299,*Diseminado*,Boudañeira (A),*Diseminado*,Boudañeira
+2022-07,2026-12-23,update,unit,,15034,0502799,*Diseminado*,Couquiño (O),*Diseminado*,Couquiño
+2022-07,2026-12-23,update,unit,,15034,0503301,Logoso (O),Logoso (O),Logoso,Logoso
+2022-07,2026-12-23,update,unit,,15034,0506401,Rebouta (A),Rebouta (A),Rebouta,Rebouta
+2022-07,2026-12-23,update,unit,,15034,0508601,Touzas (As),Touzas (As),Touzas,Touzas
+2022-07,2026-12-23,update,unit,,15034,0602699,*Diseminado*,Ponte Olveira (A),*Diseminado*,Ponte-Olveira
+2022-07,2026-12-23,update,unit,,15034,0710199,*Diseminado*,Senra (A),*Diseminado*,Senra
+2022-07,2026-12-23,update,unit,,15041,1102801,Cardosas (As),Cardosas (As),Cardosas,Cardosas (As)
+2022-07,2026-12-23,update,unit,,15045,0107401,Espigas-Vilaferreiros,Espigas-Vilaferreiros,Espigas-Vilaferreiros (Nu,Espigas-Vilaferreiros
+2022-07,2026-12-23,update,unit,,15053,0103701,Cruceiro (O),Cruceiro (O),Cruceiro,Cruceiro
+2022-07,2026-12-23,update,unit,,15053,0104299,*Diseminado*,Leston de Abaixo,*Diseminado*,Leston Abaixo
+2022-07,2026-12-23,update,unit,,15053,0804501,Leston de Arriba,Leston de Arriba,Leston Arriba,Leston Arriba
+2022-07,2026-12-23,update,unit,,15057,0101601,Valbargos,Valbargos,Balbargos,Balbargos
+2022-07,2026-12-23,update,unit,,15057,0410401,Pereiro de Abaixo (O),Pereiro de Abaixo (O),Pereiro de Abaixo (O) (Nu,Pereiro de Abaixo (O)
+2022-07,2026-12-23,update,unit,,15057,0411101,Pereiro de Arriba (O),Pereiro de Arriba (O),Pereiro de Arriba (O) (Nu,Pereiro de Arriba (O)
+2022-07,2026-12-23,update,unit,,15057,0512501,Ponte Nafonso,Ponte Nafonso,Pontenafonso,Pontenafonso
+2022-07,2026-12-23,update,unit,,15059,0104201,Barcula (A),Barcula (A),Barcula,Barcula
+2022-07,2026-12-23,update,unit,,15059,0106801,Canedo (O),Canedo (O),Canedo,Canedo
+2022-07,2026-12-23,update,unit,,15059,0107499,*Diseminado*,Carballeira (A),*Diseminado*,Carballeira
+2022-07,2026-12-23,update,unit,,15059,0108099,*Diseminado*,Carreira (A),*Diseminado*,Carreira
+2022-07,2026-12-23,update,unit,,15059,0109399,*Diseminado*,Carrucheiros (Os),*Diseminado*,Carrucheiros
+2022-07,2026-12-23,update,unit,,15059,0110799,*Diseminado*,Castro (O),*Diseminado*,Castro
+2022-07,2026-12-23,update,unit,,15059,0111499,*Diseminado*,Hedra (A),*Diseminado*,Edra
+2022-07,2026-12-23,update,unit,,15059,0113599,*Diseminado*,Fraga (A),*Diseminado*,Fraga
+2022-07,2026-12-23,update,unit,,15059,0116699,*Diseminado*,Mamoas (As),*Diseminado*,Mamoas
+2022-07,2026-12-23,update,unit,,15059,0117201,Meson Do Vento (O),Meson Do Vento (O),Meson Do Vento,Meson Do Vento
+2022-07,2026-12-23,update,unit,,15059,0121299,*Diseminado*,Pazo (O),*Diseminado*,Pazo
+2022-07,2026-12-23,update,unit,,15059,0124899,*Diseminado*,Porto (O),*Diseminado*,Porto
+2022-07,2026-12-23,update,unit,,15059,0125199,*Diseminado*,Raposeiras (As),*Diseminado*,Raposeiras
+2022-07,2026-12-23,update,unit,,15059,0126499,*Diseminado*,Reboira (A),*Diseminado*,Reboira
+2022-07,2026-12-23,update,unit,,15059,0127099,*Diseminado*,Salgueira (A),*Diseminado*,Salgueira
+2022-07,2026-12-23,update,unit,,15059,0128601,Seixo (O),Seixo (O),Seixo,Seixo
+2022-07,2026-12-23,update,unit,,15059,0201599,*Diseminado*,Aldeiña (A),*Diseminado*,Aldeiña
+2022-07,2026-12-23,update,unit,,15059,0202099,*Diseminado*,Baltares (Os),*Diseminado*,Baltares
+2022-07,2026-12-23,update,unit,,15059,0204199,*Diseminado*,Cruceiro (O),*Diseminado*,Cruceiro
+2022-07,2026-12-23,update,unit,,15059,0206799,*Diseminado*,Lagos (Os),*Diseminado*,Lagos
+2022-07,2026-12-23,update,unit,,15059,0207399,*Diseminado*,Loureiro (O),*Diseminado*,Loureiros
+2022-07,2026-12-23,update,unit,,15059,0208999,*Diseminado*,Mandaios,*Diseminado*,Mandayos
+2022-07,2026-12-23,update,unit,,15059,0210699,*Diseminado*,Pardos (Os),*Diseminado*,Pardos
+2022-07,2026-12-23,update,unit,,15059,0213499,*Diseminado*,Uzal (O),*Diseminado*,Uzal
+2022-07,2026-12-23,update,unit,,15059,0214999,*Diseminado*,Bieites,*Diseminado*,Vieites
+2022-07,2026-12-23,update,unit,,15059,0301401,Aldea de Baixo,Aldea de Baixo,Aldea de Abaixo,Aldea de Abaixo
+2022-07,2026-12-23,update,unit,,15059,0304001,Ermida (A),Ermida (A),Hermida,Hermida
+2022-07,2026-12-23,update,unit,,15059,0305399,*Diseminado*,Igrexa (A),*Diseminado*,Iglesia
+2022-07,2026-12-23,update,unit,,15059,0309101,Souto (O),Souto (O),Souto,Souto
+2022-07,2026-12-23,update,unit,,15059,0401399,*Diseminado*,Aneiro (O),*Diseminado*,Aneiro
+2022-07,2026-12-23,update,unit,,15059,0403499,*Diseminado*,Bouciña (A),*Diseminado*,Bouciña
+2022-07,2026-12-23,update,unit,,15059,0404999,*Diseminado*,Canle (A),*Diseminado*,Canle
+2022-07,2026-12-23,update,unit,,15059,0406599,*Diseminado*,Casavella (A),*Diseminado*,Casabella
+2022-07,2026-12-23,update,unit,,15059,0411199,*Diseminado*,Gorita (A),*Diseminado*,Gorita
+2022-07,2026-12-23,update,unit,,15059,0412699,*Diseminado*,Lameiros (Os),*Diseminado*,Lameiros
+2022-07,2026-12-23,update,unit,,15059,0416399,*Diseminado*,Pereiro (O),*Diseminado*,Pereiro
+2022-07,2026-12-23,update,unit,,15059,0417999,*Diseminado*,Pombas (As),*Diseminado*,Pombas
+2022-07,2026-12-23,update,unit,,15059,0419899,*Diseminado*,Pomariño (O),*Diseminado*,Pumariño
+2022-07,2026-12-23,update,unit,,15059,0420299,*Diseminado*,Ramos (Os),*Diseminado*,Ramos
+2022-07,2026-12-23,update,unit,,15059,0421901,Rua (A),Rua (A),Rua,Rua
+2022-07,2026-12-23,update,unit,,15059,0422499,*Diseminado*,Tiopeira (A),*Diseminado*,Tiopeira
+2022-07,2026-12-23,update,unit,,15059,0425899,*Diseminado*,Verdeal (O),*Diseminado*,Verdial
+2022-07,2026-12-23,update,unit,,15059,0501299,*Diseminado*,Altiboia (A),*Diseminado*,Altiboya
+2022-07,2026-12-23,update,unit,,15059,0504899,*Diseminado*,Castiñeira (A),*Diseminado*,Castiñeira
+2022-07,2026-12-23,update,unit,,15059,0506401,Castro (O),Castro (O),Castro,Castro
+2022-07,2026-12-23,update,unit,,15059,0509999,*Diseminado*,Espiñeira (A),*Diseminado*,Espiñeira
+2022-07,2026-12-23,update,unit,,15059,0514601,Pedreira (A),Pedreira (A),Pedreira,Pedreira
+2022-07,2026-12-23,update,unit,,15059,0515999,*Diseminado*,Portela (A),*Diseminado*,Portela
+2022-07,2026-12-23,update,unit,,15059,0517801,Vilasenin,Vilasenin,Villasenin,Villasenin
+2022-07,2026-12-23,update,unit,,15059,0601199,*Diseminado*,Agromaior,*Diseminado*,Agromayor
+2022-07,2026-12-23,update,unit,,15059,0602699,*Diseminado*,Altiboia (A),*Diseminado*,Altiboya
+2022-07,2026-12-23,update,unit,,15059,0604799,*Diseminado*,Camiño (O),*Diseminado*,Camiño
+2022-07,2026-12-23,update,unit,,15059,0605099,*Diseminado*,Couto (O),*Diseminado*,Couto
+2022-07,2026-12-23,update,unit,,15059,0606399,*Diseminado*,Cruz (A),*Diseminado*,Cruz
+2022-07,2026-12-23,update,unit,,15059,0608599,*Diseminado*,Xermiñas,*Diseminado*,Germiñas
+2022-07,2026-12-23,update,unit,,15059,0609899,*Diseminado*,Agrela (A),*Diseminado*,Grela
+2022-07,2026-12-23,update,unit,,15059,0610299,*Diseminado*,Igrexa (A),*Diseminado*,Iglesia
+2022-07,2026-12-23,update,unit,,15059,0611999,*Diseminado*,Pazo (O),*Diseminado*,Pazo
+2022-07,2026-12-23,update,unit,,15059,0613001,Vilagudin,Vilagudin,Villagudin,Villagudin
+2022-07,2026-12-23,update,unit,,15059,0702501,Cruceiro (O),Cruceiro (O),Cruceiro,Cruceiro
+2022-07,2026-12-23,update,unit,,15059,0704699,*Diseminado*,Igrexa (A),*Diseminado*,Iglesia
+2022-07,2026-12-23,update,unit,,15059,0709799,*Diseminado*,Piñeiro (O),*Diseminado*,Piñeiro
+2022-07,2026-12-23,update,unit,,15059,0710199,*Diseminado*,Poza (A),*Diseminado*,Poza
+2022-07,2026-12-23,update,unit,,15059,0711899,*Diseminado*,Seixo (O),*Diseminado*,Seixo
+2022-07,2026-12-23,update,unit,,15059,0712399,*Diseminado*,Souto (O),*Diseminado*,Souto
+2022-07,2026-12-23,update,unit,,15059,0713999,*Diseminado*,Tralorrio,*Diseminado*,Tras Do Rio
+2022-07,2026-12-23,update,unit,,15059,0715799,*Diseminado*,Vilar (O),*Diseminado*,Vilar
+2022-07,2026-12-23,update,unit,,15059,0802499,*Diseminado*,Carras (Os),*Diseminado*,Carras
+2022-07,2026-12-23,update,unit,,15059,0804501,Costa (A),Costa (A),Costa,Costa
+2022-07,2026-12-23,update,unit,,15059,0805899,*Diseminado*,Chan (O),*Diseminado*,Chan
+2022-07,2026-12-23,update,unit,,15059,0807701,Guindibo,Guindibo,Guindiboo,Guindiboo
+2022-07,2026-12-23,update,unit,,15059,0808301,Igrexa (A),Igrexa (A),Iglesia,Iglesia
+2022-07,2026-12-23,update,unit,,15059,0809699,*Diseminado*,Piñeiro (O),*Diseminado*,Piñeiro
+2022-07,2026-12-23,update,unit,,15059,0812201,Sobreira (A),Sobreira (A),Sobreira,Sobreira
+2022-07,2026-12-23,update,unit,,15059,0901899,*Diseminado*,Alto (O),*Diseminado*,Alto
+2022-07,2026-12-23,update,unit,,15059,0902301,Valado (O),Valado (O),Balado,Balado
+2022-07,2026-12-23,update,unit,,15059,0903901,Casal (O),Casal (O),Casal,Casal
+2022-07,2026-12-23,update,unit,,15059,0904401,Casillas (As),Casillas (As),Casillas,Casillas
+2022-07,2026-12-23,update,unit,,15059,0905799,*Diseminado*,Castiñeira (A),*Diseminado*,Castiñeira
+2022-07,2026-12-23,update,unit,,15059,0906001,Castro (O),Castro (O),Castro,Castro
+2022-07,2026-12-23,update,unit,,15059,0909501,Espenica (A),Espenica (A),Espenica,Espenica
+2022-07,2026-12-23,update,unit,,15059,0910999,*Diseminado*,Fabrica (A),*Diseminado*,Fabrica
+2022-07,2026-12-23,update,unit,,15059,0911601,Fraga Da Galiña (A),Fraga Da Galiña (A),Fraga Gallina,Fraga Gallina
+2022-07,2026-12-23,update,unit,,15059,0919399,*Diseminado*,Bidueiro (O),*Diseminado*,Vidueiro
+2022-07,2026-12-23,update,unit,,15059,0920799,*Diseminado*,Vilar (O),*Diseminado*,Vilar
+2022-07,2026-12-23,update,unit,,15059,0922901,Vilaverde,Vilaverde,Villaverde,Villaverde
+2022-07,2026-12-23,update,unit,,15059,1001499,*Diseminado*,Ponte Quinin (A),*Diseminado*,Aquinin
+2022-07,2026-12-23,update,unit,,15059,1002999,*Diseminado*,Carballeira (A),*Diseminado*,Carballeira
+2022-07,2026-12-23,update,unit,,15059,1004001,Castro (O),Castro (O),Castro,Castro
+2022-07,2026-12-23,update,unit,,15059,1007201,Estacion (A),Estacion (A),Estacion,Estacion
+2022-07,2026-12-23,update,unit,,15059,1008899,*Diseminado*,Fontenlas (As),*Diseminado*,Fontenlas
+2022-07,2026-12-23,update,unit,,15059,1009101,Agrela (A),Agrela (A),Grela,Grela
+2022-07,2026-12-23,update,unit,,15059,1010501,Pazo (O),Pazo (O),Pazo,Pazo
+2022-07,2026-12-23,update,unit,,15059,1012799,*Diseminado*,Rego (O),*Diseminado*,Rego
+2022-07,2026-12-23,update,unit,,15059,1013399,*Diseminado*,Valiño (O),*Diseminado*,Valiño
+2022-07,2026-12-23,update,unit,,15059,1101399,*Diseminado*,Carabelos (Os),*Diseminado*,Carabelos
+2022-07,2026-12-23,update,unit,,15059,1102899,*Diseminado*,Carballo (O),*Diseminado*,Carballo
+2022-07,2026-12-23,update,unit,,15059,1103499,*Diseminado*,Casanova (A),*Diseminado*,Casanova
+2022-07,2026-12-23,update,unit,,15059,1107101,Guindibo de Riba,Guindibo de Riba,Guindiboo de Arriba,Guindiboo de Arriba
+2022-07,2026-12-23,update,unit,,15059,1108701,Eirexe (A),Eirexe (A),Iglesia,Iglesia
+2022-07,2026-12-23,update,unit,,15059,1109099,*Diseminado*,Lamela (A),*Diseminado*,Lamela
+2022-07,2026-12-23,update,unit,,15059,1110499,*Diseminado*,Ludiño de Baixo (O),*Diseminado*,Ludiño de Abaixo
+2022-07,2026-12-23,update,unit,,15059,1111199,*Diseminado*,Ludiño de Riba (O),*Diseminado*,Ludiño de Arriba
+2022-07,2026-12-23,update,unit,,15059,1112699,*Diseminado*,Mendo (O),*Diseminado*,Mendo
+2022-07,2026-12-23,update,unit,,15059,1114799,*Diseminado*,Poza (A),*Diseminado*,Poza
+2022-07,2026-12-23,update,unit,,15059,1115001,Rua (A),Rua (A),Rua,Rua
+2022-07,2026-12-23,update,unit,,15059,1116399,*Diseminado*,Soutozar,*Diseminado*,Souto de Zas
+2022-07,2026-12-23,update,unit,,15059,1202701,Calle (A),Calle (A),Calle,Calle
+2022-07,2026-12-23,update,unit,,15059,1203399,*Diseminado*,Costa (A),*Diseminado*,Costa
+2022-07,2026-12-23,update,unit,,15059,1204801,Lavandeira de Baixo,Lavandeira de Baixo,Labandeira de Abaixo,Labandeira de Abaixo
+2022-07,2026-12-23,update,unit,,15059,1205199,*Diseminado*,Lavandeira de Riba,*Diseminado*,Labandeira de Arriba
+2022-07,2026-12-23,update,unit,,15059,1207099,*Diseminado*,Pardiñas (As),*Diseminado*,Pardiñas
+2022-07,2026-12-23,update,unit,,15059,1208699,*Diseminado*,Piñeiro (O),*Diseminado*,Piñeiro
+2022-07,2026-12-23,update,unit,,15059,1209999,*Diseminado*,Senra (A),*Diseminado*,Senra
+2022-07,2026-12-23,update,unit,,15059,1302699,*Diseminado*,Ameixeira (A),*Diseminado*,Ameixeira
+2022-07,2026-12-23,update,unit,,15059,1303299,*Diseminado*,Armada (A),*Diseminado*,Armada
+2022-07,2026-12-23,update,unit,,15059,1304701,Campo Do Sino,Campo Do Sino,Campo del Sino,Campo del Sino
+2022-07,2026-12-23,update,unit,,15059,1305099,*Diseminado*,Carballo (O),*Diseminado*,Carballo
+2022-07,2026-12-23,update,unit,,15059,1306399,*Diseminado*,Casal (O),*Diseminado*,Casal
+2022-07,2026-12-23,update,unit,,15059,1307999,*Diseminado*,Casanova (A),*Diseminado*,Casanova
+2022-07,2026-12-23,update,unit,,15059,1308599,*Diseminado*,Castro (O),*Diseminado*,Castro
+2022-07,2026-12-23,update,unit,,15059,1309899,*Diseminado*,Cesteña (A),*Diseminado*,Cesteña
+2022-07,2026-12-23,update,unit,,15059,1310299,*Diseminado*,Corredoiras (As),*Diseminado*,Corredoiras
+2022-07,2026-12-23,update,unit,,15059,1312499,*Diseminado*,Igrexa (A),*Diseminado*,Iglesia
+2022-07,2026-12-23,update,unit,,15059,1313099,*Diseminado*,Maquia (A),*Diseminado*,Maquia
+2022-07,2026-12-23,update,unit,,15059,1315899,*Diseminado*,Marchas (As),*Diseminado*,Merchas
+2022-07,2026-12-23,update,unit,,15059,1317799,*Diseminado*,Patrocelos,*Diseminado*,Patrucelos
+2022-07,2026-12-23,update,unit,,15059,1318399,*Diseminado*,Pedreira (A),*Diseminado*,Pedreira
+2022-07,2026-12-23,update,unit,,15059,1321799,*Diseminado*,Sanamis,*Diseminado*,Senamis
+2022-07,2026-12-23,update,unit,,15059,1322299,*Diseminado*,Vilar (O),*Diseminado*,Vilar
+2022-07,2026-12-23,update,unit,,15067,0101601,Areos (Os),Areos (Os),Areos,Areos
+2022-07,2026-12-23,update,unit,,15067,0102199,*Diseminado*,Arcebispo (O),*Diseminado*,Arcebispo
+2022-07,2026-12-23,update,unit,,15067,0106801,Campiño (O),Campiño (O),Campiño,Campiño
+2022-07,2026-12-23,update,unit,,15067,0107401,Casanova (A),Casanova (A),Casanova,Casanova
+2022-07,2026-12-23,update,unit,,15067,0108099,*Diseminado*,Castro (O),*Diseminado*,Castro
+2022-07,2026-12-23,update,unit,,15067,0110701,Costa (A),Costa (A),Costa,Costa
+2022-07,2026-12-23,update,unit,,15067,0111401,Devesa (A),Devesa (A),Devesa,Devesa
+2022-07,2026-12-23,update,unit,,15067,0112901,Garita (A),Garita (A),Garita,Garita
+2022-07,2026-12-23,update,unit,,15067,0113599,*Diseminado*,Xobre (O),*Diseminado*,Xobre
+2022-07,2026-12-23,update,unit,,15067,0114001,Xunqueiras (As),Xunqueiras (As),Xunqueiras,Xunqueiras
+2022-07,2026-12-23,update,unit,,15067,0115301,Laxe (A),Laxe (A),Laxe,Laxe
+2022-07,2026-12-23,update,unit,,15067,0116699,*Diseminado*,Lombiña (A),*Diseminado*,Lombiña
+2022-07,2026-12-23,update,unit,,15067,0117201,Mirandela (A),Mirandela (A),Mirandela,Mirandela
+2022-07,2026-12-23,update,unit,,15067,0118801,Outeiro (O),Outeiro (O),Outeiro,Outeiro
+2022-07,2026-12-23,update,unit,,15067,0119101,Pedriñas (As),Pedriñas (As),Pedriñas,Pedriñas
+2022-07,2026-12-23,update,unit,,15067,0120501,Ponte (A),Ponte (A),Ponte,Ponte
+2022-07,2026-12-23,update,unit,,15067,0121299,*Diseminado*,Silva (A),*Diseminado*,Silva
+2022-07,2026-12-23,update,unit,,15067,0204101,Banda (A),Banda (A),Banda,Banda
+2022-07,2026-12-23,update,unit,,15067,0206799,*Diseminado*,Colo de Arca (O),*Diseminado*,Colo de Arca
+2022-07,2026-12-23,update,unit,,15067,0207399,*Diseminado*,Cortizo (O),*Diseminado*,Cortizo
+2022-07,2026-12-23,update,unit,,15067,0208999,*Diseminado*,Cruceiro (O),*Diseminado*,Cruceiro
+2022-07,2026-12-23,update,unit,,15067,0211399,*Diseminado*,Gandara (A),*Diseminado*,Gandara
+2022-07,2026-12-23,update,unit,,15067,0212801,Granxa (A),Granxa (A),Granxa,Granxa
+2022-07,2026-12-23,update,unit,,15067,0215201,Pedriñas (As),Pedriñas (As),Pedriñas,Pedriñas
+2022-07,2026-12-23,update,unit,,15067,0221101,Romeiras (As),Romeiras (As),Romeiras,Romeiras
+2022-07,2026-12-23,update,unit,,15067,0230299,*Diseminado*,Vilares (Os),*Diseminado*,Vilares
+2022-07,2026-12-23,update,unit,,15067,0231901,Virxe Do Monte (A),Virxe Do Monte (A),Virxe Do Monte,Virxe Do Monte
+2022-07,2026-12-23,update,unit,,15067,0301401,Angustia (A),Angustia (A),Angustia,Angustia
+2022-07,2026-12-23,update,unit,,15067,0303599,*Diseminado*,Barreira (A),*Diseminado*,Barreira
+2022-07,2026-12-23,update,unit,,15067,0304099,*Diseminado*,Batan (O),*Diseminado*,Batan
+2022-07,2026-12-23,update,unit,,15067,0306699,*Diseminado*,Casas (Os),*Diseminado*,Casas
+2022-07,2026-12-23,update,unit,,15067,0307201,Conchido (O),Conchido (O),Conchido,Conchido
+2022-07,2026-12-23,update,unit,,15067,0308801,Conga (A),Conga (A),Conga,Conga
+2022-07,2026-12-23,update,unit,,15067,0309101,Crocha de Levante (A),Crocha de Levante (A),Crocha de Levante,Crocha de Levante
+2022-07,2026-12-23,update,unit,,15067,0311299,*Diseminado*,Cruceiro Novo (O),*Diseminado*,Cruceiro Novo
+2022-07,2026-12-23,update,unit,,15067,0312799,*Diseminado*,Foxo (O),*Diseminado*,Foxo
+2022-07,2026-12-23,update,unit,,15067,0313399,*Diseminado*,Freixo (O),*Diseminado*,Freixo
+2022-07,2026-12-23,update,unit,,15067,0314801,Horreo (O),Horreo (O),Horreo,Horreo
+2022-07,2026-12-23,update,unit,,15067,0315199,*Diseminado*,Inferniño (O),*Diseminado*,Inferniño
+2022-07,2026-12-23,update,unit,,15067,0316401,Lomba (A),Lomba (A),Lomba,Lomba
+2022-07,2026-12-23,update,unit,,15067,0322599,*Diseminado*,Pumadiño (O),*Diseminado*,Pumadiño
+2022-07,2026-12-23,update,unit,,15067,0323199,*Diseminado*,Recosta (A),*Diseminado*,Recosta
+2022-07,2026-12-23,update,unit,,15067,0325999,*Diseminado*,Rio Lerez (O),*Diseminado*,Rio Lerez
+2022-07,2026-12-23,update,unit,,15067,0326201,Ribeiriña (A),Ribeiriña (A),Ribeiriña,Ribeiriña
+2022-07,2026-12-23,update,unit,,15067,0327899,*Diseminado*,San Paio,*Diseminado*,Sampaio
+2022-07,2026-12-23,update,unit,,15067,0328499,*Diseminado*,Santo Isidro,*Diseminado*,San Isidro
+2022-07,2026-12-23,update,unit,,15067,0329799,*Diseminado*,Sanguilexo (O),*Diseminado*,Sanquelexo
+2022-07,2026-12-23,update,unit,,15067,0330199,*Diseminado*,Taras (As),*Diseminado*,Taras
+2022-07,2026-12-23,update,unit,,15067,0403499,*Diseminado*,Baiuca (A),*Diseminado*,Baiuca
+2022-07,2026-12-23,update,unit,,15067,0404901,Camiño Ancho (O),Camiño Ancho (O),Camiño Ancho,Camiño Ancho
+2022-07,2026-12-23,update,unit,,15067,0405299,*Diseminado*,Gandara (A),*Diseminado*,Gandara
+2022-07,2026-12-23,update,unit,,15067,0407199,*Diseminado*,Pedreira (A),*Diseminado*,Pedreira
+2022-07,2026-12-23,update,unit,,15067,0408799,*Diseminado*,Pontenaveira (A),*Diseminado*,Pontenaveira
+2022-07,2026-12-23,update,unit,,15067,0411199,*Diseminado*,Rio Morto (O),*Diseminado*,Rio Morto
+2022-07,2026-12-23,update,unit,,15067,0412601,Sobral (O),Sobral (O),Sobral,Sobral
+2022-07,2026-12-23,update,unit,,15067,0414799,*Diseminado*,Tomada (A),*Diseminado*,Tomada
+2022-07,2026-12-23,update,unit,,15077,0101699,*Diseminado*,Alvarin,*Diseminado*,Albarin
+2022-07,2026-12-23,update,unit,,15077,0206799,*Diseminado*,Ponte de Abaixo (A),*Diseminado*,Ponte Do Baixo (A)
+2022-07,2026-12-23,update,unit,,15077,0601101,Cotoleira (A),Cotoleira (A),Cotoleira,Cotoleira
+2022-07,2026-12-23,update,unit,,15077,0708499,*Diseminado*,Guardados (Os),*Diseminado*,Guardados
+2022-07,2026-12-23,update,unit,,15077,0711899,*Diseminado*,Parada (A),*Diseminado*,Parada
+2022-07,2026-12-23,update,unit,,15077,1002999,*Diseminado*,Cusaduira (A),*Diseminado*,Cusaduira
+2022-07,2026-12-23,update,unit,,15077,1005301,Ribeiro (O),Ribeiro (O),Riveiro (O),Riveiro (O)
+2022-07,2026-12-23,update,unit,,15077,1006601,San Cristovo,San Cristovo,San Cristobo,San Cristobo
+2022-07,2026-12-23,update,unit,,15077,1505801,Guldris,Guldris,Guldriz,Guldriz
+2022-07,2026-12-23,update,unit,,15079,0104299,*Diseminado*,Pontenova (A),*Diseminado*,Pontenovo
+2022-07,2026-12-23,update,unit,,15079,0107499,*Diseminado*,Silva (A),*Diseminado*,Silva
+2022-07,2026-12-23,update,unit,,15079,0108001,Souto (O),Souto (O),Souto,Souto
+2022-07,2026-12-23,update,unit,,15079,0201501,Barazon Grande,Barazon Grande,Barazon,Barazon
+2022-07,2026-12-23,update,unit,,15079,0302999,*Diseminado*,Picouto (O),*Diseminado*,Picouto
+2022-07,2026-12-23,update,unit,,15079,0304001,Souto (O),Souto (O),Souto,Souto
+2022-07,2026-12-23,update,unit,,15079,0404999,*Diseminado*,Rectoral (A),*Diseminado*,Rectoral
+2022-07,2026-12-23,update,unit,,15079,0503399,*Diseminado*,Baiuca (A),*Diseminado*,Bayuca
+2022-07,2026-12-23,update,unit,,15079,0603299,*Diseminado*,San Xurxo,*Diseminado*,Sanxurxo
+2022-07,2026-12-23,update,unit,,15079,0706299,*Diseminado*,San Paio,*Diseminado*,Sampayo
+2022-07,2026-12-23,update,unit,,15079,0804599,*Diseminado*,Xesteira (A),*Diseminado*,Xesteira
+2022-07,2026-12-23,update,unit,,15079,0903999,*Diseminado*,Casal (O),*Diseminado*,Casal
+2022-07,2026-12-23,update,unit,,15079,0904499,*Diseminado*,Pazo (O),*Diseminado*,Pazo
+2022-07,2026-12-23,update,unit,,15079,0905799,*Diseminado*,Pena (A),*Diseminado*,Pena
+2022-07,2026-12-23,update,unit,,15079,0908299,*Diseminado*,Sa,*Diseminado*,Saa
+2022-07,2026-12-23,update,unit,,15079,1005399,*Diseminado*,Rego (O),*Diseminado*,Rego
+2022-07,2026-12-23,update,unit,,15079,1101399,*Diseminado*,Casal (O),*Diseminado*,Casal
+2022-07,2026-12-23,update,unit,,15079,1102899,*Diseminado*,Casas Novas (As),*Diseminado*,Casas Novas
+2022-07,2026-12-23,update,unit,,15079,1301101,Campo Da Eirexe (O),Campo Da Eirexe (O),Campo Da Iglesia,Campo Da Iglesia
+2022-07,2026-12-23,update,unit,,15079,1302699,*Diseminado*,Casal (O),*Diseminado*,Casal
+2022-07,2026-12-23,update,unit,,15079,1309899,*Diseminado*,Vilar Do Monte,*Diseminado*,Vilardomonte
+2022-07,2026-12-23,update,unit,,15079,1401099,*Diseminado*,Barral (O),*Diseminado*,Barral
+2022-07,2026-12-23,update,unit,,15079,1402599,*Diseminado*,Pedreira (A),*Diseminado*,Pedreira
+2022-07,2026-12-23,update,unit,,15079,1405999,*Diseminado*,Vilar (O),*Diseminado*,Vilar
+2022-07,2026-12-23,update,unit,,15079,1501999,*Diseminado*,Casal (O),*Diseminado*,Casal
+2022-07,2026-12-23,update,unit,,15079,1601899,*Diseminado*,Castro (O),*Diseminado*,Castro
+2022-07,2026-12-23,update,unit,,15079,1704399,*Diseminado*,Calvos (Os),*Diseminado*,Calvos
+2022-07,2026-12-23,update,unit,,15079,1705699,*Diseminado*,Cruz (A),*Diseminado*,Cruz
+2022-07,2026-12-23,update,unit,,15079,1706999,*Diseminado*,Fonte Ameneiro,*Diseminado*,Fonteameneiro
+2022-07,2026-12-23,update,unit,,15079,1707599,*Diseminado*,Ximonde,*Diseminado*,Gimonde
+2022-07,2026-12-23,update,unit,,15079,1708199,*Diseminado*,Graña (A),*Diseminado*,Graña
+2022-07,2026-12-23,update,unit,,15079,1709499,*Diseminado*,Liñeira (A),*Diseminado*,Liñeira
+2022-07,2026-12-23,update,unit,,15079,1711599,*Diseminado*,Ribeiro (O),*Diseminado*,Riveiro
+2022-07,2026-12-23,update,unit,,15079,1715499,*Diseminado*,Vilar de Ferreiros,*Diseminado*,Villar de Ferreiros
+2022-07,2026-12-23,update,unit,,15087,0108099,*Diseminado*,Longara (A),*Diseminado*,Longara
+2022-07,2026-12-23,update,unit,,15087,0110701,Mosende de Abaixo,Mosende de Abaixo,Mosende de Baixo,Mosende de Baixo
+2022-07,2026-12-23,update,unit,,15087,0111499,*Diseminado*,Mosende de Arriba,*Diseminado*,Mosende de Riba
+2022-07,2026-12-23,update,unit,,15087,0501299,*Diseminado*,Moreira (A),*Diseminado*,Amoreira
+2022-07,2026-12-23,update,unit,,15087,0514699,*Diseminado*,Freixo (O),*Diseminado*,Freixo
+2022-07,2026-12-23,update,unit,,15087,0518499,*Diseminado*,Laxe (A),*Diseminado*,Laxe
+2022-07,2026-12-23,update,unit,,15087,0520199,*Diseminado*,Marnela de Abaixo,*Diseminado*,Marnela de Baixo
+2022-07,2026-12-23,update,unit,,15087,0521899,*Diseminado*,Marnela de Arriba,*Diseminado*,Marnela de Riba
+2022-07,2026-12-23,update,unit,,15087,0527699,*Diseminado*,San Xiao,*Diseminado*,Sanxiao
+2022-07,2026-12-23,update,unit,,15087,0719599,*Diseminado*,Chamoro,*Diseminado*,Chamorro
+2022-07,2026-12-23,update,unit,,15087,0743399,*Diseminado*,Rio Do Foxo,*Diseminado*,Riodofoxo
+2022-07,2026-12-23,update,unit,,15087,0820899,*Diseminado*,Vilaxe (A),*Diseminado*,Vilaxe
+2022-07,2026-12-23,update,unit,,15087,0917401,Porto de Abaixo (O),Porto de Abaixo (O),Porto de Baixo,Porto de Baixo
+2022-07,2026-12-23,update,unit,,15087,0918099,*Diseminado*,Porto de Arriba (O),*Diseminado*,Porto de Riba
+2022-07,2026-12-23,update,unit,,15089,0101699,*Diseminado*,Castro (O),*Diseminado*,Castro
+2022-07,2026-12-23,update,unit,,15089,0202099,*Diseminado*,Cazorrans,*Diseminado*,Casorrans
+2022-07,2026-12-23,update,unit,,15089,0206799,*Diseminado*,Pazo (O),*Diseminado*,Pazo
+2022-07,2026-12-23,update,unit,,15089,0302901,Castro (O),Castro (O),Castro,Castro
+2022-07,2026-12-23,update,unit,,15089,0308899,*Diseminado*,Ramalleira (A),*Diseminado*,Ramalleira
+2022-07,2026-12-23,update,unit,,15089,0310599,*Diseminado*,Retorta (A),*Diseminado*,Retorta
+2022-07,2026-12-23,update,unit,,15089,0409099,*Diseminado*,Muiños (Os),*Diseminado*,Muiños
+2022-07,2026-12-23,update,unit,,15089,0412699,*Diseminado*,Ponte de Sarandon (A),*Diseminado*,Ponte
+2022-07,2026-12-23,update,unit,,15089,0509901,Lagoa (A),Lagoa (A),Lagoa,Lagoa
+2022-07,2026-12-23,update,unit,,15089,0602699,*Diseminado*,Ferreira (A),*Diseminado*,Ferreira
+2022-07,2026-12-23,update,unit,,15089,0709701,Torre (A),Torre (A),Torre,Torre
+2022-07,2026-12-23,update,unit,,15089,0808399,*Diseminado*,Pedreira (A),*Diseminado*,Pedreira
+2022-07,2026-12-23,update,unit,,15089,1101301,Avda. Mestre M. Gomez,Avda. Mestre M. Gomez,Avenida Do Mestre Manuel,Avenida Do Mestre Manuel
+2022-07,2026-12-23,update,unit,,15089,1203399,*Diseminado*,Frances (O),*Diseminado*,Frances
+2022-07,2026-12-23,update,unit,,15089,1206499,*Diseminado*,Pazo (O),*Diseminado*,Pazo
+2022-07,2026-12-23,update,unit,,28115,0023401,Humera-Somosaguas,Humera-Somosaguas,Humera-Somosaguas-Prado D,Humera-Somosaguas-Prado D
+2022-07,2026-12-23,update,unit,,31009,0001701,Aibar/Oibar,Aibar/Oibar,Aibar,Aibar
+2022-07,2026-12-23,update,unit,,31040,0001701,Aroztegi / Aróstegui,Aroztegi / Aróstegui,Arostegui,Arostegui
+2022-07,2026-12-23,update,unit,,31040,0001799,*Diseminado*,Aroztegi / Aróstegui,*Diseminado*,Arostegui
+2022-07,2026-12-23,update,unit,,31040,0002201,Ziganda / Ciganda,Ziganda / Ciganda,Ciganda,Ciganda
+2022-07,2026-12-23,update,unit,,31040,0101601,Beratsain / Berasáin,Beratsain / Berasáin,Berasain,Berasain
+2022-07,2026-12-23,update,unit,,31040,0102199,*Diseminado*,Hiriberri / Iriberri,*Diseminado*,Iriberri
+2022-07,2026-12-23,update,unit,,31040,0201501,Beuntza / Beunza,Beuntza / Beunza,Beunza,Beunza
+2022-07,2026-12-23,update,unit,,31040,0201599,*Diseminado*,Beuntza / Beunza,*Diseminado*,Beunza
+2022-07,2026-12-23,update,unit,,31040,0202099,*Diseminado*,Beuntza-Larrea,*Diseminado*,Beunza-Larrea
+2022-07,2026-12-23,update,unit,,31040,0302901,Eguarats / Eguaras,Eguarats / Eguaras,Eguaras,Eguaras
+2022-07,2026-12-23,update,unit,,31040,0401399,*Diseminado*,Egillor / Eguíllor,*Diseminado*,Eguillor
+2022-07,2026-12-23,update,unit,,31040,0402801,Eritzegoiti / Erice,Eritzegoiti / Erice,Erice,Erice
+2022-07,2026-12-23,update,unit,,31040,0402899,*Diseminado*,Eritzegoiti / Erice,*Diseminado*,Erice
+2022-07,2026-12-23,update,unit,,31146,0001701,Leache/Leatxe,Leache/Leatxe,Leache,Leache
+2022-07,2026-12-23,update,unit,,31150,0006901,Iracheta,Iratxeta,Iracheta,Iracheta
+2022-07,2026-12-23,update,unit,,33017,0101699,*Diseminado*,Aguiyón (El),*Diseminado*,Aguillon
+2022-07,2026-12-23,update,unit,,33017,0102199,*Diseminado*,Arco (El),*Diseminado*,Arco
+2022-07,2026-12-23,update,unit,,33017,0104299,*Diseminado*,Barreiras (As),*Diseminado*,Barreiras
+2022-07,2026-12-23,update,unit,,33017,0105599,*Diseminado*,Brañatruiye,*Diseminado*,Brañatuille
+2022-07,2026-12-23,update,unit,,33017,0106899,*Diseminado*,Cabanada (A),*Diseminado*,Cabanada
+2022-07,2026-12-23,update,unit,,33017,0107499,*Diseminado*,Caborcos (Os),*Diseminado*,Caborcos
+2022-07,2026-12-23,update,unit,,33017,0108099,*Diseminado*,Candal (El),*Diseminado*,Candal
+2022-07,2026-12-23,update,unit,,33017,0109301,Candosa,Candosa,Candaosa,Candaosa
+2022-07,2026-12-23,update,unit,,33017,0110799,*Diseminado*,Castro (El),*Diseminado*,Castro
+2022-07,2026-12-23,update,unit,,33017,0111499,*Diseminado*,Ceroyeiro (El),*Diseminado*,Cerolleiro
+2022-07,2026-12-23,update,unit,,33017,0112999,*Diseminado*,Grandela (A),*Diseminado*,Grandela
+2022-07,2026-12-23,update,unit,,33017,0114099,*Diseminado*,Leirío,*Diseminado*,Leirio
+2022-07,2026-12-23,update,unit,,33017,0115399,*Diseminado*,Montavaro,*Diseminado*,Monteavaro
+2022-07,2026-12-23,update,unit,,33017,0118899,*Diseminado*,Niseiros (Os),*Diseminado*,Niseiros
+2022-07,2026-12-23,update,unit,,33017,0123399,*Diseminado*,Vilarín,*Diseminado*,Villarin
+2022-07,2026-12-23,update,unit,,33017,0202099,*Diseminado*,Campón (El),*Diseminado*,Campon
+2022-07,2026-12-23,update,unit,,33017,0203699,*Diseminado*,Carretera (A),*Diseminado*,Carretera
+2022-07,2026-12-23,update,unit,,33017,0204101,Casadagranda,Casadagranda,Casalagranda,Casalagranda
+2022-07,2026-12-23,update,unit,,33017,0205499,*Diseminado*,Lindigún/Donlebún,*Diseminado*,Donlebun
+2022-07,2026-12-23,update,unit,,33017,0206799,*Diseminado*,Lamelas (As),*Diseminado*,Lamelas
+2022-07,2026-12-23,update,unit,,33017,0207399,*Diseminado*,Lieira (A),*Diseminado*,Linera
+2022-07,2026-12-23,update,unit,,33017,0209299,*Diseminado*,Louteiro,*Diseminado*,Outeiro
+2022-07,2026-12-23,update,unit,,33017,0214999,*Diseminado*,Teso de Lois (El),*Diseminado*,Teso de Lois
+2022-07,2026-12-23,update,unit,,33017,0215299,*Diseminado*,Tombin (El),*Diseminado*,Tombin-Barres
+2022-07,2026-12-23,update,unit,,33017,0217101,Viyadún,Viyadún,Villadun,Villadun
+2022-07,2026-12-23,update,unit,,33017,0218701,Vilarveyo,Vilarveyo,Villarviejo,Villarviejo
+2022-07,2026-12-23,update,unit,,33017,0219099,*Diseminado*,Viña (A),*Diseminado*,Viña
+2022-07,2026-12-23,update,unit,,33017,0301499,*Diseminado*,Barreiras (As),*Diseminado*,Barreiras
+2022-07,2026-12-23,update,unit,,33017,0302999,*Diseminado*,Bruiteira (A),*Diseminado*,Bruiteira
+2022-07,2026-12-23,update,unit,,33017,0306699,*Diseminado*,Purida (A),*Diseminado*,Pruida
+2022-07,2026-12-23,update,unit,,33017,0308899,*Diseminado*,Río del Tayo (El),*Diseminado*,Rio del Tallo
+2022-07,2026-12-23,update,unit,,33017,0309199,*Diseminado*,Riufeye,*Diseminado*,Riofelle
+2022-07,2026-12-23,update,unit,,33017,0401301,Figueiras (As),Figueiras (As),Figueras,Figueras
+2022-07,2026-12-23,update,unit,,33017,0501299,*Diseminado*,Aldianova,*Diseminado*,Aldeanova
+2022-07,2026-12-23,update,unit,,33017,0502799,*Diseminado*,Ougueira (A),*Diseminado*,Augueira
+2022-07,2026-12-23,update,unit,,33017,0503399,*Diseminado*,Areneira (A),*Diseminado*,Areneira
+2022-07,2026-12-23,update,unit,,33017,0504899,*Diseminado*,Carretera (A),*Diseminado*,Carretera
+2022-07,2026-12-23,update,unit,,33017,0508699,*Diseminado*,Horta (A),*Diseminado*,Huerta
+2022-07,2026-12-23,update,unit,,33017,0509999,*Diseminado*,Eiramola,*Diseminado*,Iramola
+2022-07,2026-12-23,update,unit,,33017,0514699,*Diseminado*,Payoza (A),*Diseminado*,Payoza
+2022-07,2026-12-23,update,unit,,33017,0515999,*Diseminado*,Roda (A),*Diseminado*,Roda
+2022-07,2026-12-23,update,unit,,33017,0517801,San Xuan/San Juan,San Xuan/San Juan,San Juan,San Juan
+2022-07,2026-12-23,update,unit,,33017,0521899,*Diseminado*,Vilagomil,*Diseminado*,Villagomil
+2022-07,2026-12-23,update,unit,,33017,0522301,Vilarrasa,Vilarrasa,Villarrasa,Villarrasa
+2022-07,2026-12-23,update,unit,,33017,0523999,*Diseminado*,Poceira (A),*Diseminado*,Poceira
+2022-07,2026-12-23,update,unit,,33017,0602699,*Diseminado*,Berruga (A),*Diseminado*,Berruga
+2022-07,2026-12-23,update,unit,,33017,0604799,*Diseminado*,Bouza (A),*Diseminado*,Bouza
+2022-07,2026-12-23,update,unit,,33017,0605099,*Diseminado*,Campas (As),*Diseminado*,Campas (Las)
+2022-07,2026-12-23,update,unit,,33017,0610299,*Diseminado*,Casía (A),*Diseminado*,Casia
+2022-07,2026-12-23,update,unit,,33017,0616199,*Diseminado*,Grilo (El),*Diseminado*,Grilo
+2022-07,2026-12-23,update,unit,,33017,0620099,*Diseminado*,Piñeira,*Diseminado*,Piñera
+2022-07,2026-12-23,update,unit,,33017,0623899,*Diseminado*,San Cristoba,*Diseminado*,San Cristobal
+2022-07,2026-12-23,update,unit,,33017,0625699,*Diseminado*,Seixas,*Diseminado*,Seijas
+2022-07,2026-12-23,update,unit,,33017,0626999,*Diseminado*,Soma (A),*Diseminado*,Soma
+2022-07,2026-12-23,update,unit,,33017,0628199,*Diseminado*,Tomentosa (A),*Diseminado*,Tomentosa
+2022-07,2026-12-23,update,unit,,33017,0629401,Valín (El),Valín (El),Valin,Valin
+2022-07,2026-12-23,update,unit,,33017,0630899,*Diseminado*,Castañeirúa,*Diseminado*,Castañeirua
+2022-07,2026-12-23,update,unit,,33017,0632099,*Diseminado*,Xonte,*Diseminado*,Jonte
+2022-07,2026-12-23,update,unit,,33017,0634199,*Diseminado*,Pusayane,*Diseminado*,Pusayana
+2022-07,2026-12-23,update,unit,,33017,0635499,*Diseminado*,Riucalente,*Diseminado*,Riocalente
+2022-07,2026-12-23,update,unit,,33017,0703199,*Diseminado*,Armeirín,*Diseminado*,Armeirin
+2022-07,2026-12-23,update,unit,,33017,0704699,*Diseminado*,Azoreiras (As),*Diseminado*,Azoreiras
+2022-07,2026-12-23,update,unit,,33017,0705999,*Diseminado*,Cabana (A),*Diseminado*,Cabana
+2022-07,2026-12-23,update,unit,,33017,0706299,*Diseminado*,Canedo (El),*Diseminado*,Canedo
+2022-07,2026-12-23,update,unit,,33017,0707899,*Diseminado*,Couso (El),*Diseminado*,Couso
+2022-07,2026-12-23,update,unit,,33017,0711899,*Diseminado*,Mazo (El),*Diseminado*,Mazo
+2022-07,2026-12-23,update,unit,,33017,0713999,*Diseminado*,Preiral (El),*Diseminado*,Pereiral
+2022-07,2026-12-23,update,unit,,33017,0715799,*Diseminado*,Porqueira (A),*Diseminado*,Porqueira
+2022-07,2026-12-23,update,unit,,33017,0718299,*Diseminado*,Requeixo,*Diseminado*,Requejo
+2022-07,2026-12-23,update,unit,,33017,0719599,*Diseminado*,Rondeira,*Diseminado*,Rondeiras
+2022-07,2026-12-23,update,unit,,33017,0720999,*Diseminado*,Samagán,*Diseminado*,Samagan
+2022-07,2026-12-23,update,unit,,33017,0721699,*Diseminado*,Santaya,*Diseminado*,Santalla
+2022-07,2026-12-23,update,unit,,33017,0724299,*Diseminado*,Trigo,*Diseminado*,Trio
+2022-07,2026-12-23,update,unit,,33017,0725501,Veiga Dos Molíos (A),Veiga Dos Molíos (A),Vega de Los Molinos,Vega de Los Molinos
+2022-07,2026-12-23,update,unit,,33017,0726899,*Diseminado*,Veiga del Torno (A),*Diseminado*,Vega del Torno
+2022-07,2026-12-23,update,unit,,33017,0727499,*Diseminado*,Vilar,*Diseminado*,Villar
+2022-07,2026-12-23,update,unit,,33017,0801999,*Diseminado*,Axelán,*Diseminado*,Agelan
+2022-07,2026-12-23,update,unit,,33017,0803099,*Diseminado*,Barreiro (El),*Diseminado*,Barreira
+2022-07,2026-12-23,update,unit,,33017,0805899,*Diseminado*,Cruz (A),*Diseminado*,Cruz de Vilar
+2022-07,2026-12-23,update,unit,,33017,0806199,*Diseminado*,Grandayá,*Diseminado*,Grandallana
+2022-07,2026-12-23,update,unit,,33017,0810099,*Diseminado*,Riudesiares,*Diseminado*,Rio de Seares
+2022-07,2026-12-23,update,unit,,33017,0811799,*Diseminado*,Siares/Seares,*Diseminado*,Seares
+2022-07,2026-12-23,update,unit,,33017,0813801,Vilavedeye,Vilavedeye,Vilavedelle,Vilavedelle
+2022-07,2026-12-23,update,unit,,33017,0901899,*Diseminado*,Barrionovo,*Diseminado*,Barrionuevo
+2022-07,2026-12-23,update,unit,,33017,0902399,*Diseminado*,Boudóis (Os),*Diseminado*,Boudois
+2022-07,2026-12-23,update,unit,,33017,0906099,*Diseminado*,Fonte (A),*Diseminado*,Fuente
+2022-07,2026-12-23,update,unit,,33017,0907699,*Diseminado*,Magosteiras (As),*Diseminado*,Magosteiras
+2022-07,2026-12-23,update,unit,,33017,0908299,*Diseminado*,Navalín,*Diseminado*,Navalin
+2022-07,2026-12-23,update,unit,,33017,0909599,*Diseminado*,Pedras (As),*Diseminado*,Pedras
+2022-07,2026-12-23,update,unit,,33017,0910999,*Diseminado*,Peruyeira (A),*Diseminado*,Peruyeira
+2022-07,2026-12-23,update,unit,,33017,0911699,*Diseminado*,Pumarega (A),*Diseminado*,Pumarega
+2022-07,2026-12-23,update,unit,,33017,0913799,*Diseminado*,Tombín (El),*Diseminado*,Tombin-Tol
+2022-07,2026-12-23,update,unit,,33017,0914299,*Diseminado*,Vilasibil,*Diseminado*,Villasivil
+2022-07,2026-12-23,update,unit,,33020,0612401,Truébano (El),Truébanu (El),Truébano (El),Truébano (El)
+2022-07,2026-12-23,update,unit,,33025,0101699,*Diseminado*,Vardasquera,*Diseminado*,Bardasquera
+2022-07,2026-12-23,update,unit,,33025,0102199,*Diseminado*,Barreo,*Diseminado*,Barredo
+2022-07,2026-12-23,update,unit,,33025,0201599,*Diseminado*,Cerín,*Diseminado*,Cerin
+2022-07,2026-12-23,update,unit,,33025,0203601,Llugar (El),Llugar (El),Pueblo (El),Pueblo (El)
+2022-07,2026-12-23,update,unit,,33025,0401399,*Diseminado*,Iría (La),*Diseminado*,Eria (La)
+2022-07,2026-12-23,update,unit,,33025,0404999,*Diseminado*,San Zabornín,*Diseminado*,Zanzabornin
+2022-07,2026-12-23,update,unit,,33025,0501299,*Diseminado*,Cabaña (La),*Diseminado*,Cabañas
+2022-07,2026-12-23,update,unit,,33025,0502799,*Diseminado*,Xelaz,*Diseminado*,Gelaz
+2022-07,2026-12-23,update,unit,,33025,0504899,*Diseminado*,Eres,*Diseminado*,Heres
+2022-07,2026-12-23,update,unit,,33025,0601199,*Diseminado*,Campo la Ilesia (El),*Diseminado*,Campo de la Iglesia
+2022-07,2026-12-23,update,unit,,33025,0602601,Poblao (El),Poblao (El),Endasa,Endasa
+2022-07,2026-12-23,update,unit,,33025,0604701,Zeluán,Zeluán,Zeluan,Zeluan
+2022-07,2026-12-23,update,unit,,33025,0801999,*Diseminado*,Alvaré,*Diseminado*,Alvare
+2022-07,2026-12-23,update,unit,,33025,0901801,Arena (L'),Arena (L'),Arena (La),Arena (La)
+2022-07,2026-12-23,update,unit,,33025,0901899,*Diseminado*,Arena (L'),*Diseminado*,Arena (La)
+2022-07,2026-12-23,update,unit,,33025,0902399,*Diseminado*,Balbín,*Diseminado*,Balbin
+2022-07,2026-12-23,update,unit,,33025,0903999,*Diseminado*,Bustio,*Diseminado*,Busto
+2022-07,2026-12-23,update,unit,,33025,1002999,*Diseminado*,Xenra (La),*Diseminado*,Genra
+2022-07,2026-12-23,update,unit,,33025,1005399,*Diseminado*,Montoril,*Diseminado*,Monteril
+2022-07,2026-12-23,update,unit,,33025,1101399,*Diseminado*,Cabañes (Les),*Diseminado*,Cabañas (Las)
+2022-07,2026-12-23,update,unit,,33025,1102899,*Diseminado*,Camporrundio,*Diseminado*,Camporriundo
+2022-07,2026-12-23,update,unit,,33025,1201299,*Diseminado*,Peñes,*Diseminado*,Cabo de Peñas
+2022-07,2026-12-23,update,unit,,33025,1202799,*Diseminado*,Ferriru (El),*Diseminado*,Ferrero
+2022-07,2026-12-23,update,unit,,33025,1301199,*Diseminado*,Cabrera (La),*Diseminado*,Cabrera
+2022-07,2026-12-23,update,unit,,33025,1401001,Aramar (L'),Aramar (L'),Aramar,Aramar
+2022-07,2026-12-23,update,unit,,33025,1402501,Balbín,Balbín,Balbin,Balbin
+2022-07,2026-12-23,update,unit,,33025,1403101,Llegua,Llegua,Legua,Legua
+2022-07,2026-12-23,update,unit,,33025,1404601,Lluanco/Luanco,Lluanco/Luanco,Luanco,Luanco
+2022-07,2026-12-23,update,unit,,33025,1405901,Mazorra (La),Mazorra (La),Mazorra,Mazorra
+2022-07,2026-12-23,update,unit,,33025,1408401,Santana,Santana,Santa Ana,Santa Ana
+2022-07,2026-12-23,update,unit,,33035,0103799,*Diseminado*,Llineres,*Diseminado*,Lineres
+2022-07,2026-12-23,update,unit,,33035,0106899,*Diseminado*,Roxidoriu (El),*Diseminado*,Regidorio
+2022-07,2026-12-23,update,unit,,33035,0201599,*Diseminado*,Barréu,*Diseminado*,Barredo
+2022-07,2026-12-23,update,unit,,33035,0203699,*Diseminado*,Cenizal (El),*Diseminado*,Cenizal
+2022-07,2026-12-23,update,unit,,33035,0204101,Llavares,Llavares,Lavares,Lavares
+2022-07,2026-12-23,update,unit,,33035,0204199,*Diseminado*,Llavares,*Diseminado*,Lavares
+2022-07,2026-12-23,update,unit,,33035,0205499,*Diseminado*,Vendón,*Diseminado*,Vendon
+2022-07,2026-12-23,update,unit,,33035,0302999,*Diseminado*,Carbayal,*Diseminado*,Carbajal
+2022-07,2026-12-23,update,unit,,33035,0306699,*Diseminado*,Vidrera,*Diseminado*,Vidriera
+2022-07,2026-12-23,update,unit,,33035,0401399,*Diseminado*,Arroyu (L'),*Diseminado*,Arroyo
+2022-07,2026-12-23,update,unit,,33035,0402801,Cadaxe,Cadaxe,Cadage,Cadage
+2022-07,2026-12-23,update,unit,,33035,0402899,*Diseminado*,Cadaxe,*Diseminado*,Cadage
+2022-07,2026-12-23,update,unit,,33035,0407199,*Diseminado*,Venta' L Gallo (La),*Diseminado*,Venta del Gallo
+2022-07,2026-12-23,update,unit,,33035,0501299,*Diseminado*,Areñes,*Diseminado*,Areñes (Les)
+2022-07,2026-12-23,update,unit,,33035,0503399,*Diseminado*,Montagudo,*Diseminado*,Monteagudo
+2022-07,2026-12-23,update,unit,,33035,0601101,Bérbola (La),Bérbola (La),Bervola (La),Bervola (La)
+2022-07,2026-12-23,update,unit,,33035,0601199,*Diseminado*,Bérbola (La),*Diseminado*,Bervola (La)
+2022-07,2026-12-23,update,unit,,33035,0606301,Estación (La) / Lugo,Estación (La) / Lugo,Lugo de Llanera,Lugo de Llanera
+2022-07,2026-12-23,update,unit,,33035,0609899,*Diseminado*,Robleo,*Diseminado*,Robledo
+2022-07,2026-12-23,update,unit,,33035,0612499,*Diseminado*,Truébano (El),*Diseminado*,Truebano
+2022-07,2026-12-23,update,unit,,33035,0705999,*Diseminado*,Otero (L'),*Diseminado*,Lotero
+2022-07,2026-12-23,update,unit,,33035,0712301,Santolaya,Santolaya,Santa Eulalia,Santa Eulalia
+2022-07,2026-12-23,update,unit,,33035,0712399,*Diseminado*,Santolaya,*Diseminado*,Santa Eulalia
+2022-07,2026-12-23,update,unit,,33035,0713901,Pruvia,Pruvia,Pruvia de Abajo,Pruvia de Abajo
+2022-07,2026-12-23,update,unit,,33035,0713999,*Diseminado*,Pruvia,*Diseminado*,Pruvia de Abajo
+2022-07,2026-12-23,update,unit,,33035,0714401,Pruvia Riba,Pruvia Riba,Pruvia de Arriba,Pruvia de Arriba
+2022-07,2026-12-23,update,unit,,33035,0714499,*Diseminado*,Pruvia Riba,*Diseminado*,Pruvia de Arriba
+2022-07,2026-12-23,update,unit,,33035,0801999,*Diseminado*,Abarrío,*Diseminado*,Abarrio
+2022-07,2026-12-23,update,unit,,33035,0901899,*Diseminado*,Agüera,*Diseminado*,Aguera
+2022-07,2026-12-23,update,unit,,33035,0902399,*Diseminado*,Vaúro,*Diseminado*,Bauro
+2022-07,2026-12-23,update,unit,,33035,0908299,*Diseminado*,Tuernes El Pequeñu,*Diseminado*,Tuernes El Pequeño
+2022-07,2026-12-23,update,unit,,33035,1005399,*Diseminado*,Villayu,*Diseminado*,Villayo
+2022-07,2026-12-23,update,unit,,33035,1107199,*Diseminado*,Pontón (El),*Diseminado*,Ponton
+2022-07,2026-12-23,update,unit,,33035,1110499,*Diseminado*,Beyo,*Diseminado*,Veyo
+2022-07,2026-12-23,update,unit,,33047,0302901,Mazu (El),Mazu (El),Mazo (El),Mazo (El)
+2022-07,2026-12-23,update,unit,,33047,0302999,*Diseminado*,Mazu (El),*Diseminado*,Mazo (El)
+2022-07,2026-12-23,update,unit,,33071,0101699,*Diseminado*,Arroxo,*Diseminado*,Arrojo
+2022-07,2026-12-23,update,unit,,33071,0105599,*Diseminado*,Freixe,*Diseminado*,Freije
+2022-07,2026-12-23,update,unit,,33071,0106899,*Diseminado*,Galiñeiros (Os),*Diseminado*,Galiñeiros
+2022-07,2026-12-23,update,unit,,33071,0107499,*Diseminado*,Lóutima,*Diseminado*,Loutima
+2022-07,2026-12-23,update,unit,,33071,0109399,*Diseminado*,Mazo de Bres (O),*Diseminado*,Mazo de Bres
+2022-07,2026-12-23,update,unit,,33071,0110799,*Diseminado*,Sirvallá,*Diseminado*,Silvallana
+2022-07,2026-12-23,update,unit,,33071,0111499,*Diseminado*,Teixo (O),*Diseminado*,Teijo
+2022-07,2026-12-23,update,unit,,33071,0201599,*Diseminado*,Castro (O),*Diseminado*,Castro (El)
+2022-07,2026-12-23,update,unit,,33071,0204199,*Diseminado*,Lamisqueira (A),*Diseminado*,Lamisqueira
+2022-07,2026-12-23,update,unit,,33071,0206799,*Diseminado*,Tingas (As),*Diseminado*,Tingas
+2022-07,2026-12-23,update,unit,,33071,0301499,*Diseminado*,Abraído,*Diseminado*,Abraido
+2022-07,2026-12-23,update,unit,,33071,0302999,*Diseminado*,Aguillón,*Diseminado*,Aguillon
+2022-07,2026-12-23,update,unit,,33071,0307299,*Diseminado*,Calvín,*Diseminado*,Calvin
+2022-07,2026-12-23,update,unit,,33071,0309199,*Diseminado*,Garda (A),*Diseminado*,Garda
+2022-07,2026-12-23,update,unit,,33071,0314899,*Diseminado*,Nío,*Diseminado*,Nio
+2022-07,2026-12-23,update,unit,,33071,0317099,*Diseminado*,Preiro (O),*Diseminado*,Pereiro
+2022-07,2026-12-23,update,unit,,33071,0321099,*Diseminado*,Valín,*Diseminado*,Valin
+2022-07,2026-12-23,update,unit,,33071,0322599,*Diseminado*,Veiga de Llan (A),*Diseminado*,Vega de Llan
+2022-07,2026-12-23,update,unit,,33071,0323199,*Diseminado*,Veiga de Sarza (A),*Diseminado*,Vega de Zarza
+2022-07,2026-12-23,update,unit,,33071,0401399,*Diseminado*,Armallos (Os),*Diseminado*,Almallos
+2022-07,2026-12-23,update,unit,,33071,0402899,*Diseminado*,Couces (Os),*Diseminado*,Couces
+2022-07,2026-12-23,update,unit,,33071,0403499,*Diseminado*,Couso (El),*Diseminado*,Couso
+2022-07,2026-12-23,update,unit,,33071,0404999,*Diseminado*,Esquíos (Os),*Diseminado*,Esquios
+2022-07,2026-12-23,update,unit,,33071,0405299,*Diseminado*,Folgueirosa (A),*Diseminado*,Folgueirosa
+2022-07,2026-12-23,update,unit,,33071,0406599,*Diseminado*,Navallo (O),*Diseminado*,Navallo
+2022-07,2026-12-23,update,unit,,33071,0407199,*Diseminado*,Preira (A),*Diseminado*,Pereira (La)
+2022-07,2026-12-23,update,unit,,33071,0408799,*Diseminado*,Santa Mariña,*Diseminado*,Santamarina
+2022-07,2026-12-23,update,unit,,33071,0409099,*Diseminado*,Teixóis (Os),*Diseminado*,Teijois
+2022-07,2026-12-23,update,unit,,33071,0410499,*Diseminado*,Turía,*Diseminado*,Turia
+2022-07,2026-12-23,update,unit,,33071,0411199,*Diseminado*,Veigas (As),*Diseminado*,Veigas (Las)
+2022-07,2026-12-23,update,unit,,33073,0101601,Augüera,Augüera,Aguera de Carriles,Aguera de Carriles
+2022-07,2026-12-23,update,unit,,33073,0104299,*Diseminado*,"L,Lama (La)",*Diseminado*,Llama (La)
+2022-07,2026-12-23,update,unit,,33073,0106899,*Diseminado*,Rozadiel.la,*Diseminado*,Rozadiella
+2022-07,2026-12-23,update,unit,,33073,0107401,Sumión de Baxu,Sumión de Baxu,Semellon de Abajo,Semellon de Abajo
+2022-07,2026-12-23,update,unit,,33073,0108001,Sumión D'Arriba,Sumión D'Arriba,Semellon de Arriba,Semellon de Arriba
+2022-07,2026-12-23,update,unit,,33073,0109301,Vil.larmóu,Vil.larmóu,Villarmou,Villarmou
+2022-07,2026-12-23,update,unit,,33073,0201501,Varadal (El),Varadal (El),Baradal,Baradal
+2022-07,2026-12-23,update,unit,,33073,0202099,*Diseminado*,Campucaldera,*Diseminado*,Campo Caldera
+2022-07,2026-12-23,update,unit,,33073,0203601,L.laneces,L.laneces,Llaneces de la Barca,Llaneces de la Barca
+2022-07,2026-12-23,update,unit,,33073,0204199,*Diseminado*,Ordial,*Diseminado*,Ordial de la Barca
+2022-07,2026-12-23,update,unit,,33073,0206701,Val.lamonte,Val.lamonte,Vallamonte,Vallamonte
+2022-07,2026-12-23,update,unit,,33073,0301499,*Diseminado*,Augüera,*Diseminado*,Aguera de la Barca
+2022-07,2026-12-23,update,unit,,33073,0304099,*Diseminado*,Castiel.lu,*Diseminado*,Castiello
+2022-07,2026-12-23,update,unit,,33073,0305399,*Diseminado*,Puente Tuña (El),*Diseminado*,Puente de Tuña
+2022-07,2026-12-23,update,unit,,33073,0306699,*Diseminado*,San Adrianu,*Diseminado*,San Adriano
+2022-07,2026-12-23,update,unit,,33073,0308801,Soutu,Soutu,Soto de la Barca,Soto de la Barca
+2022-07,2026-12-23,update,unit,,33073,0401399,*Diseminado*,Arcil.leiru,*Diseminado*,Arcillero
+2022-07,2026-12-23,update,unit,,33073,0402801,Bárzana,Bárzana,Barcena del Monasterio,Barcena del Monasterio
+2022-07,2026-12-23,update,unit,,33073,0404999,*Diseminado*,Carbayal,*Diseminado*,Carbajal
+2022-07,2026-12-23,update,unit,,33073,0405299,*Diseminado*,Zreicéu de la Cabuerna,*Diseminado*,Cerecedo de la Cabuerna
+2022-07,2026-12-23,update,unit,,33073,0407101,Ese,Ese,Ese de San Vicente,Ese de San Vicente
+2022-07,2026-12-23,update,unit,,33073,0408701,Folgueras,Folgueras,Folgueras de Cornas,Folgueras de Cornas
+2022-07,2026-12-23,update,unit,,33073,0409099,*Diseminado*,Arbederas,*Diseminado*,Hervederas
+2022-07,2026-12-23,update,unit,,33073,0410499,*Diseminado*,L.lanteiru,*Diseminado*,Lantero
+2022-07,2026-12-23,update,unit,,33073,0411101,L.luciernas,L.luciernas,Luciernas,Luciernas
+2022-07,2026-12-23,update,unit,,33073,0412699,*Diseminado*,Ol.leiros,*Diseminado*,Olleros
+2022-07,2026-12-23,update,unit,,33073,0414701,Samartín de Forcal.láu,Samartín de Forcal.láu,San Martin de Forcallao,San Martin de Forcallao
+2022-07,2026-12-23,update,unit,,33073,0415001,San Pedru,San Pedru,San Pedro,San Pedro
+2022-07,2026-12-23,update,unit,,33073,0417901,Tabláu del Ríu,Tabláu del Ríu,Tablado del Rio,Tablado del Rio
+2022-07,2026-12-23,update,unit,,33073,0418599,*Diseminado*,Binada (La),*Diseminado*,Vinada (La)
+2022-07,2026-12-23,update,unit,,33073,0501201,Bourres,Bourres,Borres,Borres
+2022-07,2026-12-23,update,unit,,33073,0502701,San Brismu,San Brismu,Samblismo,Samblismo
+2022-07,2026-12-23,update,unit,,33073,0503399,*Diseminado*,Vil.leirín,*Diseminado*,Villerino del Monte
+2022-07,2026-12-23,update,unit,,33073,0601101,Brañal.longa,Brañal.longa,Brañalonga,Brañalonga
+2022-07,2026-12-23,update,unit,,33073,0602699,*Diseminado*,Busl.lón,*Diseminado*,Busllon
+2022-07,2026-12-23,update,unit,,33073,0603299,*Diseminado*,Faéu,*Diseminado*,Faedo
+2022-07,2026-12-23,update,unit,,33073,0604799,*Diseminado*,Trapa,*Diseminado*,Trapa (La)
+2022-07,2026-12-23,update,unit,,33073,0605001,Valsiréu,Valsiréu,Valsoredo,Valsoredo
+2022-07,2026-12-23,update,unit,,33073,0702501,Bustiel.lu,Bustiel.lu,Bustiello de la Cabuerna,Bustiello de la Cabuerna
+2022-07,2026-12-23,update,unit,,33073,0703199,*Diseminado*,Campiel.lu,*Diseminado*,Campiello
+2022-07,2026-12-23,update,unit,,33073,0704699,*Diseminado*,L.laniel.lu,*Diseminado*,Laniello
+2022-07,2026-12-23,update,unit,,33073,0705999,*Diseminado*,L.lavandera,*Diseminado*,Lavandera
+2022-07,2026-12-23,update,unit,,33073,0801999,*Diseminado*,Busmión,*Diseminado*,Busmeon
+2022-07,2026-12-23,update,unit,,33073,0802499,*Diseminado*,Bustel.lín,*Diseminado*,Bustellin
+2022-07,2026-12-23,update,unit,,33073,0803001,Caeras,Caeras,Calleras,Calleras
+2022-07,2026-12-23,update,unit,,33073,0804599,*Diseminado*,Ese,*Diseminado*,Ese de Calleras
+2022-07,2026-12-23,update,unit,,33073,0805801,L.laneces,L.laneces,Llaneces de Calleras,Llaneces de Calleras
+2022-07,2026-12-23,update,unit,,33073,0808399,*Diseminado*,Rebol.lada (La),*Diseminado*,Rebollada (La)
+2022-07,2026-12-23,update,unit,,33073,0811799,*Diseminado*,Trabazu,*Diseminado*,Trabazo
+2022-07,2026-12-23,update,unit,,33073,0812299,*Diseminado*,Veneiru,*Diseminado*,Veneiro
+2022-07,2026-12-23,update,unit,,33073,0901899,*Diseminado*,Beisapía,*Diseminado*,Besapie
+2022-07,2026-12-23,update,unit,,33073,0902301,Colinas D'Arriba,Colinas D'Arriba,Colinas de Arriba,Colinas de Arriba
+2022-07,2026-12-23,update,unit,,33073,0903999,*Diseminado*,Coucel.lín (El),*Diseminado*,Coucellin
+2022-07,2026-12-23,update,unit,,33073,0904499,*Diseminado*,Cuestal.longa,*Diseminado*,Cuestalonga
+2022-07,2026-12-23,update,unit,,33073,0905799,*Diseminado*,Curriel.los,*Diseminado*,Curriellos
+2022-07,2026-12-23,update,unit,,33073,0908299,*Diseminado*,Rel.lón (El),*Diseminado*,Rellon (El)
+2022-07,2026-12-23,update,unit,,33073,0909501,Ricastiel.lu,Ricastiel.lu,Riocastiello,Riocastiello
+2022-07,2026-12-23,update,unit,,33073,0910901,Santiáu,Santiáu,Santiago Cerredo,Santiago Cerredo
+2022-07,2026-12-23,update,unit,,33073,1001499,*Diseminado*,Baspaulín,*Diseminado*,Buspaulin
+2022-07,2026-12-23,update,unit,,33073,1003599,*Diseminado*,Montescuru,*Diseminado*,Monteoscuro
+2022-07,2026-12-23,update,unit,,33073,1101301,Acebedal (L'),Acebedal (L'),Cebedal (La),Cebedal (La)
+2022-07,2026-12-23,update,unit,,33073,1103401,Col.lada,Col.lada,Collada,Collada
+2022-07,2026-12-23,update,unit,,33073,1104999,*Diseminado*,Faxera (La),*Diseminado*,Fajera (La)
+2022-07,2026-12-23,update,unit,,33073,1105299,*Diseminado*,Ordial,*Diseminado*,Ordial de Collada
+2022-07,2026-12-23,update,unit,,33073,1106599,*Diseminado*,Prau (El),*Diseminado*,Prado (El)
+2022-07,2026-12-23,update,unit,,33073,1107199,*Diseminado*,Rebol.losa (La),*Diseminado*,Rebollosa (La)
+2022-07,2026-12-23,update,unit,,33073,1108701,Recorva,Recorva,Recorba,Recorba
+2022-07,2026-12-23,update,unit,,33073,1109099,*Diseminado*,Vil.leirín,*Diseminado*,Villarino del Rio
+2022-07,2026-12-23,update,unit,,33073,1203301,Fondar (El),Fondar (El),Fondal (El),Fondal (El)
+2022-07,2026-12-23,update,unit,,33073,1205199,*Diseminado*,Peñafolgueiros,*Diseminado*,Peñafolgueros
+2022-07,2026-12-23,update,unit,,33073,1302601,Auteda (L'),Auteda (L'),Oteda (La),Oteda (La)
+2022-07,2026-12-23,update,unit,,33073,1303299,*Diseminado*,Vil.latriz,*Diseminado*,Villatriz
+2022-07,2026-12-23,update,unit,,33073,1401099,*Diseminado*,Zorera (La),*Diseminado*,Azorera (La)
+2022-07,2026-12-23,update,unit,,33073,1406299,*Diseminado*,Freisnu,*Diseminado*,Fresno
+2022-07,2026-12-23,update,unit,,33073,1407899,*Diseminado*,Xinestaza,*Diseminado*,Genestaza
+2022-07,2026-12-23,update,unit,,33073,1501999,*Diseminado*,Combarciu,*Diseminado*,Combarcio
+2022-07,2026-12-23,update,unit,,33073,1502401,Merías,Merías,Merilles,Merilles
+2022-07,2026-12-23,update,unit,,33073,1601801,Zreicéu,Zreicéu,Cerecedo del Monte,Cerecedo del Monte
+2022-07,2026-12-23,update,unit,,33073,1604401,Miñu,Miñu,Miño,Miño
+2022-07,2026-12-23,update,unit,,33073,1605701,Moraos,Moraos,Morados,Morados
+2022-07,2026-12-23,update,unit,,33073,1606099,*Diseminado*,Santolaya,*Diseminado*,Santa Eulalia de Miño
+2022-07,2026-12-23,update,unit,,33073,1607601,Tarantiel.los,Tarantiel.los,Tarantiellos,Tarantiellos
+2022-07,2026-12-23,update,unit,,33073,1608299,*Diseminado*,Tiera (La),*Diseminado*,Tejera (La)
+2022-07,2026-12-23,update,unit,,33073,1609501,Tremáu,Tremáu,Tremado,Tremado
+2022-07,2026-12-23,update,unit,,33073,1610999,*Diseminado*,Trespandu,*Diseminado*,Trespando
+2022-07,2026-12-23,update,unit,,33073,1612101,Yerbu,Yerbu,Yerbo,Yerbo
+2022-07,2026-12-23,update,unit,,33073,1701701,Folgueras,Folgueras,Folgueras de Muñalen,Folgueras de Muñalen
+2022-07,2026-12-23,update,unit,,33073,1703801,Veiga,Veiga,Vega de Muñalen,Vega de Muñalen
+2022-07,2026-12-23,update,unit,,33073,1802199,*Diseminado*,Candanéu,*Diseminado*,Candanedo
+2022-07,2026-12-23,update,unit,,33073,1803701,Brañascardén,Brañascardén,Escarden,Escarden
+2022-07,2026-12-23,update,unit,,33073,1804201,Folgueras del Ríu,Folgueras del Ríu,Folgueras del Rio,Folgueras del Rio
+2022-07,2026-12-23,update,unit,,33073,1805501,Monterizu,Monterizu,Monterizo,Monterizo
+2022-07,2026-12-23,update,unit,,33073,1808099,*Diseminado*,Silvayana,*Diseminado*,Silvallana
+2022-07,2026-12-23,update,unit,,33073,1901599,*Diseminado*,Telaya (La),*Diseminado*,Atalaya (La)
+2022-07,2026-12-23,update,unit,,33073,1902001,Barreiru,Barreiru,Barreiro,Barreiro
+2022-07,2026-12-23,update,unit,,33073,1903601,Barzanal.lana,Barzanal.lana,Barzanallana,Barzanallana
+2022-07,2026-12-23,update,unit,,33073,1905401,Contu,Contu,Conto,Conto
+2022-07,2026-12-23,update,unit,,33073,1906701,Foyéu,Foyéu,Foyedo,Foyedo
+2022-07,2026-12-23,update,unit,,33073,1907301,Fontes,Fontes,Fuentes,Fuentes
+2022-07,2026-12-23,update,unit,,33073,1909299,*Diseminado*,Sabadel,*Diseminado*,Sabadel de Navelgas
+2022-07,2026-12-23,update,unit,,33073,1910699,*Diseminado*,Vil.lar,*Diseminado*,Villar de Navelgas
+2022-07,2026-12-23,update,unit,,33073,2003001,Col.ladas (Las),Col.ladas (Las),Colladas (Las),Colladas (Las)
+2022-07,2026-12-23,update,unit,,33073,2004501,Faidal (El),Faidal (El),Faedal (El),Faedal (El)
+2022-07,2026-12-23,update,unit,,33073,2005899,*Diseminado*,Grandamuel.le,*Diseminado*,Grandamuelle
+2022-07,2026-12-23,update,unit,,33073,2008399,*Diseminado*,Vil.labona,*Diseminado*,Villabona
+2022-07,2026-12-23,update,unit,,33073,2101899,*Diseminado*,Verrugosu,*Diseminado*,Berrugoso
+2022-07,2026-12-23,update,unit,,33073,2102301,Zreizar,Zreizar,Cerezal,Cerezal
+2022-07,2026-12-23,update,unit,,33073,2105701,Oubona,Oubona,Obona,Obona
+2022-07,2026-12-23,update,unit,,33073,2106099,*Diseminado*,Venta Paratecha (La),*Diseminado*,Piedratecha
+2022-07,2026-12-23,update,unit,,33073,2107699,*Diseminado*,Robléu,*Diseminado*,Robledo de Obona
+2022-07,2026-12-23,update,unit,,33073,2109501,Vil.lal.luz,Vil.lal.luz,Villaluz,Villaluz
+2022-07,2026-12-23,update,unit,,33073,2204399,*Diseminado*,Pontiga (La),*Diseminado*,Pontigas (Las)
+2022-07,2026-12-23,update,unit,,33073,2303799,*Diseminado*,Coutu (El),*Diseminado*,Couto (El)
+2022-07,2026-12-23,update,unit,,33073,2304299,*Diseminado*,Espín (El),*Diseminado*,Espin (El)
+2022-07,2026-12-23,update,unit,,33073,2305599,*Diseminado*,Güérgola (La),*Diseminado*,Huergola (La)
+2022-07,2026-12-23,update,unit,,33073,2306801,Miariega (La),Miariega (La),Millariega (La),Millariega (La)
+2022-07,2026-12-23,update,unit,,33073,2307401,Preda (La),Preda (La),Pereda (La),Pereda (La)
+2022-07,2026-12-23,update,unit,,33073,2308001,Rañadoriu (El),Rañadoriu (El),Rañadoiro (El),Rañadoiro (El)
+2022-07,2026-12-23,update,unit,,33073,2309301,Vil.lanueva'L Rañadoriu,Vil.lanueva'L Rañadoriu,Villanueva de Rañadoiro,Villanueva de Rañadoiro
+2022-07,2026-12-23,update,unit,,33073,2309399,*Diseminado*,Vil.lanueva'L Rañadoriu,*Diseminado*,Villanueva de Rañadoiro
+2022-07,2026-12-23,update,unit,,33073,2402099,*Diseminado*,Armayán (L'),*Diseminado*,Armayan
+2022-07,2026-12-23,update,unit,,33073,2403601,Barréu,Barréu,Barredo,Barredo
+2022-07,2026-12-23,update,unit,,33073,2405499,*Diseminado*,Foniéu,*Diseminado*,Fenolledo
+2022-07,2026-12-23,update,unit,,33073,2406701,Nourón,Nourón,Noron,Noron
+2022-07,2026-12-23,update,unit,,33073,2407301,Parafita,Parafita,Piedrafita,Piedrafita
+2022-07,2026-12-23,update,unit,,33073,2410699,*Diseminado*,Quintaniel.la,*Diseminado*,Quintaniella
+2022-07,2026-12-23,update,unit,,33073,2411301,Santuyanu,Santuyanu,Santullano,Santullano
+2022-07,2026-12-23,update,unit,,33073,2412899,*Diseminado*,Soledá (La),*Diseminado*,Soledad (La)
+2022-07,2026-12-23,update,unit,,33073,2504099,*Diseminado*,L.lavadoira,*Diseminado*,Lavadoira
+2022-07,2026-12-23,update,unit,,33073,2601301,Bardulés,Bardulés,Berdules,Berdules
+2022-07,2026-12-23,update,unit,,33073,2603401,Mal.layu,Mal.layu,Mallayo,Mallayo
+2022-07,2026-12-23,update,unit,,33073,2604999,*Diseminado*,Mirayu de Baxu,*Diseminado*,Mirallo de Abajo
+2022-07,2026-12-23,update,unit,,33073,2605299,*Diseminado*,Perl.luces,*Diseminado*,Perluces
+2022-07,2026-12-23,update,unit,,33073,2609099,*Diseminado*,Vil.lar de Sapos,*Diseminado*,Villar de Sapos
+2022-07,2026-12-23,update,unit,,33073,2703399,*Diseminado*,Peligru (El),*Diseminado*,Peligro (El)
+2022-07,2026-12-23,update,unit,,33073,2704899,*Diseminado*,San Antoniu,*Diseminado*,San Antonio
+2022-07,2026-12-23,update,unit,,33073,2705101,San Esteban,San Esteban,San Esteban de Relamiego,San Esteban de Relamiego
+2022-07,2026-12-23,update,unit,,33073,2707001,Val.les,Val.les,Valles de Teso,Valles de Teso
+2022-07,2026-12-23,update,unit,,33073,2801101,Bul.lacente,Bul.lacente,Bullacente,Bullacente
+2022-07,2026-12-23,update,unit,,33073,2803299,*Diseminado*,Zreizal (La),*Diseminado*,Cerezal (La)
+2022-07,2026-12-23,update,unit,,33073,2804701,Colobreiru,Colobreiru,Coldobrero,Coldobrero
+2022-07,2026-12-23,update,unit,,33073,2805099,*Diseminado*,L.leirosa (La),*Diseminado*,Leirosa (La)
+2022-07,2026-12-23,update,unit,,33073,2808599,*Diseminado*,Paradiel.la (La),*Diseminado*,Paradiella
+2022-07,2026-12-23,update,unit,,33073,2810201,Rel.lanos,Rel.lanos,Rellanos,Rellanos
+2022-07,2026-12-23,update,unit,,33073,2811999,*Diseminado*,Teixedal (El),*Diseminado*,Tejedal (La)
+2022-07,2026-12-23,update,unit,,33073,2812499,*Diseminado*,Val.linaferrera,*Diseminado*,Vallinaferrera
+2022-07,2026-12-23,update,unit,,33073,2905901,Rodical (El),Rodical (El),Rodical,Rodical
+2022-07,2026-12-23,update,unit,,33073,2906201,Valserondu,Valserondu,Valserondo,Valserondo
+2022-07,2026-12-23,update,unit,,33073,3001501,Bárzana,Bárzana,Barzana de San Facundo,Barzana de San Facundo
+2022-07,2026-12-23,update,unit,,33073,3003601,Cerviáu,Cerviáu,Cerviago,Cerviago
+2022-07,2026-12-23,update,unit,,33073,3005401,Mirayu D'Arriba,Mirayu D'Arriba,Mirallo de Arriba,Mirallo de Arriba
+2022-07,2026-12-23,update,unit,,33073,3006799,*Diseminado*,Pondusén,*Diseminado*,Pendosen
+2022-07,2026-12-23,update,unit,,33073,3007301,San Fagondu,San Fagondu,San Facundo,San Facundo
+2022-07,2026-12-23,update,unit,,33073,3008901,Vil.lacín,Vil.lacín,Villacin,Villacin
+2022-07,2026-12-23,update,unit,,33073,3103501,Cabanas,Cabanas,Cabañas,Cabañas
+2022-07,2026-12-23,update,unit,,33073,3105399,*Diseminado*,L.lau,*Diseminado*,Lago
+2022-07,2026-12-23,update,unit,,33073,3106601,Piñera (La),Piñera (La),Piñera de San Felix,Piñera de San Felix
+2022-07,2026-12-23,update,unit,,33073,3107201,San Fliz,San Fliz,San Felix,San Felix
+2022-07,2026-12-23,update,unit,,33073,3109199,*Diseminado*,Tamayanes de Baxu,*Diseminado*,Tamallanes de Abajo
+2022-07,2026-12-23,update,unit,,33073,3110599,*Diseminado*,Tamayanes D'Arriba,*Diseminado*,Tamallanes de Arriba
+2022-07,2026-12-23,update,unit,,33073,3202801,Xinestosa,Xinestosa,Genestosa,Genestosa
+2022-07,2026-12-23,update,unit,,33073,3204901,Paniceiros,Paniceiros,Paniceros,Paniceros
+2022-07,2026-12-23,update,unit,,33073,3205201,San Frichosu,San Frichosu,San Fructuoso,San Fructuoso
+2022-07,2026-12-23,update,unit,,33073,3302799,*Diseminado*,Freisnu (El),*Diseminado*,Fresno de San Martin (El)
+2022-07,2026-12-23,update,unit,,33073,3303301,Xera,Xera,Gera,Gera
+2022-07,2026-12-23,update,unit,,33073,3306401,Samartín,Samartín,San Martin de Semproniana,San Martin de Semproniana
+2022-07,2026-12-23,update,unit,,33073,3307099,*Diseminado*,Val.lecueva,*Diseminado*,Vallecueva
+2022-07,2026-12-23,update,unit,,33073,3308601,Veiga,Veiga,Vega de Rey,Vega de Rey
+2022-07,2026-12-23,update,unit,,33073,3309901,Vil.laxulián/Villajulián,Vil.laxulián/Villajulián,Villajulian,Villajulian
+2022-07,2026-12-23,update,unit,,33073,3310301,Vil.lar,Vil.lar,Villarpadriz,Villarpadriz
+2022-07,2026-12-23,update,unit,,33073,3401101,Colinas de Baxu,Colinas de Baxu,Colinas de Abajo,Colinas de Abajo
+2022-07,2026-12-23,update,unit,,33073,3402601,Espín (L'),Espín (L'),Espin (El),Espin (El)
+2022-07,2026-12-23,update,unit,,33073,3403201,Horria,Horria,Orrea,Orrea
+2022-07,2026-12-23,update,unit,,33073,3404701,Preda,Preda,Pereda de Sangoñedo,Pereda de Sangoñedo
+2022-07,2026-12-23,update,unit,,33073,3405001,Sangoñéu,Sangoñéu,Sangoñedo,Sangoñedo
+2022-07,2026-12-23,update,unit,,33073,3501001,Cruceru (El),Cruceru (El),Crucero (El),Crucero (El)
+2022-07,2026-12-23,update,unit,,33073,3503199,*Diseminado*,Chanos (Los),*Diseminado*,Llanos (Los)
+2022-07,2026-12-23,update,unit,,33073,3505999,*Diseminado*,Rivil.lar (El),*Diseminado*,Riovillar
+2022-07,2026-12-23,update,unit,,33073,3506201,Santolaya,Santolaya,Santa Eulalia de Tineo,Santa Eulalia de Tineo
+2022-07,2026-12-23,update,unit,,33073,3507899,*Diseminado*,Tiera (La),*Diseminado*,Tejera (La)
+2022-07,2026-12-23,update,unit,,33073,3508401,Truébanu,Truébanu,Truebano,Truebano
+2022-07,2026-12-23,update,unit,,33073,3510199,*Diseminado*,Val.le (El),*Diseminado*,Valle (El)
+2022-07,2026-12-23,update,unit,,33073,3511801,Vil.lacabrera,Vil.lacabrera,Villacabrera,Villacabrera
+2022-07,2026-12-23,update,unit,,33073,3511899,*Diseminado*,Vil.lacabrera,*Diseminado*,Villacabrera
+2022-07,2026-12-23,update,unit,,33073,3603001,Pousada,Pousada,Posada,Posada
+2022-07,2026-12-23,update,unit,,33073,3701899,*Diseminado*,Arroyu,*Diseminado*,Arroyo
+2022-07,2026-12-23,update,unit,,33073,3702301,Campu,Campu,Campo de Sobrado,Campo de Sobrado
+2022-07,2026-12-23,update,unit,,33073,3704401,Sobráu,Sobráu,Sobrado,Sobrado
+2022-07,2026-12-23,update,unit,,33073,3705701,Teixeiru,Teixeiru,Tejero,Tejero
+2022-07,2026-12-23,update,unit,,33073,3708299,*Diseminado*,Vil.lafronte,*Diseminado*,Villafronte
+2022-07,2026-12-23,update,unit,,33073,3709501,Vil.lamiana,Vil.lamiana,Villameana,Villameana
+2022-07,2026-12-23,update,unit,,33073,3803899,*Diseminado*,Corniel.la,*Diseminado*,Corniella
+2022-07,2026-12-23,update,unit,,33073,3804399,*Diseminado*,Pilutuertu,*Diseminado*,Pilotuerto
+2022-07,2026-12-23,update,unit,,33073,3805699,*Diseminado*,Pruída (La),*Diseminado*,Prohida (La)
+2022-07,2026-12-23,update,unit,,33073,3806999,*Diseminado*,Requeixu,*Diseminado*,Requejo
+2022-07,2026-12-23,update,unit,,33073,3809401,Vil.lanueva,Vil.lanueva,Villanueva de Sorriba,Villanueva de Sorriba
+2022-07,2026-12-23,update,unit,,33073,3901601,Bustiel.lu,Bustiel.lu,Bustellon,Bustellon
+2022-07,2026-12-23,update,unit,,33073,3902199,*Diseminado*,Ribiel.la,*Diseminado*,Riviella
+2022-07,2026-12-23,update,unit,,33073,3904201,Tabláu Ribiel.la,Tabláu Ribiel.la,Tablado de Riviella,Tablado de Riviella
+2022-07,2026-12-23,update,unit,,33073,3905599,*Diseminado*,Val.le (El),*Diseminado*,Valle de Tablado
+2022-07,2026-12-23,update,unit,,33073,4004699,*Diseminado*,Bonavista,*Diseminado*,Buenavista
+2022-07,2026-12-23,update,unit,,33073,4006299,*Diseminado*,Fuexu,*Diseminado*,Fuejo
+2022-07,2026-12-23,update,unit,,33073,4007899,*Diseminado*,L.laneza (La),*Diseminado*,Llaneza (La)
+2022-07,2026-12-23,update,unit,,33073,4008499,*Diseminado*,Chanurriegu,*Diseminado*,Llanorriego
+2022-07,2026-12-23,update,unit,,33073,4009701,Máñules,Máñules,Mañores,Mañores
+2022-07,2026-12-23,update,unit,,33073,4011899,*Diseminado*,Paral.longa,*Diseminado*,Piedralonga
+2022-07,2026-12-23,update,unit,,33073,4014401,Tinéu,Tinéu,Tineo,Tineo
+2022-07,2026-12-23,update,unit,,33073,4015799,*Diseminado*,Venta Arcadiu (La),*Diseminado*,Venta Arcadio
+2022-07,2026-12-23,update,unit,,33073,4016099,*Diseminado*,Venta Quilinu (La),*Diseminado*,Venta de Aquilino
+2022-07,2026-12-23,update,unit,,33073,4017699,*Diseminado*,Venta L'Aire (La),*Diseminado*,Venta del Aire
+2022-07,2026-12-23,update,unit,,33073,4018299,*Diseminado*,Venta'L Paganu (La),*Diseminado*,Venta El Pagano
+2022-07,2026-12-23,update,unit,,33073,4019599,*Diseminado*,Venta Quildán (La),*Diseminado*,Venta Quildan
+2022-07,2026-12-23,update,unit,,33073,4101901,Sabadel,Sabadel,Sabadel de Troncedo,Sabadel de Troncedo
+2022-07,2026-12-23,update,unit,,33073,4102401,Troncéu,Troncéu,Troncedo,Troncedo
+2022-07,2026-12-23,update,unit,,33073,4103001,Vil.lapró,Vil.lapró,Villapro,Villapro
+2022-07,2026-12-23,update,unit,,33073,4201899,*Diseminado*,Bombiáu,*Diseminado*,Bombeao
+2022-07,2026-12-23,update,unit,,33073,4202399,*Diseminado*,Cabaniel.las,*Diseminado*,Cabañiellas
+2022-07,2026-12-23,update,unit,,33073,4203901,Castañéu,Castañéu,Castañedo,Castañedo
+2022-07,2026-12-23,update,unit,,33073,4204499,*Diseminado*,Espinaréu,*Diseminado*,Espinaredo
+2022-07,2026-12-23,update,unit,,33073,4205701,Pontecastru (La),Pontecastru (La),Puentecastro,Puentecastro
+2022-07,2026-12-23,update,unit,,33073,4206001,Tourayu,Tourayu,Torayo,Torayo
+2022-07,2026-12-23,update,unit,,33073,4301701,Bustel.lán,Bustel.lán,Bustellan,Bustellan
+2022-07,2026-12-23,update,unit,,33073,4302201,Busturniegu,Busturniegu,Bustoburniego,Bustoburniego
+2022-07,2026-12-23,update,unit,,33073,4304301,Folgueirúa,Folgueirúa,Folguerua,Folguerua
+2022-07,2026-12-23,update,unit,,33073,4306901,Vil.latresmil,Vil.latresmil,Villatresmil,Villatresmil
+2022-07,2026-12-23,update,unit,,33073,4401601,Freisnéu,Freisnéu,Fresnedo,Fresnedo
+2022-07,2026-12-23,update,unit,,33073,4402101,Zardaín,Zardaín,Zardain,Zardain
+2022-07,2026-12-23,update,unit,,40040,0001799,*Diseminado*,Aldeonsancho,Diseminado,Aldeonsancho
+2022-07,2026-12-23,update,unit,,40155,0005699,*Diseminado*,Parque Robledo,Diseminado,Parque Robledo
+2022-07,2026-12-23,update,unit,,40191,0001799,*Diseminado*,Rades (La),Diseminado,Rades (La)
+2022-07,2026-12-23,update,unit,,40191,0002299,*Diseminado*,Rosuero,Diseminado,Rosuero
+2022-07,2026-12-23,update,unit,,40191,0005699,*Diseminado*,Villarejo,Diseminado,Villarejo
+2022-07,2026-12-23,update,unit,,40208,0004399,*Diseminado*,Cuesta (La),Diseminado,Cuesta (La)
+2022-07,2026-12-23,update,unit,,43136,0002201,Ràpita (La),Ràpita (La),Sant Carles de la Rapita,Sant Carles de la Rapita
+2022-07,2026-12-23,update,unit,,43136,0002299,*Diseminado*,Ràpita (La),*Diseminado*,Sant Carles de la Rapita
+2022-07,2026-12-23,create,zipcode_municipality,03740,43093,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,04279,04041,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,05166,05258,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,05301,05142,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,07670,07040,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,07813,07054,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,08455,08108,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,26586,26100,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,33154,33021,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,33588,33049,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,35565,35029,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,38632,38035,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,38700,38008,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,38870,38050,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,40315,40051,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,43360,43013,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,45680,45185,,,,,
+2022-07,2026-12-23,create,zipcode_municipality,50027,50225,,,,,
+2022-07,2026-12-23,create,zipcode_unit,01250,01009,0002201,,,,
+2022-07,2026-12-23,create,zipcode_unit,01440,01054,0007599,,,,
+2022-07,2026-12-23,create,zipcode_unit,01449,01054,0004399,,,,
+2022-07,2026-12-23,create,zipcode_unit,01449,01054,0005699,,,,
+2022-07,2026-12-23,create,zipcode_unit,01449,01054,0010899,,,,
+2022-07,2026-12-23,create,zipcode_unit,01450,01054,0006999,,,,
+2022-07,2026-12-23,create,zipcode_unit,02211,02007,0004399,,,,
+2022-07,2026-12-23,create,zipcode_unit,02450,02067,0007599,,,,
+2022-07,2026-12-23,create,zipcode_unit,03205,03065,0008101,,,,
+2022-07,2026-12-23,create,zipcode_unit,03740,43093,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,04279,04041,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,04814,04006,0006901,,,,
+2022-07,2026-12-23,create,zipcode_unit,05164,05194,0001701,,,,
+2022-07,2026-12-23,create,zipcode_unit,05166,05258,0001701,,,,
+2022-07,2026-12-23,create,zipcode_unit,05294,05093,0002201,,,,
+2022-07,2026-12-23,create,zipcode_unit,05301,05142,0001701,,,,
+2022-07,2026-12-23,create,zipcode_unit,06011,06015,0009499,,,,
+2022-07,2026-12-23,create,zipcode_unit,06615,06018,0003899,,,,
+2022-07,2026-12-23,create,zipcode_unit,07670,07040,0007599,,,,
+2022-07,2026-12-23,create,zipcode_unit,07813,07054,0002202,,,,
+2022-07,2026-12-23,create,zipcode_unit,07813,07054,0002204,,,,
+2022-07,2026-12-23,create,zipcode_unit,07840,07054,0004305,,,,
+2022-07,2026-12-23,create,zipcode_unit,07840,07054,0004306,,,,
+2022-07,2026-12-23,create,zipcode_unit,07840,07054,0004311,,,,
+2022-07,2026-12-23,create,zipcode_unit,08455,08108,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,09194,09073,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,09211,09134,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,09314,09256,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,10261,10153,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,10331,10213,0002201,,,,
+2022-07,2026-12-23,create,zipcode_unit,12520,12082,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,12520,12082,0003801,,,,
+2022-07,2026-12-23,create,zipcode_unit,13110,06062,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,14260,14028,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,15108,15019,0527699,,,,
+2022-07,2026-12-23,create,zipcode_unit,15138,15023,0608501,,,,
+2022-07,2026-12-23,create,zipcode_unit,15145,15041,0351399,,,,
+2022-07,2026-12-23,create,zipcode_unit,15145,15041,0817599,,,,
+2022-07,2026-12-23,create,zipcode_unit,15145,15041,0818199,,,,
+2022-07,2026-12-23,create,zipcode_unit,15145,15041,0819499,,,,
+2022-07,2026-12-23,create,zipcode_unit,15145,15041,0820899,,,,
+2022-07,2026-12-23,create,zipcode_unit,15145,15041,0821599,,,,
+2022-07,2026-12-23,create,zipcode_unit,15145,15041,0822099,,,,
+2022-07,2026-12-23,create,zipcode_unit,15145,15041,0823699,,,,
+2022-07,2026-12-23,create,zipcode_unit,15145,15041,0824199,,,,
+2022-07,2026-12-23,create,zipcode_unit,15270,15023,0303501,,,,
+2022-07,2026-12-23,create,zipcode_unit,15270,15023,0306601,,,,
+2022-07,2026-12-23,create,zipcode_unit,15270,15023,0307201,,,,
+2022-07,2026-12-23,create,zipcode_unit,15270,15023,0308801,,,,
+2022-07,2026-12-23,create,zipcode_unit,15379,15032,0252901,,,,
+2022-07,2026-12-23,create,zipcode_unit,15565,15081,0419801,,,,
+2022-07,2026-12-23,create,zipcode_unit,15565,15081,0442001,,,,
+2022-07,2026-12-23,create,zipcode_unit,15565,15081,0448901,,,,
+2022-07,2026-12-23,create,zipcode_unit,15565,15081,0456401,,,,
+2022-07,2026-12-23,create,zipcode_unit,15568,15081,0216501,,,,
+2022-07,2026-12-23,create,zipcode_unit,15911,15074,0705999,,,,
+2022-07,2026-12-23,create,zipcode_unit,17199,17163,0005601,,,,
+2022-07,2026-12-23,create,zipcode_unit,18440,18035,0004399,,,,
+2022-07,2026-12-23,create,zipcode_unit,19185,19071,0006999,,,,
+2022-07,2026-12-23,create,zipcode_unit,19332,19188,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,20120,20040,0012099,,,,
+2022-07,2026-12-23,create,zipcode_unit,20570,20074,0008199,,,,
+2022-07,2026-12-23,create,zipcode_unit,20570,20074,0009499,,,,
+2022-07,2026-12-23,create,zipcode_unit,20570,20074,0010899,,,,
+2022-07,2026-12-23,create,zipcode_unit,20570,20074,0011599,,,,
+2022-07,2026-12-23,create,zipcode_unit,20570,20074,0012099,,,,
+2022-07,2026-12-23,create,zipcode_unit,20570,20074,0013699,,,,
+2022-07,2026-12-23,create,zipcode_unit,20570,20074,0014199,,,,
+2022-07,2026-12-23,create,zipcode_unit,20577,20011,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,20577,20011,0003899,,,,
+2022-07,2026-12-23,create,zipcode_unit,20577,20011,0004399,,,,
+2022-07,2026-12-23,create,zipcode_unit,20577,20011,0005699,,,,
+2022-07,2026-12-23,create,zipcode_unit,20577,20011,0006999,,,,
+2022-07,2026-12-23,create,zipcode_unit,20577,20011,0007599,,,,
+2022-07,2026-12-23,create,zipcode_unit,21630,21011,0002201,,,,
+2022-07,2026-12-23,create,zipcode_unit,21650,21018,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,22363,22189,0006999,,,,
+2022-07,2026-12-23,create,zipcode_unit,23391,23091,0005699,,,,
+2022-07,2026-12-23,create,zipcode_unit,24891,24076,0011599,,,,
+2022-07,2026-12-23,create,zipcode_unit,25213,25216,0001701,,,,
+2022-07,2026-12-23,create,zipcode_unit,25271,25192,0008199,,,,
+2022-07,2026-12-23,create,zipcode_unit,25517,25161,0005699,,,,
+2022-07,2026-12-23,create,zipcode_unit,25518,25161,0006999,,,,
+2022-07,2026-12-23,create,zipcode_unit,25739,25034,0008101,,,,
+2022-07,2026-12-23,create,zipcode_unit,26586,26100,0002201,,,,
+2022-07,2026-12-23,create,zipcode_unit,27229,27020,1707599,,,,
+2022-07,2026-12-23,create,zipcode_unit,27310,27052,0519701,,,,
+2022-07,2026-12-23,create,zipcode_unit,27514,27016,1813599,,,,
+2022-07,2026-12-23,create,zipcode_unit,27720,27048,0307299,,,,
+2022-07,2026-12-23,create,zipcode_unit,27720,27048,0308899,,,,
+2022-07,2026-12-23,create,zipcode_unit,27721,27048,0611999,,,,
+2022-07,2026-12-23,create,zipcode_unit,27721,27048,0612401,,,,
+2022-07,2026-12-23,create,zipcode_unit,28110,28009,0011501,,,,
+2022-07,2026-12-23,create,zipcode_unit,28160,28145,0008102,,,,
+2022-07,2026-12-23,create,zipcode_unit,28524,28123,0007599,,,,
+2022-07,2026-12-23,create,zipcode_unit,29120,29008,0001711,,,,
+2022-07,2026-12-23,create,zipcode_unit,29500,29012,0009499,,,,
+2022-07,2026-12-23,create,zipcode_unit,30430,30017,0013699,,,,
+2022-07,2026-12-23,create,zipcode_unit,31193,31040,0301499,,,,
+2022-07,2026-12-23,create,zipcode_unit,31440,31159,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,31692,31003,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,32318,32009,1301101,,,,
+2022-07,2026-12-23,create,zipcode_unit,32372,32015,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,32374,32015,0301499,,,,
+2022-07,2026-12-23,create,zipcode_unit,32624,32021,0201501,,,,
+2022-07,2026-12-23,create,zipcode_unit,32626,32021,0602601,,,,
+2022-07,2026-12-23,create,zipcode_unit,33128,33051,0113599,,,,
+2022-07,2026-12-23,create,zipcode_unit,33128,33051,0114099,,,,
+2022-07,2026-12-23,create,zipcode_unit,33154,33021,0702501,,,,
+2022-07,2026-12-23,create,zipcode_unit,33155,33021,0412699,,,,
+2022-07,2026-12-23,create,zipcode_unit,33313,33076,3306499,,,,
+2022-07,2026-12-23,create,zipcode_unit,33539,33049,1510099,,,,
+2022-07,2026-12-23,create,zipcode_unit,33584,33049,1218499,,,,
+2022-07,2026-12-23,create,zipcode_unit,33588,33049,1907399,,,,
+2022-07,2026-12-23,create,zipcode_unit,33612,33037,0906099,,,,
+2022-07,2026-12-23,create,zipcode_unit,33775,33071,0304099,,,,
+2022-07,2026-12-23,create,zipcode_unit,33929,33031,0813899,,,,
+2022-07,2026-12-23,create,zipcode_unit,34490,34174,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,35269,35002,0007502,,,,
+2022-07,2026-12-23,create,zipcode_unit,35430,35008,0003801,,,,
+2022-07,2026-12-23,create,zipcode_unit,35544,35024,0020601,,,,
+2022-07,2026-12-23,create,zipcode_unit,35565,35029,0004302,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0101699,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0102101,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0103701,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0104299,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0105599,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0106801,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0108001,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0109301,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0110799,,,,
+2022-07,2026-12-23,create,zipcode_unit,36640,36044,0113599,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0001701,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0001702,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0001703,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0010801,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0015401,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0015403,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0016701,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0016702,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0016703,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0016704,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0016705,,,,
+2022-07,2026-12-23,create,zipcode_unit,38292,38046,0016706,,,,
+2022-07,2026-12-23,create,zipcode_unit,38379,38025,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,38389,38051,0002201,,,,
+2022-07,2026-12-23,create,zipcode_unit,38399,38039,0003801,,,,
+2022-07,2026-12-23,create,zipcode_unit,38428,38034,0013601,,,,
+2022-07,2026-12-23,create,zipcode_unit,38428,38034,0013699,,,,
+2022-07,2026-12-23,create,zipcode_unit,38429,38034,0014101,,,,
+2022-07,2026-12-23,create,zipcode_unit,38429,38034,0014199,,,,
+2022-07,2026-12-23,create,zipcode_unit,38440,38018,0004399,,,,
+2022-07,2026-12-23,create,zipcode_unit,38440,38018,0007599,,,,
+2022-07,2026-12-23,create,zipcode_unit,38480,38010,0002201,,,,
+2022-07,2026-12-23,create,zipcode_unit,38588,38005,0015410,,,,
+2022-07,2026-12-23,create,zipcode_unit,38590,38020,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,38590,38020,0003899,,,,
+2022-07,2026-12-23,create,zipcode_unit,38591,38020,0011599,,,,
+2022-07,2026-12-23,create,zipcode_unit,38591,38020,0015499,,,,
+2022-07,2026-12-23,create,zipcode_unit,38632,38035,0009401,,,,
+2022-07,2026-12-23,create,zipcode_unit,38632,38035,0009402,,,,
+2022-07,2026-12-23,create,zipcode_unit,38632,38035,0009499,,,,
+2022-07,2026-12-23,create,zipcode_unit,38660,38001,0017313,,,,
+2022-07,2026-12-23,create,zipcode_unit,38677,38001,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,38678,38001,0017399,,,,
+2022-07,2026-12-23,create,zipcode_unit,38679,38001,0009402,,,,
+2022-07,2026-12-23,create,zipcode_unit,38686,38019,0002202,,,,
+2022-07,2026-12-23,create,zipcode_unit,38686,38019,0002203,,,,
+2022-07,2026-12-23,create,zipcode_unit,38687,38019,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,38688,38019,0008109,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38008,0005602,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0003899,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0005699,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0009499,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0010899,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0012099,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0013699,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0014199,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0015401,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0015499,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0017399,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0018999,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0020699,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0022899,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0024999,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0026599,,,,
+2022-07,2026-12-23,create,zipcode_unit,38700,38037,0027199,,,,
+2022-07,2026-12-23,create,zipcode_unit,38710,38008,0005699,,,,
+2022-07,2026-12-23,create,zipcode_unit,38710,38008,0006999,,,,
+2022-07,2026-12-23,create,zipcode_unit,38714,38030,0002206,,,,
+2022-07,2026-12-23,create,zipcode_unit,38715,38030,0009499,,,,
+2022-07,2026-12-23,create,zipcode_unit,38715,38037,0007599,,,,
+2022-07,2026-12-23,create,zipcode_unit,38720,38033,0006901,,,,
+2022-07,2026-12-23,create,zipcode_unit,38720,38033,0006999,,,,
+2022-07,2026-12-23,create,zipcode_unit,38728,38016,0002201,,,,
+2022-07,2026-12-23,create,zipcode_unit,38728,38016,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,38728,38016,0003801,,,,
+2022-07,2026-12-23,create,zipcode_unit,38728,38016,0003802,,,,
+2022-07,2026-12-23,create,zipcode_unit,38728,38016,0003899,,,,
+2022-07,2026-12-23,create,zipcode_unit,38728,38016,0006999,,,,
+2022-07,2026-12-23,create,zipcode_unit,38728,38016,0011501,,,,
+2022-07,2026-12-23,create,zipcode_unit,38728,38016,0015401,,,,
+2022-07,2026-12-23,create,zipcode_unit,38728,38016,0015499,,,,
+2022-07,2026-12-23,create,zipcode_unit,38729,38033,0015499,,,,
+2022-07,2026-12-23,create,zipcode_unit,38750,38027,0005602,,,,
+2022-07,2026-12-23,create,zipcode_unit,38759,38027,0006904,,,,
+2022-07,2026-12-23,create,zipcode_unit,38768,38024,0015401,,,,
+2022-07,2026-12-23,create,zipcode_unit,38768,38027,0009403,,,,
+2022-07,2026-12-23,create,zipcode_unit,38780,38047,0002299,,,,
+2022-07,2026-12-23,create,zipcode_unit,38780,38047,0003899,,,,
+2022-07,2026-12-23,create,zipcode_unit,38780,38047,0005699,,,,
+2022-07,2026-12-23,create,zipcode_unit,38780,38047,0009499,,,,
+2022-07,2026-12-23,create,zipcode_unit,38780,38047,0010899,,,,
+2022-07,2026-12-23,create,zipcode_unit,38829,38021,0020699,,,,
+2022-07,2026-12-23,create,zipcode_unit,38870,38050,0026501,,,,
+2022-07,2026-12-23,create,zipcode_unit,38890,38021,0005699,,,,
+2022-07,2026-12-23,create,zipcode_unit,38911,38013,0009402,,,,
+2022-07,2026-12-23,create,zipcode_unit,39292,39017,0005601,,,,
+2022-07,2026-12-23,create,zipcode_unit,39292,39017,0006901,,,,
+2022-07,2026-12-23,create,zipcode_unit,39292,39017,0008101,,,,
+2022-07,2026-12-23,create,zipcode_unit,39292,39017,0013601,,,,
+2022-07,2026-12-23,create,zipcode_unit,39294,39017,0004301,,,,
+2022-07,2026-12-23,create,zipcode_unit,39294,39017,0007501,,,,
+2022-07,2026-12-23,create,zipcode_unit,39294,39017,0010801,,,,
+2022-07,2026-12-23,create,zipcode_unit,39812,39067,0006901,,,,
+2022-07,2026-12-23,create,zipcode_unit,40239,40905,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,40315,40051,0001701,,,,
+2022-07,2026-12-23,create,zipcode_unit,40430,40030,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,40469,40069,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,41563,41039,0006999,,,,
+2022-07,2026-12-23,create,zipcode_unit,41897,41057,0003899,,,,
+2022-07,2026-12-23,create,zipcode_unit,43002,43148,0013699,,,,
+2022-07,2026-12-23,create,zipcode_unit,43360,43013,0003809,,,,
+2022-07,2026-12-23,create,zipcode_unit,43529,43133,0002204,,,,
+2022-07,2026-12-23,create,zipcode_unit,44141,44088,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,44192,44216,0008199,,,,
+2022-07,2026-12-23,create,zipcode_unit,44195,44216,0008199,,,,
+2022-07,2026-12-23,create,zipcode_unit,44792,44167,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,45216,45038,0004399,,,,
+2022-07,2026-12-23,create,zipcode_unit,45680,45185,0001701,,,,
+2022-07,2026-12-23,create,zipcode_unit,46391,46213,0030499,,,,
+2022-07,2026-12-23,create,zipcode_unit,46920,46169,0001702,,,,
+2022-07,2026-12-23,create,zipcode_unit,49511,49071,0003899,,,,
+2022-07,2026-12-23,create,zipcode_unit,49622,49170,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,49698,49029,0001799,,,,
+2022-07,2026-12-23,create,zipcode_unit,50016,50297,0009403,,,,
+2022-07,2026-12-23,create,zipcode_unit,50027,50225,0001701,,,,
+2022-07,2026-12-23,create,zipcode_unit,50720,50297,0017399,,,,
+2022-07,2026-12-23,delete,zipcode_unit,00085,49064,0005699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,00633,26005,0001799,,,,
+2022-07,2026-12-23,delete,zipcode_unit,01830,10189,0001799,,,,
+2022-07,2026-12-23,delete,zipcode_unit,01857,10003,0001799,,,,
+2022-07,2026-12-23,delete,zipcode_unit,02170,21013,0001701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,02395,29051,0002201,,,,
+2022-07,2026-12-23,delete,zipcode_unit,02410,09018,0002201,,,,
+2022-07,2026-12-23,delete,zipcode_unit,03660,35014,0002202,,,,
+2022-07,2026-12-23,delete,zipcode_unit,05150,05194,0001701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,05519,33024,1703801,,,,
+2022-07,2026-12-23,delete,zipcode_unit,06692,06062,0001701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,06692,06062,0001799,,,,
+2022-07,2026-12-23,delete,zipcode_unit,07120,04013,0005699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,07800,07054,0002202,,,,
+2022-07,2026-12-23,delete,zipcode_unit,07800,07054,0002204,,,,
+2022-07,2026-12-23,delete,zipcode_unit,07840,07054,0004317,,,,
+2022-07,2026-12-23,delete,zipcode_unit,07849,07054,0004305,,,,
+2022-07,2026-12-23,delete,zipcode_unit,07849,07054,0004306,,,,
+2022-07,2026-12-23,delete,zipcode_unit,07849,07054,0004311,,,,
+2022-07,2026-12-23,delete,zipcode_unit,11590,11020,0017399,,,,
+2022-07,2026-12-23,delete,zipcode_unit,15146,15041,0138401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,15565,15081,0404999,,,,
+2022-07,2026-12-23,delete,zipcode_unit,15565,15081,0419899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,15565,15081,0442099,,,,
+2022-07,2026-12-23,delete,zipcode_unit,15565,15081,0448999,,,,
+2022-07,2026-12-23,delete,zipcode_unit,15565,15081,0456499,,,,
+2022-07,2026-12-23,delete,zipcode_unit,15566,15081,0118899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,15566,15081,0119199,,,,
+2022-07,2026-12-23,delete,zipcode_unit,15568,15081,0216599,,,,
+2022-07,2026-12-23,delete,zipcode_unit,19170,19071,0006999,,,,
+2022-07,2026-12-23,delete,zipcode_unit,19680,18173,0003899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,19832,17065,0006901,,,,
+2022-07,2026-12-23,delete,zipcode_unit,20128,20040,0012099,,,,
+2022-07,2026-12-23,delete,zipcode_unit,24402,24115,0021399,,,,
+2022-07,2026-12-23,delete,zipcode_unit,24457,25253,0001701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,24512,16173,0002201,,,,
+2022-07,2026-12-23,delete,zipcode_unit,28160,28145,0007599,,,,
+2022-07,2026-12-23,delete,zipcode_unit,30189,30017,0013699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,32626,32021,0602699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,33159,33021,0702501,,,,
+2022-07,2026-12-23,delete,zipcode_unit,33204,33024,0302901,,,,
+2022-07,2026-12-23,delete,zipcode_unit,33729,33007,0613099,,,,
+2022-07,2026-12-23,delete,zipcode_unit,34570,35020,0008104,,,,
+2022-07,2026-12-23,delete,zipcode_unit,35250,35011,0010899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0101699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0102101,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0103701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0104299,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0105599,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0106801,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0107401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0108001,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0109301,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0110799,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0111401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0112901,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36649,36044,0113599,,,,
+2022-07,2026-12-23,delete,zipcode_unit,36936,33066,2908401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38280,38046,0015401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38280,38046,0015403,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38289,38046,0016701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38289,38046,0016702,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38289,38046,0016703,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38289,38046,0016704,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38289,38046,0016705,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38289,38046,0016706,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38293,38046,0001701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38293,38046,0001702,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38293,38046,0001703,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38297,38046,0010801,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38370,38025,0001799,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38380,38051,0002201,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38390,38039,0003801,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38420,38034,0013601,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38420,38034,0013699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38420,38034,0014101,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38420,38034,0014199,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38449,38018,0004399,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38449,38018,0007599,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38479,38010,0002201,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38509,38020,0002299,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38509,38020,0003899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38509,38020,0011599,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38509,38020,0015499,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38592,38005,0015410,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38639,38035,0009401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38639,38035,0009402,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38639,38035,0009499,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38660,38001,0009401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38660,38001,0009402,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38670,38001,0017399,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38678,38001,0002299,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38679,38001,0017313,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38679,38001,0017399,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38680,38019,0008109,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38686,38019,0002299,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38687,38019,0002202,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38687,38019,0002203,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38710,38008,0005602,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38712,38008,0006999,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38712,38037,0015401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38712,38037,0015499,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38008,0005699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0001799,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0002299,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0003899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0005699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0007599,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0009499,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0012099,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0014199,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0017399,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0018999,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0022899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0024999,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0026599,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38713,38037,0027199,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38714,38030,0009499,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38715,38030,0002206,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38715,38037,0010899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38715,38037,0013699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38715,38037,0020699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38720,38033,0015499,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38729,38033,0006901,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38729,38033,0006999,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38758,38027,0005602,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38760,38024,0015401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38768,38027,0006904,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38769,38027,0009403,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38787,38016,0002201,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38787,38016,0002299,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38787,38016,0003801,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38787,38016,0003802,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38787,38016,0011501,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38787,38016,0015401,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38787,38016,0015499,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38789,38047,0002299,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38789,38047,0003899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38789,38047,0005699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38789,38047,0009499,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38789,38047,0010899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38820,38021,0020699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38829,38021,0005699,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38869,38050,0026501,,,,
+2022-07,2026-12-23,delete,zipcode_unit,38913,38013,0009402,,,,
+2022-07,2026-12-23,delete,zipcode_unit,39290,39017,0005601,,,,
+2022-07,2026-12-23,delete,zipcode_unit,39290,39017,0008101,,,,
+2022-07,2026-12-23,delete,zipcode_unit,39291,39017,0006901,,,,
+2022-07,2026-12-23,delete,zipcode_unit,39291,39017,0013601,,,,
+2022-07,2026-12-23,delete,zipcode_unit,39293,39017,0004301,,,,
+2022-07,2026-12-23,delete,zipcode_unit,39293,39017,0007501,,,,
+2022-07,2026-12-23,delete,zipcode_unit,39293,39017,0010801,,,,
+2022-07,2026-12-23,delete,zipcode_unit,40316,40051,0001701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,42100,42134,0001701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,43431,08021,0001701,,,,
+2022-07,2026-12-23,delete,zipcode_unit,43815,43092,0001799,,,,
+2022-07,2026-12-23,delete,zipcode_unit,43815,43092,0002202,,,,
+2022-07,2026-12-23,delete,zipcode_unit,43815,43092,0002299,,,,
+2022-07,2026-12-23,delete,zipcode_unit,43815,43092,0003899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,43879,43078,0001799,,,,
+2022-07,2026-12-23,delete,zipcode_unit,45215,45199,0003899,,,,
+2022-07,2026-12-23,delete,zipcode_unit,45540,45066,0001701,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,00085,49064,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,00633,26005,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,01830,10189,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,01857,10003,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,02170,21013,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,02395,29051,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,02410,09018,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,03660,35014,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,05150,05194,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,05519,33024,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,07120,04013,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,07800,07054,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,19680,18173,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,19832,17065,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,24457,25253,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,24512,16173,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,34570,35020,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,36649,36044,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,36936,33066,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,38289,38046,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,38293,38046,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,38297,38046,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,38479,38010,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,38509,38020,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,38712,38008,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,38712,38037,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,38713,38037,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,38789,38047,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,39290,39017,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,39291,39017,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,39293,39017,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,40316,40051,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,42100,42134,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,43431,08021,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,43815,43092,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,43879,43078,,,,,
+2022-07,2026-12-23,delete,zipcode_municipality,45540,45066,,,,,
+2022-07,2026-12-23,delete,unit,,15041,0138401,Cancelo,Cancelo,,
+2022-07,2026-12-23,delete,unit,,15081,0118899,*Diseminado*,Tellado (O),,
+2022-07,2026-12-23,delete,unit,,15081,0119199,*Diseminado*,Biduido (O),,
+2022-07,2026-12-23,delete,unit,,15081,0216599,*Diseminado*,Lameira (A),,
+2022-07,2026-12-23,delete,unit,,15081,0404999,*Diseminado*,Barreira (A),,
+2022-07,2026-12-23,delete,unit,,15081,0419899,*Diseminado*,Foxo (O),,
+2022-07,2026-12-23,delete,unit,,15081,0442099,*Diseminado*,Poelle,,
+2022-07,2026-12-23,delete,unit,,15081,0448999,*Diseminado*,Santo Estevo,,
+2022-07,2026-12-23,delete,unit,,15081,0456499,*Diseminado*,Vilachave,,
+2022-07,2026-12-23,delete,unit,,28145,0007599,*Diseminado*,Moraleja (La),,
+2022-07,2026-12-23,delete,unit,,32021,0602699,*Diseminado*,Ribas,,
+2022-07,2026-12-23,delete,unit,,33007,0613099,*Diseminado*,Vidural (El),,
+2022-07,2026-12-23,delete,unit,,35011,0010899,*Diseminado*,Mondragon,,
+2022-07,2026-12-23,delete,unit,,45199,0003899,*Diseminado*,Guadarrama Oeste,,

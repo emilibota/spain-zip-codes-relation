@@ -1,0 +1,526 @@
+period,date,action,record,zipcode,municipality_code,unit_code,name,entity,previous_name,previous_entity
+2012-07,2026-12-23,create,unit,,03042,0001706,Raco Nadal,Benitachell,,
+2012-07,2026-12-23,create,unit,,12109,0002201,Falda Monti,Falda Monti,,
+2012-07,2026-12-23,create,unit,,12109,0003801,Tejerias,Tejerias,,
+2012-07,2026-12-23,create,unit,,12141,0002299,*Diseminado*,Las Ventas,,
+2012-07,2026-12-23,create,unit,,15039,0121299,*Diseminado*,Cruz (A),,
+2012-07,2026-12-23,create,unit,,15076,0107499,*Diseminado*,Loibas (As),,
+2012-07,2026-12-23,create,unit,,15076,0111499,*Diseminado*,Fraga (A),,
+2012-07,2026-12-23,create,unit,,15076,0112999,*Diseminado*,Pardiñeira (A),,
+2012-07,2026-12-23,create,unit,,15076,0113599,*Diseminado*,Torre (A),,
+2012-07,2026-12-23,create,unit,,15076,0233099,*Diseminado*,Borreiros de Abaixo,,
+2012-07,2026-12-23,create,unit,,15076,0234599,*Diseminado*,Borreiros de Arriba,,
+2012-07,2026-12-23,create,unit,,15076,0235899,*Diseminado*,Chabola (A),,
+2012-07,2026-12-23,create,unit,,15076,0236199,*Diseminado*,Escoitadoiro (O),,
+2012-07,2026-12-23,create,unit,,15076,0237799,*Diseminado*,Picheira (A),,
+2012-07,2026-12-23,create,unit,,15076,0238399,*Diseminado*,Pico de Caínce (O),,
+2012-07,2026-12-23,create,unit,,15076,0304099,*Diseminado*,Camiño Grande (O),,
+2012-07,2026-12-23,create,unit,,15076,0332399,*Diseminado*,Torre (A),,
+2012-07,2026-12-23,create,unit,,15076,0335799,*Diseminado*,Cando (O),,
+2012-07,2026-12-23,create,unit,,15076,0336099,*Diseminado*,Carazo (O),,
+2012-07,2026-12-23,create,unit,,15076,0337699,*Diseminado*,Carrío,,
+2012-07,2026-12-23,create,unit,,15076,0338299,*Diseminado*,Casa Tellada (A),,
+2012-07,2026-12-23,create,unit,,15076,0339599,*Diseminado*,Costeiras (As),,
+2012-07,2026-12-23,create,unit,,15076,0340999,*Diseminado*,Curuxa (A),,
+2012-07,2026-12-23,create,unit,,15076,0341699,*Diseminado*,Fraga (A),,
+2012-07,2026-12-23,create,unit,,15076,0342199,*Diseminado*,Fraga Nova (A),,
+2012-07,2026-12-23,create,unit,,15076,0343799,*Diseminado*,Granxa (A),,
+2012-07,2026-12-23,create,unit,,15076,0344299,*Diseminado*,Sopenedo,,
+2012-07,2026-12-23,create,unit,,15076,0345599,*Diseminado*,Tiraz,,
+2012-07,2026-12-23,create,unit,,15076,0410499,*Diseminado*,Filgueiras (As),,
+2012-07,2026-12-23,create,unit,,15076,0412699,*Diseminado*,Freixo (O),,
+2012-07,2026-12-23,create,unit,,15076,0416399,*Diseminado*,Mandrá,,
+2012-07,2026-12-23,create,unit,,15076,0418599,*Diseminado*,Pallota (A),,
+2012-07,2026-12-23,create,unit,,15076,0421999,*Diseminado*,Pomar (O),,
+2012-07,2026-12-23,create,unit,,15076,0422499,*Diseminado*,Portolamas,,
+2012-07,2026-12-23,create,unit,,15076,0428399,*Diseminado*,Redo (O),,
+2012-07,2026-12-23,create,unit,,15076,0429699,*Diseminado*,Redondo (O),,
+2012-07,2026-12-23,create,unit,,15076,0430099,*Diseminado*,Riboira,,
+2012-07,2026-12-23,create,unit,,15076,0432299,*Diseminado*,Soutullo,,
+2012-07,2026-12-23,create,unit,,15076,0434399,*Diseminado*,Vilar (O),,
+2012-07,2026-12-23,create,unit,,15076,0438199,*Diseminado*,Couto (O),,
+2012-07,2026-12-23,create,unit,,15076,0439499,*Diseminado*,Ferrecha (A),,
+2012-07,2026-12-23,create,unit,,15076,0440899,*Diseminado*,Pantís (Os),,
+2012-07,2026-12-23,create,unit,,15076,0441599,*Diseminado*,Rega (A),,
+2012-07,2026-12-23,create,unit,,15076,0516299,*Diseminado*,Golpilleira (A),,
+2012-07,2026-12-23,create,unit,,15076,0518499,*Diseminado*,Moimentos (Os),,
+2012-07,2026-12-23,create,unit,,15076,0525799,*Diseminado*,Candail,,
+2012-07,2026-12-23,create,unit,,15076,0526099,*Diseminado*,Gándara (A),,
+2012-07,2026-12-23,create,unit,,15076,0527699,*Diseminado*,Tineo,,
+2012-07,2026-12-23,create,unit,,15076,0528299,*Diseminado*,Vella Morta (A),,
+2012-07,2026-12-23,create,unit,,15076,0618399,*Diseminado*,Freixo (O),,
+2012-07,2026-12-23,create,unit,,15076,0633699,*Diseminado*,Vila (A),,
+2012-07,2026-12-23,create,unit,,15076,0637399,*Diseminado*,Campo Grande,,
+2012-07,2026-12-23,create,unit,,15076,0638999,*Diseminado*,Casanova (A),,
+2012-07,2026-12-23,create,unit,,15076,0639299,*Diseminado*,Chao Do Pío (O),,
+2012-07,2026-12-23,create,unit,,15076,0640699,*Diseminado*,Gundisalva,,
+2012-07,2026-12-23,create,unit,,15076,0641399,*Diseminado*,Longra (A),,
+2012-07,2026-12-23,create,unit,,15076,0642899,*Diseminado*,Monte (O),,
+2012-07,2026-12-23,create,unit,,15076,0643499,*Diseminado*,Pena (A),,
+2012-07,2026-12-23,create,unit,,15076,0644999,*Diseminado*,Pico (O),,
+2012-07,2026-12-23,create,unit,,15076,0701099,*Diseminado*,Agra de Abaixo,,
+2012-07,2026-12-23,create,unit,,15076,0702599,*Diseminado*,Agra de Arriba,,
+2012-07,2026-12-23,create,unit,,15076,0703199,*Diseminado*,Albeiro (O),,
+2012-07,2026-12-23,create,unit,,15076,0708499,*Diseminado*,Currás (Os),,
+2012-07,2026-12-23,create,unit,,15076,0714499,*Diseminado*,Piñeiros,,
+2012-07,2026-12-23,create,unit,,15076,0721699,*Diseminado*,Silvalonga,,
+2012-07,2026-12-23,create,unit,,15076,0724299,*Diseminado*,Enxerto (O),,
+2012-07,2026-12-23,create,unit,,15076,0725599,*Diseminado*,Pernuda (A),,
+2012-07,2026-12-23,create,unit,,15076,0726899,*Diseminado*,Pumariño (O),,
+2012-07,2026-12-23,create,unit,,15076,0727401,San Sadurniño,San Sadurniño,,
+2012-07,2026-12-23,create,unit,,15076,0728099,*Diseminado*,Vilafiúnce,,
+2012-07,2026-12-23,create,unit,,15080,0204199,*Diseminado*,Castrelo,,
+2012-07,2026-12-23,create,unit,,16279,0001799,*Diseminado*,Zarza de Tajo,,
+2012-07,2026-12-23,create,unit,,17163,0003801,Domeny,Domeny,,
+2012-07,2026-12-23,create,unit,,18013,0010802,Pilas de Algaida,Ventas de Zafarraya,,
+2012-07,2026-12-23,create,unit,,18121,0004399,*Diseminado*,Timar,,
+2012-07,2026-12-23,create,unit,,23055,0005699,*Diseminado*,Linares,,
+2012-07,2026-12-23,create,unit,,24021,0004399,*Diseminado*,Boñar,,
+2012-07,2026-12-23,create,unit,,24175,0016799,*Diseminado*,Villacil,,
+2012-07,2026-12-23,create,unit,,27028,2110999,*Diseminado*,Camiño Da Costa,,
+2012-07,2026-12-23,create,unit,,27065,0814399,*Diseminado*,Casal (O),,
+2012-07,2026-12-23,create,unit,,28038,0006902,Fuenfria (La),Dehesas (Las),,
+2012-07,2026-12-23,create,unit,,28096,0010899,*Diseminado*,Fuente Pila,,
+2012-07,2026-12-23,create,unit,,28110,0003899,*Diseminado*,Prado de Arriba Callejone,,
+2012-07,2026-12-23,create,unit,,31131,0004301,Ariz,Ariz,,
+2012-07,2026-12-23,create,unit,,32044,0701099,*Diseminado*,Bao (O),,
+2012-07,2026-12-23,create,unit,,37292,0003899,*Diseminado*,San Pelayo de Guareña,,
+2012-07,2026-12-23,create,unit,,40065,0001799,*Diseminado*,Chañe,,
+2012-07,2026-12-23,create,unit,,40193,0001799,*Diseminado*,Sebulcor,,
+2012-07,2026-12-23,create,unit,,46213,0014199,*Diseminado*,Penen de Albosa,,
+2012-07,2026-12-23,create,unit,,46213,0034799,*Diseminado*,San Antonio,,
+2012-07,2026-12-23,create,unit,,48086,0013699,*Diseminado*,El Alisal,,
+2012-07,2026-12-23,create,unit,,49152,0007599,*Diseminado*,Pueblica de Campean,,
+2012-07,2026-12-23,create,unit,,50022,0001799,Diseminado,Almolda (La),,
+2012-07,2026-12-23,create,unit,,50067,0003801,Urb Campo de Golf,Carramolina,,
+2012-07,2026-12-23,update,unit,,01037,0201501,Virgala Mayor/Birgara Goi,Virgala Mayor/Birgara Goi,Virgala Mayor,Virgala Mayor
+2012-07,2026-12-23,update,unit,,01051,0003801,Egileor,Egileor,Eguileor,Eguileor
+2012-07,2026-12-23,update,unit,,01051,0003899,*Diseminado*,Egileor,*Diseminado*,Eguileor
+2012-07,2026-12-23,update,unit,,01051,0005601,Opakua,Opakua,Opacua,Opacua
+2012-07,2026-12-23,update,unit,,01051,0006901,Agurain/Salvatierra,Agurain/Salvatierra,Salvatierra O Agurain,Salvatierra O Agurain
+2012-07,2026-12-23,update,unit,,01051,0006999,*Diseminado*,Agurain/Salvatierra,*Diseminado*,Salvatierra O Agurain
+2012-07,2026-12-23,update,unit,,08051,0003802,Polígon Ind. Can Carner,Pla de la Bruguera,Poligono Ind. Can Carner,Pla de la Bruguera
+2012-07,2026-12-23,update,unit,,08051,0003803,Polígon Ind. Pla Bruguera,Pla de la Bruguera,Poligon Ind. Pla Bruguera,Pla de la Bruguera
+2012-07,2026-12-23,update,unit,,08051,0004301,Castellar del Vallès,Castellar del Vallès,Castellar del Valles,Castellar del Valles
+2012-07,2026-12-23,update,unit,,08051,0004302,Residencial Can Carner,Castellar del Vallès,Residencial Can Carner,Castellar del Valles
+2012-07,2026-12-23,update,unit,,08051,0004399,*Diseminado*,Castellar del Vallès,*Diseminado*,Castellar del Valles
+2012-07,2026-12-23,update,unit,,08051,0007501,Racó (El),Sant Feliu del Racó,Raco (El),Sant Feliu del Raco
+2012-07,2026-12-23,update,unit,,08051,0007502,Sant Feliu Racó,Sant Feliu del Racó,Sant Feliu Raco,Sant Feliu del Raco
+2012-07,2026-12-23,update,unit,,08051,0007503,Cal Joan Coix,Sant Feliu del Racó,Cal Joan Coix,Sant Feliu del Raco
+2012-07,2026-12-23,update,unit,,08051,0007599,*Diseminado*,Sant Feliu del Racó,*Diseminado*,Sant Feliu del Raco
+2012-07,2026-12-23,update,unit,,08051,0008101,Balcó (El),Balcó (El),Balco (El),Balco (El)
+2012-07,2026-12-23,update,unit,,15011,0105501,Igrexa (A),Igrexa (A),Iglesia (La),Iglesia (La)
+2012-07,2026-12-23,update,unit,,15011,0110701,San Martiño,San Martiño,San Martin,San Martin
+2012-07,2026-12-23,update,unit,,15011,0111401,Triñans,Triñans,Triñanes,Triñanes
+2012-07,2026-12-23,update,unit,,15011,0202099,*Diseminado*,Aruxo,*Diseminado*,Arujo
+2012-07,2026-12-23,update,unit,,15011,0210699,*Diseminado*,Igrexa (A),*Diseminado*,Iglesia (La)
+2012-07,2026-12-23,update,unit,,15011,0211399,*Diseminado*,Xian,*Diseminado*,Jian
+2012-07,2026-12-23,update,unit,,15011,0214999,*Diseminado*,Muiños,*Diseminado*,Molinos
+2012-07,2026-12-23,update,unit,,15011,0216501,Ponte Beluso,Ponte Beluso,Puente Beluso,Puente Beluso
+2012-07,2026-12-23,update,unit,,15011,0313301,Runs,Runs,Runes,Runes
+2012-07,2026-12-23,update,unit,,15011,0406501,Fonte de Mouro,Fonte de Mouro,Fuente de Mouro,Fuente de Mouro
+2012-07,2026-12-23,update,unit,,15011,0510301,Igrexa (A),Igrexa (A),Iglesia (La),Iglesia (La)
+2012-07,2026-12-23,update,unit,,15011,0524401,Valmaior,Valmaior,Valmayor,Valmayor
+2012-07,2026-12-23,update,unit,,15011,0611999,*Diseminado*,Igrexa (A),*Diseminado*,Iglesia
+2012-07,2026-12-23,update,unit,,15011,0707801,Goians,Goians,Goyanes,Goyanes
+2012-07,2026-12-23,update,unit,,15011,0803099,*Diseminado*,Igrexa (A),*Diseminado*,Iglesia
+2012-07,2026-12-23,update,unit,,15076,0101699,*Diseminado*,Bañoca (A),*Diseminado*,Bañoca
+2012-07,2026-12-23,update,unit,,15076,0103799,*Diseminado*,Casanova (A),*Diseminado*,Casanova
+2012-07,2026-12-23,update,unit,,15076,0105599,*Diseminado*,Corveira (A),*Diseminado*,Corveira
+2012-07,2026-12-23,update,unit,,15076,0202099,*Diseminado*,Cadavás,*Diseminado*,Cadavas
+2012-07,2026-12-23,update,unit,,15076,0203699,*Diseminado*,Caínce,*Diseminado*,Caince
+2012-07,2026-12-23,update,unit,,15076,0208999,*Diseminado*,Couce Da Fraga (O),*Diseminado*,Couce Da Fraga
+2012-07,2026-12-23,update,unit,,15076,0212899,*Diseminado*,Gándara (A),*Diseminado*,Gandara (A)
+2012-07,2026-12-23,update,unit,,15076,0223201,Chao de San Cristovo (O),Chao de San Cristovo (O),San Cristovo,San Cristovo
+2012-07,2026-12-23,update,unit,,15076,0303599,*Diseminado*,Bouzamaior,*Diseminado*,Bouza Maior
+2012-07,2026-12-23,update,unit,,15076,0307299,*Diseminado*,Carboados (Os),*Diseminado*,Carboados
+2012-07,2026-12-23,update,unit,,15076,0318699,*Diseminado*,Miguelares (Os),*Diseminado*,Miguelares
+2012-07,2026-12-23,update,unit,,15076,0324699,*Diseminado*,Pena Da Meda (A),*Diseminado*,Pena Da Meda
+2012-07,2026-12-23,update,unit,,15076,0325999,*Diseminado*,Penalonga (A),*Diseminado*,Penalonga
+2012-07,2026-12-23,update,unit,,15076,0404999,*Diseminado*,Cancelo (O),*Diseminado*,Cancelo
+2012-07,2026-12-23,update,unit,,15076,0406599,*Diseminado*,Chao de Lamas (O),*Diseminado*,Chao de Lamas
+2012-07,2026-12-23,update,unit,,15076,0407199,*Diseminado*,Entrambosríos,*Diseminado*,Entrambosrios
+2012-07,2026-12-23,update,unit,,15076,0408799,*Diseminado*,Fabal (O),*Diseminado*,Fabal
+2012-07,2026-12-23,update,unit,,15076,0413299,*Diseminado*,Gudín,*Diseminado*,Gundin
+2012-07,2026-12-23,update,unit,,15076,0414799,*Diseminado*,Laxe (A),*Diseminado*,Laxe
+2012-07,2026-12-23,update,unit,,15076,0415099,*Diseminado*,Leiras (As),*Diseminado*,Leiras
+2012-07,2026-12-23,update,unit,,15076,0417999,*Diseminado*,Martiño (O),*Diseminado*,Martiño
+2012-07,2026-12-23,update,unit,,15076,0425899,*Diseminado*,Ramisqueiras (As),*Diseminado*,Ramisqueiras
+2012-07,2026-12-23,update,unit,,15076,0427799,*Diseminado*,Rapadoiro (O),*Diseminado*,Rapadoiro
+2012-07,2026-12-23,update,unit,,15076,0431799,*Diseminado*,Seara (A),*Diseminado*,Seara
+2012-07,2026-12-23,update,unit,,15076,0505199,*Diseminado*,Calvelas (As),*Diseminado*,Calvelas
+2012-07,2026-12-23,update,unit,,15076,0509999,*Diseminado*,Currás (Os),*Diseminado*,Curras (Os)
+2012-07,2026-12-23,update,unit,,15076,0510399,*Diseminado*,Corripa (A),*Diseminado*,Corripa
+2012-07,2026-12-23,update,unit,,15076,0511099,*Diseminado*,Escoitadoira (A),*Diseminado*,Escoitadoira
+2012-07,2026-12-23,update,unit,,15076,0515999,*Diseminado*,Gaspares (Os),*Diseminado*,Gaspares
+2012-07,2026-12-23,update,unit,,15076,0517899,*Diseminado*,Lobeira (A),*Diseminado*,Lobeira
+2012-07,2026-12-23,update,unit,,15076,0522399,*Diseminado*,Vilachá,*Diseminado*,Vilacha
+2012-07,2026-12-23,update,unit,,15076,0603299,*Diseminado*,Batán (O),*Diseminado*,Batan (O)
+2012-07,2026-12-23,update,unit,,15076,0604799,*Diseminado*,Cabanas,*Diseminado*,Cabanas (As)
+2012-07,2026-12-23,update,unit,,15076,0607999,*Diseminado*,Castelo (O),*Diseminado*,Castelo
+2012-07,2026-12-23,update,unit,,15076,0608599,*Diseminado*,Cernada (A),*Diseminado*,Cernada
+2012-07,2026-12-23,update,unit,,15076,0613099,*Diseminado*,Ferraría (A),*Diseminado*,Ferraria (A)
+2012-07,2026-12-23,update,unit,,15076,0626999,*Diseminado*,Piñeiro (O),*Diseminado*,Piñeiro
+2012-07,2026-12-23,update,unit,,15076,0628199,*Diseminado*,Quintiá,*Diseminado*,Quintia
+2012-07,2026-12-23,update,unit,,15076,0634199,*Diseminado*,Vilarbó,*Diseminado*,Vilarbo
+2012-07,2026-12-23,update,unit,,15076,0635499,*Diseminado*,Vilarxá,*Diseminado*,Vilarxa
+2012-07,2026-12-23,update,unit,,15076,0709799,*Diseminado*,Curuxa (A),*Diseminado*,Coruxa
+2012-07,2026-12-23,update,unit,,15076,0711899,*Diseminado*,Orxás,*Diseminado*,Orxas
+2012-07,2026-12-23,update,unit,,15076,0720999,*Diseminado*,Rupiallo (O),*Diseminado*,Rupiallo
+2012-07,2026-12-23,update,unit,,15076,0722199,*Diseminado*,Bidueda (A),*Diseminado*,Bidueda
+2012-07,2026-12-23,update,unit,,15076,0723799,*Diseminado*,Feás (Os),*Diseminado*,Feas (Os)
+2012-07,2026-12-23,update,unit,,17030,0001701,L'Aigüeta,L'Aigüeta,Aigueta,Aigueta
+2012-07,2026-12-23,update,unit,,17030,0005699,*Diseminado*,El Forn D'En Gestí,*Diseminado*,Forn D'En Gesti
+2012-07,2026-12-23,update,unit,,17030,0008101,Les Masies de Dalt,Les Masies de Dalt,Masies de Dalt,Masies de Dalt
+2012-07,2026-12-23,update,unit,,17030,0008199,*Diseminado*,Les Masies de Dalt,*Diseminado*,Masies de Dalt
+2012-07,2026-12-23,update,unit,,20008,0002299,*Diseminado*,Ugarte,*Diseminado*,Nuestra Sñra Rosario Ugar
+2012-07,2026-12-23,update,unit,,20017,0004399,*Diseminado*,Ormaolamendi,*Diseminado*,Ormolamendi
+2012-07,2026-12-23,update,unit,,20032,0001701,Altzola,Altzola,Alzola,Alzola
+2012-07,2026-12-23,update,unit,,20032,0001799,*Diseminado*,Altzola,*Diseminado*,Alzola
+2012-07,2026-12-23,update,unit,,20032,0004399,*Diseminado*,Sallobente-Ermuaran,*Diseminado*,San Lorenzo
+2012-07,2026-12-23,update,unit,,20032,0005699,*Diseminado*,Aiastia (San Migel),*Diseminado*,San Miguel
+2012-07,2026-12-23,update,unit,,20032,0006999,*Diseminado*,Idotorbe (San Pedro),*Diseminado*,San Pedro
+2012-07,2026-12-23,update,unit,,20032,0007501,Azkue (San Roke),Azkue (San Roke),San Roque,San Roque
+2012-07,2026-12-23,update,unit,,20032,0007599,*Diseminado*,Azkue (San Roke),*Diseminado*,San Roque
+2012-07,2026-12-23,update,unit,,20039,0004399,*Diseminado*,Meaga,*Diseminado*,Meagas
+2012-07,2026-12-23,update,unit,,20040,0003899,*Diseminado*,Epela,*Diseminado*,Epele
+2012-07,2026-12-23,update,unit,,20040,0012099,*Diseminado*,Zikuñaga,*Diseminado*,Zikuinaga
+2012-07,2026-12-23,update,unit,,20043,0002299,*Diseminado*,Urtsuaran,*Diseminado*,Ursuaran
+2012-07,2026-12-23,update,unit,,20071,0004399,*Diseminado*,Monteskue,*Diseminado*,Montezkue
+2012-07,2026-12-23,update,unit,,20071,0007599,*Diseminado*,Santa Lutzia,*Diseminado*,Santa Luzi
+2012-07,2026-12-23,update,unit,,24119,0005601,Villalibre de la Jurisdic,Villalibre de la Jurisdic,Villalibre de la Juriscic,Villalibre de la Jurisdic
+2012-07,2026-12-23,update,unit,,28084,0002201,Urbanizacion Las Acacias,Urbanizacion Las Acacias,Huertos Familiares,Huertos Familiares
+2012-07,2026-12-23,update,unit,,29069,0013606,Salto del Agua,San Pedro Alcantara,Salto del Agua,San Pedro de Alcantara
+2012-07,2026-12-23,update,unit,,29069,0013607,San Pedro Alcantara,San Pedro Alcantara,San Pedro de Alcantara,San Pedro de Alcantara
+2012-07,2026-12-23,update,unit,,29069,0013608,Guadalmina,San Pedro Alcantara,Guadalmina,San Pedro de Alcantara
+2012-07,2026-12-23,update,unit,,29069,0013699,*Diseminado*,San Pedro Alcantara,*Diseminado*,San Pedro de Alcantara
+2012-07,2026-12-23,update,unit,,31250,0004399,*Diseminado*,Eltzaurdia,*Diseminado*,Xantelerreka / Elzaurdia
+2012-07,2026-12-23,update,unit,,31258,0001701,Villava/Atarrabia,Villava/Atarrabia,Villava O Atarrabia,Villava O Atarrabia
+2012-07,2026-12-23,update,unit,,32082,0202001,Chamusiños,Chamusiños,Chamosiños,Chamosiños
+2012-07,2026-12-23,update,unit,,33020,0702501,Vegas(Las)/Vegues(Les),Vegas(Las)/Vegues(Les),Vegas (Las)/Vegues (Les),Vegas (Las)/Vegues (Les)
+2012-07,2026-12-23,update,unit,,46074,0001701,Bonrepòs I Mirambell,Bonrepòs I Mirambell,Bonrepos Y Mirambell,Bonrepos Y Mirambell
+2012-07,2026-12-23,update,unit,,46074,0001799,*Diseminado*,Bonrepòs I Mirambell,*Diseminado*,Bonrepos Y Mirambell
+2012-07,2026-12-23,update,unit,,48009,0202001,Zollo-Elexalde,Zollo-Elexalde,Zollo-Elejalde,Zollo-Elejalde
+2012-07,2026-12-23,create,zipcode_municipality,00548,05047,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,03409,03116,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,07720,07049,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,08584,08253,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,08718,08028,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,14912,14021,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,21460,21042,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,21800,21055,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,26250,26018,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,30411,30028,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,30441,30028,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,30442,30028,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,35219,35026,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,35370,35034,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,38329,38023,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,39210,39032,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,43900,46244,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,45370,45195,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,47428,37225,,,,,
+2012-07,2026-12-23,create,zipcode_municipality,73820,43037,,,,,
+2012-07,2026-12-23,create,zipcode_unit,00548,05047,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,03409,03116,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,03726,03042,0001706,,,,
+2012-07,2026-12-23,create,zipcode_unit,07198,07040,0005601,,,,
+2012-07,2026-12-23,create,zipcode_unit,07659,07057,0011501,,,,
+2012-07,2026-12-23,create,zipcode_unit,07720,07049,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,08584,08253,0001701,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0002299,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0003899,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0004301,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0005601,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0005699,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0006901,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0007599,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0008199,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0009499,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0010899,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0011599,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0012099,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0013699,,,,
+2012-07,2026-12-23,create,zipcode_unit,08718,08028,0014199,,,,
+2012-07,2026-12-23,create,zipcode_unit,12221,12109,0002201,,,,
+2012-07,2026-12-23,create,zipcode_unit,12221,12109,0003801,,,,
+2012-07,2026-12-23,create,zipcode_unit,12311,12141,0002299,,,,
+2012-07,2026-12-23,create,zipcode_unit,14912,14021,0023405,,,,
+2012-07,2026-12-23,create,zipcode_unit,15011,15030,0501201,,,,
+2012-07,2026-12-23,create,zipcode_unit,15011,15030,0504801,,,,
+2012-07,2026-12-23,create,zipcode_unit,15011,15030,0512501,,,,
+2012-07,2026-12-23,create,zipcode_unit,15313,15039,0121299,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0701099,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0702599,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0703199,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0708499,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0714499,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0721699,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0724299,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0725599,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0726899,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0727401,,,,
+2012-07,2026-12-23,create,zipcode_unit,15560,15076,0728099,,,,
+2012-07,2026-12-23,create,zipcode_unit,15561,15076,0516299,,,,
+2012-07,2026-12-23,create,zipcode_unit,15561,15076,0518499,,,,
+2012-07,2026-12-23,create,zipcode_unit,15561,15076,0525799,,,,
+2012-07,2026-12-23,create,zipcode_unit,15561,15076,0526099,,,,
+2012-07,2026-12-23,create,zipcode_unit,15561,15076,0527699,,,,
+2012-07,2026-12-23,create,zipcode_unit,15561,15076,0528299,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0107499,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0111499,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0112999,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0113599,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0410499,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0412699,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0416399,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0418599,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0421999,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0422499,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0428399,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0429699,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0430099,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0432299,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0434399,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0438199,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0439499,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0440899,,,,
+2012-07,2026-12-23,create,zipcode_unit,15562,15076,0441599,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0618399,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0633699,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0637399,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0638999,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0639299,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0640699,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0641399,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0642899,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0643499,,,,
+2012-07,2026-12-23,create,zipcode_unit,15576,15076,0644999,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0304099,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0332399,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0335799,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0336099,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0337699,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0338299,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0339599,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0340999,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0341699,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0342199,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0343799,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0344299,,,,
+2012-07,2026-12-23,create,zipcode_unit,15580,15076,0345599,,,,
+2012-07,2026-12-23,create,zipcode_unit,15598,15076,0233099,,,,
+2012-07,2026-12-23,create,zipcode_unit,15598,15076,0234599,,,,
+2012-07,2026-12-23,create,zipcode_unit,15598,15076,0235899,,,,
+2012-07,2026-12-23,create,zipcode_unit,15598,15076,0236199,,,,
+2012-07,2026-12-23,create,zipcode_unit,15598,15076,0237799,,,,
+2012-07,2026-12-23,create,zipcode_unit,15598,15076,0238399,,,,
+2012-07,2026-12-23,create,zipcode_unit,15688,15078,0309101,,,,
+2012-07,2026-12-23,create,zipcode_unit,15702,15078,0604701,,,,
+2012-07,2026-12-23,create,zipcode_unit,15705,15078,2206901,,,,
+2012-07,2026-12-23,create,zipcode_unit,15705,15078,2207501,,,,
+2012-07,2026-12-23,create,zipcode_unit,15705,15078,2505301,,,,
+2012-07,2026-12-23,create,zipcode_unit,15705,15078,2506699,,,,
+2012-07,2026-12-23,create,zipcode_unit,15706,15078,0812201,,,,
+2012-07,2026-12-23,create,zipcode_unit,15815,15080,0204199,,,,
+2012-07,2026-12-23,create,zipcode_unit,15820,15078,0201599,,,,
+2012-07,2026-12-23,create,zipcode_unit,15820,15078,0202001,,,,
+2012-07,2026-12-23,create,zipcode_unit,15820,15078,0203601,,,,
+2012-07,2026-12-23,create,zipcode_unit,15820,15078,0205401,,,,
+2012-07,2026-12-23,create,zipcode_unit,15820,15078,0206799,,,,
+2012-07,2026-12-23,create,zipcode_unit,15820,15078,0207399,,,,
+2012-07,2026-12-23,create,zipcode_unit,16470,16279,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,17150,17163,0003801,,,,
+2012-07,2026-12-23,create,zipcode_unit,17855,17109,0002299,,,,
+2012-07,2026-12-23,create,zipcode_unit,18128,18013,0010802,,,,
+2012-07,2026-12-23,create,zipcode_unit,18449,18121,0004399,,,,
+2012-07,2026-12-23,create,zipcode_unit,21460,21042,0008199,,,,
+2012-07,2026-12-23,create,zipcode_unit,21800,21055,0002299,,,,
+2012-07,2026-12-23,create,zipcode_unit,23700,23055,0005699,,,,
+2012-07,2026-12-23,create,zipcode_unit,24228,24175,0016799,,,,
+2012-07,2026-12-23,create,zipcode_unit,24850,24021,0004399,,,,
+2012-07,2026-12-23,create,zipcode_unit,25613,25062,0001701,,,,
+2012-07,2026-12-23,create,zipcode_unit,26250,26018,0001701,,,,
+2012-07,2026-12-23,create,zipcode_unit,27210,27028,2110999,,,,
+2012-07,2026-12-23,create,zipcode_unit,27815,27065,0814399,,,,
+2012-07,2026-12-23,create,zipcode_unit,28210,28095,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,28222,28080,0046199,,,,
+2012-07,2026-12-23,create,zipcode_unit,28470,28038,0006902,,,,
+2012-07,2026-12-23,create,zipcode_unit,28540,28110,0003899,,,,
+2012-07,2026-12-23,create,zipcode_unit,28600,28096,0010899,,,,
+2012-07,2026-12-23,create,zipcode_unit,28760,28903,0001702,,,,
+2012-07,2026-12-23,create,zipcode_unit,28984,28106,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,30411,30028,1010501,,,,
+2012-07,2026-12-23,create,zipcode_unit,30441,30028,1002901,,,,
+2012-07,2026-12-23,create,zipcode_unit,30441,30028,1010501,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0401399,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0402899,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0403401,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0404999,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0405299,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0406501,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0406599,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0407101,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0407199,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0408701,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0408799,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0409001,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0410401,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0410499,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0411101,,,,
+2012-07,2026-12-23,create,zipcode_unit,30442,30028,0412699,,,,
+2012-07,2026-12-23,create,zipcode_unit,30626,30020,0014199,,,,
+2012-07,2026-12-23,create,zipcode_unit,30629,30020,0002299,,,,
+2012-07,2026-12-23,create,zipcode_unit,31892,31131,0004301,,,,
+2012-07,2026-12-23,create,zipcode_unit,32500,32019,1504501,,,,
+2012-07,2026-12-23,create,zipcode_unit,32785,32044,0701099,,,,
+2012-07,2026-12-23,create,zipcode_unit,33874,33073,1806801,,,,
+2012-07,2026-12-23,create,zipcode_unit,34116,34126,0004301,,,,
+2012-07,2026-12-23,create,zipcode_unit,34839,34160,0004301,,,,
+2012-07,2026-12-23,create,zipcode_unit,35017,35016,0036302,,,,
+2012-07,2026-12-23,create,zipcode_unit,35200,35026,0021399,,,,
+2012-07,2026-12-23,create,zipcode_unit,35200,35026,0031102,,,,
+2012-07,2026-12-23,create,zipcode_unit,35200,35026,0040201,,,,
+2012-07,2026-12-23,create,zipcode_unit,35200,35026,0040299,,,,
+2012-07,2026-12-23,create,zipcode_unit,35219,35026,0016701,,,,
+2012-07,2026-12-23,create,zipcode_unit,35269,35002,0007502,,,,
+2012-07,2026-12-23,create,zipcode_unit,35330,35027,0005604,,,,
+2012-07,2026-12-23,create,zipcode_unit,35370,35034,0011501,,,,
+2012-07,2026-12-23,create,zipcode_unit,35570,35034,0008199,,,,
+2012-07,2026-12-23,create,zipcode_unit,35570,35034,0009499,,,,
+2012-07,2026-12-23,create,zipcode_unit,35570,35034,0015499,,,,
+2012-07,2026-12-23,create,zipcode_unit,36600,36060,0909501,,,,
+2012-07,2026-12-23,create,zipcode_unit,37110,37292,0003899,,,,
+2012-07,2026-12-23,create,zipcode_unit,38329,38023,0022803,,,,
+2012-07,2026-12-23,create,zipcode_unit,39210,39032,0023401,,,,
+2012-07,2026-12-23,create,zipcode_unit,39796,39009,0004304,,,,
+2012-07,2026-12-23,create,zipcode_unit,40216,40065,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,40380,40193,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,42110,42134,0001701,,,,
+2012-07,2026-12-23,create,zipcode_unit,42164,42019,0002201,,,,
+2012-07,2026-12-23,create,zipcode_unit,43900,46244,0003801,,,,
+2012-07,2026-12-23,create,zipcode_unit,44510,44191,0001701,,,,
+2012-07,2026-12-23,create,zipcode_unit,45123,45161,0004301,,,,
+2012-07,2026-12-23,create,zipcode_unit,45370,45195,0001701,,,,
+2012-07,2026-12-23,create,zipcode_unit,45370,45195,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,46354,46213,0014199,,,,
+2012-07,2026-12-23,create,zipcode_unit,46390,46213,0034799,,,,
+2012-07,2026-12-23,create,zipcode_unit,47428,37225,0001701,,,,
+2012-07,2026-12-23,create,zipcode_unit,48190,48086,0013699,,,,
+2012-07,2026-12-23,create,zipcode_unit,49171,49152,0007599,,,,
+2012-07,2026-12-23,create,zipcode_unit,49691,49187,0001701,,,,
+2012-07,2026-12-23,create,zipcode_unit,50178,50022,0001799,,,,
+2012-07,2026-12-23,create,zipcode_unit,50300,50067,0003801,,,,
+2012-07,2026-12-23,create,zipcode_unit,51004,51001,0003801,,,,
+2012-07,2026-12-23,create,zipcode_unit,73820,43037,0002204,,,,
+2012-07,2026-12-23,delete,zipcode_unit,01194,01059,0063501,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0401399,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0402899,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0403401,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0404999,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0405299,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0406501,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0406599,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0407101,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0407199,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0408701,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0408799,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0409001,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0410401,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0410499,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0411101,,,,
+2012-07,2026-12-23,delete,zipcode_unit,02438,30028,0412699,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08460,08137,0001701,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0001799,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0002299,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0003899,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0004301,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0005601,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0005699,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0006901,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0007599,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0008199,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0009499,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0010899,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0011599,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0012099,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0013699,,,,
+2012-07,2026-12-23,delete,zipcode_unit,08785,08028,0014199,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15560,15076,0701001,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15560,15076,0702501,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15560,15076,0703101,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15560,15076,0708401,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15560,15076,0714401,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15560,15076,0721601,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15561,15076,0516201,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15561,15076,0518401,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15562,15076,0107401,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15562,15076,0430001,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15576,15076,0618301,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15576,15076,0633601,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15580,15076,0304001,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15580,15076,0332301,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15888,15078,0309101,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15890,15078,0201599,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15890,15078,0202001,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15890,15078,0203601,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15890,15078,0206799,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15890,15078,0207399,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15898,15078,0604701,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15898,15078,2206901,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15898,15078,2207501,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15898,15078,2505301,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15898,15078,2506699,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15898,15078,2509101,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15965,15073,0102199,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15965,15073,0104299,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15965,15073,0106899,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15966,15073,0402801,,,,
+2012-07,2026-12-23,delete,zipcode_unit,15966,15073,0405299,,,,
+2012-07,2026-12-23,delete,zipcode_unit,18128,18013,0007501,,,,
+2012-07,2026-12-23,delete,zipcode_unit,22213,22213,0005699,,,,
+2012-07,2026-12-23,delete,zipcode_unit,28189,28107,0002201,,,,
+2012-07,2026-12-23,delete,zipcode_unit,28723,28108,0005699,,,,
+2012-07,2026-12-23,delete,zipcode_unit,28729,28158,0003899,,,,
+2012-07,2026-12-23,delete,zipcode_unit,28906,28065,0004302,,,,
+2012-07,2026-12-23,delete,zipcode_unit,28978,28034,0001701,,,,
+2012-07,2026-12-23,delete,zipcode_unit,29700,29094,0007501,,,,
+2012-07,2026-12-23,delete,zipcode_unit,30203,30016,2002401,,,,
+2012-07,2026-12-23,delete,zipcode_unit,30387,30028,1002901,,,,
+2012-07,2026-12-23,delete,zipcode_unit,30387,30028,1010501,,,,
+2012-07,2026-12-23,delete,zipcode_unit,30833,30030,0005699,,,,
+2012-07,2026-12-23,delete,zipcode_unit,45123,45161,0003801,,,,
+2012-07,2026-12-23,delete,zipcode_unit,45690,45137,0002202,,,,
+2012-07,2026-12-23,delete,zipcode_unit,46390,46213,0018901,,,,
+2012-07,2026-12-23,delete,zipcode_unit,46390,46213,0018999,,,,
+2012-07,2026-12-23,delete,zipcode_municipality,08460,08137,,,,,
+2012-07,2026-12-23,delete,zipcode_municipality,08785,08028,,,,,
+2012-07,2026-12-23,delete,zipcode_municipality,15888,15078,,,,,
+2012-07,2026-12-23,delete,zipcode_municipality,28978,28034,,,,,
+2012-07,2026-12-23,delete,unit,,15073,0102199,*Diseminado*,Cerca (A),,
+2012-07,2026-12-23,delete,unit,,15073,0104299,*Diseminado*,Listres,,
+2012-07,2026-12-23,delete,unit,,15073,0106899,*Diseminado*,Trasporto,,
+2012-07,2026-12-23,delete,unit,,15073,0402801,Areeiros (Os),Areeiros (Os),,
+2012-07,2026-12-23,delete,unit,,15073,0405299,*Diseminado*,Revolta,,
+2012-07,2026-12-23,delete,unit,,15076,0107401,Loibas (As),Loibas (As),,
+2012-07,2026-12-23,delete,unit,,15076,0304001,Camiño Grande,Camiño Grande,,
+2012-07,2026-12-23,delete,unit,,15076,0332301,Torre (A),Torre (A),,
+2012-07,2026-12-23,delete,unit,,15076,0430001,Riboira,Riboira,,
+2012-07,2026-12-23,delete,unit,,15076,0516201,Golpilleira,Golpilleira,,
+2012-07,2026-12-23,delete,unit,,15076,0518401,Moimentos,Moimentos,,
+2012-07,2026-12-23,delete,unit,,15076,0618301,Freixo (O),Freixo (O),,
+2012-07,2026-12-23,delete,unit,,15076,0633601,Vila (A),Vila (A),,
+2012-07,2026-12-23,delete,unit,,15076,0701001,Agra de Abaixo,Agra de Abaixo,,
+2012-07,2026-12-23,delete,unit,,15076,0702501,Agra de Arriba,Agra de Arriba,,
+2012-07,2026-12-23,delete,unit,,15076,0703101,Albeiro (O),Albeiro (O),,
+2012-07,2026-12-23,delete,unit,,15076,0708401,Curras (Os),Curras (Os),,
+2012-07,2026-12-23,delete,unit,,15076,0714401,Piñeiros,Piñeiros,,
+2012-07,2026-12-23,delete,unit,,15076,0721601,Silvalonga,Silvalonga,,
+2012-07,2026-12-23,delete,unit,,18013,0007501,Pilas de Algaida,Pilas de Algaida,,
+2012-07,2026-12-23,delete,unit,,22213,0005699,*Diseminado*,San Juan del Flumen,,
+2012-07,2026-12-23,delete,unit,,28107,0002201,Poblado del Atazar,Embalse del Atazar,,
+2012-07,2026-12-23,delete,unit,,28108,0005699,*Diseminado*,Vaqueras (Las),,
+2012-07,2026-12-23,delete,unit,,28158,0003899,*Diseminado*,Hoya (La),,
+2012-07,2026-12-23,delete,unit,,46213,0018901,Los Chicanos,Los Chicanos,,
+2012-07,2026-12-23,delete,unit,,46213,0018999,*Diseminado*,Los Chicanos,,

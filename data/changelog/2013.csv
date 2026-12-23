@@ -1,0 +1,1911 @@
+period,date,action,record,zipcode,municipality_code,unit_code,name,entity,previous_name,previous_entity
+2013-01,2026-12-23,create,municipality,,06903,,Guadiana del Caudillo,,,
+2013-01,2026-12-23,update,municipality,,01008,,Arratzua-Ubarrundia,,Arrazua-Ubarrundia,
+2013-01,2026-12-23,update,municipality,,07040,,Palma de Mallorca,,Palma,
+2013-01,2026-12-23,update,municipality,,10065,,Collado de la Vera,,Collado,
+2013-01,2026-12-23,update,municipality,,20069,,Donostia/San Sebastián,,Donostia-San Sebastián,
+2013-01,2026-12-23,update,municipality,,46062,,Benigànim,,Benigánim,
+2013-01,2026-12-23,update,municipality,,46204,,"Puig de Santa Maria, el",,Puig,
+2013-01,2026-12-23,update,municipality,,46207,,Rafelbunyol,,Rafelbuñol/Rafelbunyol,
+2013-01,2026-12-23,create,unit,,06903,0001701,Guadiana del Caudillo,Guadiana del Caudillo,,
+2013-01,2026-12-23,create,unit,,06903,0001799,*Diseminado*,Guadiana del Caudillo,,
+2013-01,2026-12-23,create,unit,,10180,0012099,*Diseminado*,Palancoso,,
+2013-01,2026-12-23,create,unit,,13065,0008101,Betetas (Las),Betetas (Las),,
+2013-01,2026-12-23,create,unit,,13065,0009401,,Bonal (El),,
+2013-01,2026-12-23,create,unit,,13065,0010801,Cepero (El),Cepero (El),,
+2013-01,2026-12-23,create,unit,,13065,0011501,,Citolero (El),,
+2013-01,2026-12-23,create,unit,,13065,0013601,,Garlitera (La),,
+2013-01,2026-12-23,create,unit,,13065,0014101,,Puentes de Piedrala,,
+2013-01,2026-12-23,create,unit,,13065,0015401,,Rabinadas (Las),,
+2013-01,2026-12-23,create,unit,,14005,0001799,*Diseminado*,Almodovar del Rio,,
+2013-01,2026-12-23,create,unit,,15092,1310299,*Diseminado*,Pedra Cuberta,,
+2013-01,2026-12-23,create,unit,,16196,0001799,*Diseminado*,Santa Maria de Los Llanos,,
+2013-01,2026-12-23,create,unit,,17060,0007599,*Diseminado*,Veinat Santa Anna,,
+2013-01,2026-12-23,create,unit,,17140,0012002,Costa (La),Port de la Selva (El),,
+2013-01,2026-12-23,create,unit,,17140,0012003,Sant Pere de Rodes,Port de la Selva (El),,
+2013-01,2026-12-23,create,unit,,17140,0012004,S'Arnella,Port de la Selva (El),,
+2013-01,2026-12-23,create,unit,,17140,0020601,Vall de Santa Creu (La),Serra de Rodes,,
+2013-01,2026-12-23,create,unit,,18057,0003801,Barrio de Los Remedios,Barrio de Los Remedios,,
+2013-01,2026-12-23,create,unit,,20027,0006999,*Diseminado*,Endoia,,
+2013-01,2026-12-23,create,unit,,22174,0002299,*Diseminado*,Peralta de Alcofea,,
+2013-01,2026-12-23,create,unit,,24175,0002299,*Diseminado*,Carbajosa,,
+2013-01,2026-12-23,create,unit,,24175,0004303,San Benito,Golpejar de la Sobarriba,,
+2013-01,2026-12-23,create,unit,,24175,0010899,*Diseminado*,Santovenia del Monte,,
+2013-01,2026-12-23,create,unit,,24211,0001799,*Diseminado*,Villamandos,,
+2013-01,2026-12-23,create,unit,,25904,0006902,Les Cases de L'Estacio,Cellers,,
+2013-01,2026-12-23,create,unit,,25904,0007501,Vilamolat de Mur,Vilamolat de Mur,,
+2013-01,2026-12-23,create,unit,,26096,0001799,*Diseminado*,Medrano,,
+2013-01,2026-12-23,create,unit,,27038,0824199,*Diseminado*,Ponte Da Torre (A),,
+2013-01,2026-12-23,create,unit,,27066,0824199,*Diseminado*,Pontellas,,
+2013-01,2026-12-23,create,unit,,28085,0003899,*Diseminado*,Hormigales Y Casablanca,,
+2013-01,2026-12-23,create,unit,,28088,0001799,*Diseminado*,Montejo de la Sierra,,
+2013-01,2026-12-23,create,unit,,31236,0004399,*Diseminado*,Zenotz,,
+2013-01,2026-12-23,create,unit,,37320,0005699,*Diseminado*,Segoyuela de Los Cornejos,,
+2013-01,2026-12-23,create,unit,,41039,0006901,Urb Cerro San Cristobal,Isla del Vicario,,
+2013-01,2026-12-23,create,unit,,44148,0001799,*Diseminado*,Mezquita de Jarque,,
+2013-01,2026-12-23,create,unit,,44171,0006901,Lucas (Los),Lucas (Los),,
+2013-01,2026-12-23,create,unit,,46058,0001799,*Diseminado*,Benifairo de Les Valls,,
+2013-01,2026-12-23,create,unit,,46109,0001706,Urbanizacion Altamar,Cheste,,
+2013-01,2026-12-23,create,unit,,46182,0001706,Pla de la Torre,Olocau,,
+2013-01,2026-12-23,create,unit,,47066,0001702,Viñales (Los),Fuensaldaña,,
+2013-01,2026-12-23,update,unit,,01011,0001701,Baños de Ebro/Mañueta,Baños de Ebro/Mañueta,Baños de Ebro,Baños de Ebro
+2013-01,2026-12-23,update,unit,,01013,0013601,Mendixur/Mendíjur,Mendixur/Mendíjur,Mendijur,Mendijur
+2013-01,2026-12-23,update,unit,,01013,0013699,*Diseminado*,Mendixur/Mendíjur,*Diseminado*,Mendijur
+2013-01,2026-12-23,update,unit,,01046,0005601,Artaza/Artatza,Artaza/Artatza,Artaza,Artaza
+2013-01,2026-12-23,update,unit,,01046,0009401,Castillo Sopeña,Castillo Sopeña,Castillo-Sopeña,Castillo-Sopeña
+2013-01,2026-12-23,update,unit,,01046,0010801,Escota/Axkoeta,Escota/Axkoeta,Escota,Escota
+2013-01,2026-12-23,update,unit,,01054,0008101,Larrazkueta,Larrazkueta,Larrazketa,Larrazketa
+2013-01,2026-12-23,update,unit,,01055,0002201,Astúlez/Estuliz,Astúlez/Estuliz,Astulez,Astulez
+2013-01,2026-12-23,update,unit,,03042,0001701,Alcasar,Benitachell/Poble Nou de,Alcasar,Benitachell
+2013-01,2026-12-23,update,unit,,03042,0001702,Benitachell/Poble Nou de,Benitachell/Poble Nou de,Benitachell,Benitachell
+2013-01,2026-12-23,update,unit,,03042,0001703,Calistros-Asegador,Benitachell/Poble Nou de,Calistros-Asegador,Benitachell
+2013-01,2026-12-23,update,unit,,03042,0001704,Cumbre del Sol,Benitachell/Poble Nou de,Cumbre del Sol,Benitachell
+2013-01,2026-12-23,update,unit,,03042,0001705,Fonts (Les),Benitachell/Poble Nou de,Fonts (Les),Benitachell
+2013-01,2026-12-23,update,unit,,03042,0001706,Raco Nadal,Benitachell/Poble Nou de,Raco Nadal,Benitachell
+2013-01,2026-12-23,update,unit,,03042,0001799,*Diseminado*,Benitachell/Poble Nou de,*Diseminado*,Benitachell
+2013-01,2026-12-23,update,unit,,03105,0008101,Pinos (El)/Pinoso,Pinos (El)/Pinoso,Pinoso,Pinoso
+2013-01,2026-12-23,update,unit,,03105,0008199,*Diseminado*,Pinos (El)/Pinoso,*Diseminado*,Pinoso
+2013-01,2026-12-23,update,unit,,05010,0001701,Aldehuela (La),Aldehuela (La),La Aldehuela,La Aldehuela
+2013-01,2026-12-23,update,unit,,05010,0002201,Molinos (Los),Molinos (Los),Los Molinos,Los Molinos
+2013-01,2026-12-23,update,unit,,05010,0003801,Navas (Las),Navas (Las),Las Navas,Las Navas
+2013-01,2026-12-23,update,unit,,05010,0004301,Rehoyo (El),Rehoyo (El),El Rehoyo,El Rehoyo
+2013-01,2026-12-23,update,unit,,05010,0006999,*Diseminado*,Solanillas (Las),*Diseminado*,Las Solanillas
+2013-01,2026-12-23,update,unit,,05036,0001701,Bohodon (El),Bohodon (El),El Bohodon,El Bohodon
+2013-01,2026-12-23,update,unit,,05037,0002201,Guijuelos (Los),Guijuelos (Los),Guijuelos Los,Guijuelos Los
+2013-01,2026-12-23,update,unit,,05038,0002201,Cabezas de Bonilla,Cabezas de Bonilla,Cabezas de Bonillas,Cabezas de Bonilla
+2013-01,2026-12-23,update,unit,,05047,0002201,Raso (El),Raso (El),Raso (El),Raso(El)
+2013-01,2026-12-23,update,unit,,05047,0002299,*Diseminado*,Raso (El),*Diseminado*,Raso(El)
+2013-01,2026-12-23,update,unit,,05057,0004301,Zona Pantano de San Juan,Zona Pantano de San Juan,Zona Pantano de San Juan,Zona del Pantano S Juan
+2013-01,2026-12-23,update,unit,,05057,0004399,*Diseminado*,Zona Pantano de San Juan,*Diseminado*,Zona del Pantano S Juan
+2013-01,2026-12-23,update,unit,,05072,0001701,Espinosa de Los Caballero,Espinosa de Los Caballero,Espinosa de L. Caballeros,Espinosa de Los Caballero
+2013-01,2026-12-23,update,unit,,05073,0001701,Ajo (El),Ajo (El),Ajo(El),Ajo (El)
+2013-01,2026-12-23,update,unit,,05079,0001701,Altamiros,Altamiros,Altamiros,Gallegos de Altamiros
+2013-01,2026-12-23,update,unit,,05093,0001701,Cañada (La),Cañada (La),La Cañada,La Cañada
+2013-01,2026-12-23,update,unit,,05093,0002201,Herradon (El),Herradon (El),El Herradon,El Herradon
+2013-01,2026-12-23,update,unit,,05106,0001701,Hoyos de Miguel Muñoz,Hoyos de Miguel Muñoz,Hoyos de Miguel Muñoz (Nu,Hoyos de Miguel Muñoz
+2013-01,2026-12-23,update,unit,,05145,0002201,Narrillos del Rebollar,Narrillos del Rebollar,Narrillos de Rebollar (Nu,Narrillos del Rebollar
+2013-01,2026-12-23,update,unit,,05163,0002201,Rincon (El),Rincon (El),El Rincon,El Rincon
+2013-01,2026-12-23,update,unit,,05163,0004301,Chinita (La),Chinita (La),La Chinita,La Chinita
+2013-01,2026-12-23,update,unit,,05163,0007501,Quejigo (El),Quejigo (El),El Quejigo,El Quejigo
+2013-01,2026-12-23,update,unit,,05163,0007599,*Diseminado*,Quejigo (El),*Diseminado*,El Quejigo
+2013-01,2026-12-23,update,unit,,05173,0001701,Ojos-Albos,Ojos-Albos,Ojos Albos,Ojos Albos
+2013-01,2026-12-23,update,unit,,05173,0001799,*Diseminado*,Ojos-Albos,*Diseminado*,Ojos Albos
+2013-01,2026-12-23,update,unit,,05183,0001701,Pedro-Rodríguez,Pedro-Rodríguez,Pedro Rodriguez,Pedro Rodriguez
+2013-01,2026-12-23,update,unit,,05183,0001799,*Diseminado*,Pedro-Rodríguez,*Diseminado*,Pedro Rodriguez
+2013-01,2026-12-23,update,unit,,05186,0001701,Almohalla (La),Almohalla (La),La Almohalla,Almohalla (La)
+2013-01,2026-12-23,update,unit,,05186,0003801,Casas de Sebastian Perez,Casas de Sebastian Perez,Casas Sebastian Perez,Casas de Sebastian Perez
+2013-01,2026-12-23,update,unit,,05217,0001701,San Miguel de Corneja,San Miguel de Corneja,San Miguel de Corneja (Nu,San Miguel de Corneja
+2013-01,2026-12-23,update,unit,,05224,0001701,Santa Maria del Arroyo,Santa Maria del Arroyo,Sta Maria Arroyo,Santa Maria del Arroyo
+2013-01,2026-12-23,update,unit,,05226,0003801,Cuartos (Los),Cuartos (Los),Los Cuartos,Los Cuartos
+2013-01,2026-12-23,update,unit,,05226,0005601,Santa Maria Caballeros,Santa Maria Caballeros,Santa Maria Caballeros,Sta M de Los Caballeros
+2013-01,2026-12-23,update,unit,,05229,0001701,Santo Domingo Posadas,Santo Domingo Posadas,Santo Domingo de Las Pos.,Sando Domingo de Las Pos.
+2013-01,2026-12-23,update,unit,,05232,0001701,Serrada (La),Serrada (La),La Serrada,La Serrada
+2013-01,2026-12-23,update,unit,,05232,0001799,*Diseminado*,Serrada (La),*Diseminado*,La Serrada
+2013-01,2026-12-23,update,unit,,05236,0004301,Mazalinos,Mazalinos,Mazalinos,Mazarinos
+2013-01,2026-12-23,update,unit,,05240,0003801,Lastras (Las),Lastras (Las),Las Lastras,Las Lastras
+2013-01,2026-12-23,update,unit,,05241,0003801,Piquer,Poblado de Burguillo,Piquer,Poblado del Burguillo
+2013-01,2026-12-23,update,unit,,05241,0003802,Poblado de Burguillo,Poblado de Burguillo,Poblado Burguillo,Poblado del Burguillo
+2013-01,2026-12-23,update,unit,,05241,0003899,*Diseminado*,Poblado de Burguillo,*Diseminado*,Poblado del Burguillo
+2013-01,2026-12-23,update,unit,,05243,0007501,Alameda (La),Alameda (La),Alameda,Alameda
+2013-01,2026-12-23,update,unit,,07014,0003802,Taconera (Na),Font de Sa Cala,"Taconera, Na",Font de Sa Cala
+2013-01,2026-12-23,update,unit,,07014,0005602,Pelats (Els),Cala Lliteras,"Pelats, Els",Cala Lliteras
+2013-01,2026-12-23,update,unit,,07038,0001701,Montuïri,Montuïri,Montuiri,Montuiri
+2013-01,2026-12-23,update,unit,,07038,0001799,*Diseminado*,Montuïri,*Diseminado*,Montuiri
+2013-01,2026-12-23,update,unit,,08051,0003802,Can Carner - Can Bages,Polígons Industrials,Polígon Ind. Can Carner,Pla de la Bruguera
+2013-01,2026-12-23,update,unit,,08051,0003803,Pla de la Bruguera,Polígons Industrials,Polígon Ind. Pla Bruguera,Pla de la Bruguera
+2013-01,2026-12-23,update,unit,,08051,0003899,*Diseminado*,Polígons Industrials,*Diseminado*,Pla de la Bruguera
+2013-01,2026-12-23,update,unit,,08243,0001799,*Diseminado*,Santa Cecília de Voltregà,*Diseminado*,Santa Cecilia de Voltregà
+2013-01,2026-12-23,update,unit,,08905,0004301,Palma de Cervelló (La),Palma de Cervelló (La),Palma de Cervelló,Palma de Cervelló
+2013-01,2026-12-23,update,unit,,08905,0004399,*Diseminado*,Palma de Cervelló (La),*Diseminado*,Palma de Cervelló
+2013-01,2026-12-23,update,unit,,09219,0020601,Lago (El),Lago (El),Lago (El),El Lago
+2013-01,2026-12-23,update,unit,,09219,0021301,Angeles (Los),Angeles (Los),Los Angeles,Los Angeles
+2013-01,2026-12-23,update,unit,,09219,0023401,Charca (La),Charca (La),La Charca,La Charca
+2013-01,2026-12-23,update,unit,,09315,0001701,Urbanizacion El Encinar,Humienta,Urbani. El Encinar,Humienta
+2013-01,2026-12-23,update,unit,,10017,0006901,Puerto del Rey,Puerto del Rey,Puerto del Rey,Puerto del  Rey
+2013-01,2026-12-23,update,unit,,10017,0006999,*Diseminado*,Puerto del Rey,*Diseminado*,Puerto del  Rey
+2013-01,2026-12-23,update,unit,,10078,0001701,Garganta (La),Garganta (La),Garganta (La),Garganta  (La)
+2013-01,2026-12-23,update,unit,,10078,0001799,*Diseminado*,Garganta (La),*Diseminado*,Garganta  (La)
+2013-01,2026-12-23,update,unit,,10167,0001701,Bronco(El,Bronco (El),Bronco(El,Bronco(El)
+2013-01,2026-12-23,update,unit,,10167,0001799,,Bronco (El),,Bronco(El)
+2013-01,2026-12-23,update,unit,,10203,0002201,Aceña de la Borrega (La),Aceña de la Borrega (La),Aceña de la Borrega (La),Aceña de la Borrega(La)
+2013-01,2026-12-23,update,unit,,10203,0002299,,Aceña de la Borrega (La),,Aceña de la Borrega(La)
+2013-01,2026-12-23,update,unit,,11028,0001701,Barriada Chacona,Jarana,Bda. Chacona,Jarana
+2013-01,2026-12-23,update,unit,,11028,0001702,Barriada Meadero Reina,Jarana,Bda. Meadero de la Reina,Jarana
+2013-01,2026-12-23,update,unit,,11028,0004301,Barriada Rio San Pedro,Rio San Pedro,Bda. Rio San Pedro,Rio San Pedro
+2013-01,2026-12-23,update,unit,,11028,0008101,Barriada El Marquesado,Marquesado (El),Bda. El Marquesado,Marquesado (El)
+2013-01,2026-12-23,update,unit,,11028,0009401,Barriada Marroquina,Marroquina (La),Bda. la Marroquina,Marroquina (La)
+2013-01,2026-12-23,update,unit,,11032,0004302,Castillo Espiritu Sto Urb,Jara (La),Castillo Espiritu Sto (Ur,Jara (La)
+2013-01,2026-12-23,update,unit,,11032,0004303,Colones Los Urbanizacion,Jara (La),Colones (Urbanizacion),Jara (La)
+2013-01,2026-12-23,update,unit,,11032,0004305,Espiritu Santo Urb,Jara (La),Espiritu Sto (Urbanizacio,Jara (La)
+2013-01,2026-12-23,update,unit,,11032,0004307,Vera del Mar Urbanizacion,Jara (La),Vera Mar (Urbanizacion),Jara (La)
+2013-01,2026-12-23,update,unit,,11032,0004308,Vergel El Urbanizacion,Jara (La),Vergel (Urbanizacion),Jara (La)
+2013-01,2026-12-23,update,unit,,11036,0001701,Torre Alhaquime,Torre Alhaquime,Torre-Alhaquime,Torre-Alhaquime
+2013-01,2026-12-23,update,unit,,11036,0001799,*Diseminado*,Torre Alhaquime,*Diseminado*,Torre-Alhaquime
+2013-01,2026-12-23,update,unit,,11039,0001701,Barca (La),Barca (La),Barca la,Barca la
+2013-01,2026-12-23,update,unit,,11039,0001799,*Diseminado*,Barca (La),*Diseminado*,Barca la
+2013-01,2026-12-23,update,unit,,11039,0003899,*Diseminado*,Cañal (El),*Diseminado*,Cañal El
+2013-01,2026-12-23,update,unit,,11039,0005601,Lomas (Las),Lomas (Las),Lomas Las,Lomas Las
+2013-01,2026-12-23,update,unit,,11039,0005699,*Diseminado*,Lomas (Las),*Diseminado*,Lomas Las
+2013-01,2026-12-23,update,unit,,11039,0007501,Muela (La),Muela (La),Muela la,Muela la
+2013-01,2026-12-23,update,unit,,11039,0007599,*Diseminado*,Muela (La),*Diseminado*,Muela la
+2013-01,2026-12-23,update,unit,,11039,0008101,Naveros (Los),Naveros (Los),Naveros Los,Naveros Los
+2013-01,2026-12-23,update,unit,,11039,0008199,*Diseminado*,Naveros (Los),*Diseminado*,Naveros Los
+2013-01,2026-12-23,update,unit,,11039,0009401,Oliva (La),Oliva (La),Oliva la,Oliva la
+2013-01,2026-12-23,update,unit,,11039,0009499,*Diseminado*,Oliva (La),*Diseminado*,Oliva la
+2013-01,2026-12-23,update,unit,,11039,0010801,Palmar (El),Palmar (El),Palmar El,Palmar El
+2013-01,2026-12-23,update,unit,,11039,0010899,*Diseminado*,Palmar (El),*Diseminado*,Palmar El
+2013-01,2026-12-23,update,unit,,11039,0011599,*Diseminado*,Parralejos (Los),*Diseminado*,Parralejos Los
+2013-01,2026-12-23,update,unit,,12093,0004301,Coratxà,Coratxà,Corachar,Corachar
+2013-01,2026-12-23,update,unit,,12099,0001701,Sant Jordi/San Jorge,Sant Jordi/San Jorge,San Jorge,San Jorge
+2013-01,2026-12-23,update,unit,,12099,0001702,Panoramica,Sant Jordi/San Jorge,Panoramica,San Jorge
+2013-01,2026-12-23,update,unit,,12099,0001703,Planes Reine,Sant Jordi/San Jorge,Planes Reine,San Jorge
+2013-01,2026-12-23,update,unit,,12099,0001799,*Diseminado*,Sant Jordi/San Jorge,*Diseminado*,San Jorge
+2013-01,2026-12-23,update,unit,,13005,0001701,Alameda de Cervera,Alameda de Cervera,Alameda Cervera,Alameda de Cervera
+2013-01,2026-12-23,update,unit,,13005,0002201,Alcazar de San Juan,Alcazar de San Juan,Alcazar de S Juan,Alcazar de San Juan
+2013-01,2026-12-23,update,unit,,13007,0001701,Alcolea de Calatrava,Alcolea de Calatrava,Alcolea Calatrava,Alcolea de Calatrava
+2013-01,2026-12-23,update,unit,,13015,0001701,Almodovar del Campo,Almodovar del Campo,Almodovar Campo,Almodovar del Campo
+2013-01,2026-12-23,update,unit,,13017,0005601,Huertas del Sauceral (Las,Huertas del Sauceral (Las,Huertas Sauceral (Las)(Nu,Huertas Sauceral (Las)
+2013-01,2026-12-23,update,unit,,13017,0005699,Diseminado,Huertas del Sauceral (Las,Diseminado,Huertas Sauceral (Las)
+2013-01,2026-12-23,update,unit,,13018,0001701,Arenas de San Juan,Arenas de San Juan,Arenas de S Juan,Arenas de San Juan
+2013-01,2026-12-23,update,unit,,13021,0001701,Arroba de Los Montes,Arroba de Los Montes,Arroba Los Montes,Arroba de Los Montes
+2013-01,2026-12-23,update,unit,,13022,0001701,Ballesteros de Calatrava,Ballesteros de Calatrava,Ballesteros Calatrava,Ballesteros de Calatrava
+2013-01,2026-12-23,update,unit,,13023,0001701,Bolaños de Calatrava,Bolaños de Calatrava,Bolaños Calatrava,Bolaños de Calatrava
+2013-01,2026-12-23,update,unit,,13029,0001701,Cañada de Calatrava,Cañada de Calatrava,Cañada Calatrava,Cañada de Calatrava
+2013-01,2026-12-23,update,unit,,13030,0001701,Caracuel de Calatrava,Caracuel de Calatrava,Caracuel Calatrava,Caracuel de Calatrava
+2013-01,2026-12-23,update,unit,,13031,0001701,Carrion de Calatrava,Carrion de Calatrava,Carrion Calatrava,Carrion de Calatrava
+2013-01,2026-12-23,update,unit,,13035,0001701,Corral de Calatrava,Corral de Calatrava,Corral Calatrava,Corral de Calatrava
+2013-01,2026-12-23,update,unit,,13036,0002201,Cortijos de Arriba,Cortijos de Arriba,Cortijos Arriba,Cortijos de Arriba
+2013-01,2026-12-23,update,unit,,13045,0001701,Granatula de Calatrava,Granatula de Calatrava,Granatula Calatrava,Granatula de Calatrava
+2013-01,2026-12-23,update,unit,,13048,0001701,Hinojosas de Calatrava,Hinojosas de Calatrava,Hinojosas Calatrava,Hinojosas de Calatrava
+2013-01,2026-12-23,update,unit,,13052,0001701,Cristo del Espiritu Santo,Cristo del Espiritu Santo,Cristo Espiritu Santo,Cristo del Espiritu Santo
+2013-01,2026-12-23,update,unit,,13053,0001701,Herrera de la Mancha,Herrera de la Mancha,Herrera la Mancha,Herrera de la Mancha
+2013-01,2026-12-23,update,unit,,13055,0003801,Solanilla del Tamaral,Solanilla del Tamaral,Solanilla Tamaral,Solanilla del Tamaral
+2013-01,2026-12-23,update,unit,,13065,0007501,Casas del Rio (Las),Casas del Rio (Las),Casas Rio (Las),Casas del Rio (Las)
+2013-01,2026-12-23,update,unit,,13067,0001701,Pozuelos de Calatrava (Lo,Pozuelos de Calatrava (Lo,Pozuelos Calatrava (Los),Pozuelos Calatrava (Los)
+2013-01,2026-12-23,update,unit,,13067,0001799,*Diseminado*,Pozuelos de Calatrava (Lo,*Diseminado*,Pozuelos Calatrava (Los)
+2013-01,2026-12-23,update,unit,,13071,0004302,Urbanizacion Ciudad Jardi,Puertollano,Urb. Ciudad Jardin,Puertollano
+2013-01,2026-12-23,update,unit,,13072,0001701,Pueblonuevo del Bullaque,Pueblonuevo del Bullaque,Pueblonuevo Bullaque,Pueblonuevo Bullaque
+2013-01,2026-12-23,update,unit,,13072,0001799,*Diseminado*,Pueblonuevo del Bullaque,*Diseminado*,Pueblonuevo Bullaque
+2013-01,2026-12-23,update,unit,,13075,0001701,San Lorenzo de Calatrava,San Lorenzo de Calatrava,S Lorenzo Calatrava,San Lorenzo de Calatrava
+2013-01,2026-12-23,update,unit,,13086,0001701,Valdemanco del Esteras,Valdemanco del Esteras,Valdemanco Esteras,Valdemanco del Esteras
+2013-01,2026-12-23,update,unit,,13093,0001701,Villanueva de Los Infante,Villanueva de Los Infante,Villanueva Infantes,Villanueva Los Infantes
+2013-01,2026-12-23,update,unit,,13093,0001799,*Diseminado*,Villanueva de Los Infante,*Diseminado*,Villanueva Los Infantes
+2013-01,2026-12-23,update,unit,,13096,0001701,Villarrubia de Los Ojos,Villarrubia de Los Ojos,Villarrubia Ojos,Villarrubia de Los Ojos
+2013-01,2026-12-23,update,unit,,14021,0004301,Jaras (Las),Arenales (Los),Jaras (Las),Arenales(Los)
+2013-01,2026-12-23,update,unit,,14021,0004302,Solanas del Pilar,Arenales (Los),Solanas del Pilar,Arenales(Los)
+2013-01,2026-12-23,update,unit,,14021,0004399,*Diseminado*,Arenales (Los),*Diseminado*,Arenales(Los)
+2013-01,2026-12-23,update,unit,,14021,0006999,*Diseminado*,Cansinos (Los),*Diseminado*,Cansinos
+2013-01,2026-12-23,update,unit,,14037,0008101,Cruz de Algaida (La),Corona Algaida Y Gata,Cruz de Algaida la,Corona Algaida Y Gata
+2013-01,2026-12-23,update,unit,,14037,0016701,Chozas (Las),Pechos (Los),Chozas Las,Pechos (Los)
+2013-01,2026-12-23,update,unit,,15022,0721601,San Andres de Teixido,San Andres de Teixido,San Andres de Teixido (Nu,San Andres de Teixido
+2013-01,2026-12-23,update,unit,,15053,0801901,Amira (A),Amira (A),Amira,Amira
+2013-01,2026-12-23,update,unit,,15067,0001701,Pobra Do Caramiñal (A),Pobra Do Caramiñal (A),Pobra Do Caramiñal,Pobra Do Caramiñal (Capit
+2013-01,2026-12-23,update,unit,,15073,0908201,Santa Uxia de Ribeira,Santa Uxia de Ribeira,Santa Uxia de Ribeira (Nu,Santa Uxia de Ribeira (Ca
+2013-01,2026-12-23,update,unit,,16001,0001701,Abia de la Obispalia,Abia de la Obispalia,Abia la Obispalia,Abia de la Obispalia
+2013-01,2026-12-23,update,unit,,16005,0001701,Albalate de Las Nogueras,Albalate de Las Nogueras,Albalate Nogueras,Albalate de Las Nogueras
+2013-01,2026-12-23,update,unit,,16012,0001701,Alconchel de la Estrella,Alconchel de la Estrella,Alconchel Estrella,Alconchel de la Estrella
+2013-01,2026-12-23,update,unit,,16017,0001701,Almodovar del Pinar,Almodovar del Pinar,Almodovar Pinar,Almodovar del Pinar
+2013-01,2026-12-23,update,unit,,16018,0001701,Almonacid del Marquesado,Almonacid del Marquesado,Almonacid Marquesado,Almonacid del Marquesado
+2013-01,2026-12-23,update,unit,,16019,0002201,Poveda de la Obispalia,Poveda de la Obispalia,Poveda Obispalia,Poveda de la Obispalia
+2013-01,2026-12-23,update,unit,,16020,0001701,Arandilla del Arroyo,Arandilla del Arroyo,Arandilla Arroyo,Arandilla del Arroyo
+2013-01,2026-12-23,update,unit,,16022,0001701,Arcos de la Sierra,Arcos de la Sierra,Arcos la Sierra,Arcos de la Sierra
+2013-01,2026-12-23,update,unit,,16023,0001701,Arcos de la Cantera,Arcos de la Cantera,Arcos la Cantera,Arcos de la Cantera
+2013-01,2026-12-23,update,unit,,16026,0001701,Atalaya del Cañavate,Atalaya del Cañavate,Atalaya Cañavate,Atalaya del Cañavate
+2013-01,2026-12-23,update,unit,,16030,0001701,Bascuñana de San Pedro,Bascuñana de San Pedro,Bascuñana S Pedro,Bascuñana de San Pedro
+2013-01,2026-12-23,update,unit,,16040,0001701,Buenache de la Sierra,Buenache de la Sierra,Buenache Sierra,Buenache de la Sierra
+2013-01,2026-12-23,update,unit,,16042,0001701,Campillo de Altobuey,Campillo de Altobuey,Campillo Altobuey,Campillo de Altobuey
+2013-01,2026-12-23,update,unit,,16045,0001701,Canalejas del Arroyo,Canalejas del Arroyo,Canalejas Arroyo,Canalejas del Arroyo
+2013-01,2026-12-23,update,unit,,16053,0002201,Huerta de Marojales,Huerta de Marojales,Huerta Marojales,Huerta de Marojales
+2013-01,2026-12-23,update,unit,,16053,0003801,Puente de Vadillos,Puente de Vadillos,Puente Vadillos,Puente de Vadillos
+2013-01,2026-12-23,update,unit,,16057,0002201,Herreria Santa Cristina,Herreria Santa Cristina,Herreria Sta Cristina,Herreria de Sta Cristina
+2013-01,2026-12-23,update,unit,,16058,0001701,Carrascosa de Haro,Carrascosa de Haro,Carrascosa Haro,Carrascosa de Haro
+2013-01,2026-12-23,update,unit,,16061,0001701,Casas de Fernando Alonso,Casas de Fernando Alonso,Casas Fernando Alonso,Casas de Fernando Alonso
+2013-01,2026-12-23,update,unit,,16062,0001701,Casas de Garcimolina,Casas de Garcimolina,Casas Garcimolina,Casas de Garcimolina
+2013-01,2026-12-23,update,unit,,16065,0001701,Casas de Los Pinos,Casas de Los Pinos,Casas Los Pinos,Casas de Los Pinos
+2013-01,2026-12-23,update,unit,,16078,0009401,Villanueva Escuderos,Villanueva Escuderos,Villanueva Escuderos,Villanueva Los Escuderos
+2013-01,2026-12-23,update,unit,,16078,0009499,*Diseminado*,Villanueva Escuderos,*Diseminado*,Villanueva Los Escuderos
+2013-01,2026-12-23,update,unit,,16083,0001701,Fresneda de Altarejos,Fresneda de Altarejos,Fresneda Altarejos,Fresneda de Altarejos
+2013-01,2026-12-23,update,unit,,16084,0001701,Fresneda de la Sierra,Fresneda de la Sierra,Fresneda Sierra,Fresneda de la Sierra
+2013-01,2026-12-23,update,unit,,16086,0001701,Fuente de Pedro Naharro,Fuente de Pedro Naharro,Fuente Pedro Naharro,Fuente de Pedro Naharro
+2013-01,2026-12-23,update,unit,,16087,0001701,Fuentelespino de Haro,Fuentelespino de Haro,Fuentelespino Haro,Fuentelespino de Haro
+2013-01,2026-12-23,update,unit,,16088,0001701,Fuentelespino de Moya,Fuentelespino de Moya,Fuentelespino Moya,Fuentelespino de Moya
+2013-01,2026-12-23,update,unit,,16106,0001701,Horcajo de Santiago,Horcajo de Santiago,Horcajo Santiago,Horcajo de Santiago
+2013-01,2026-12-23,update,unit,,16110,0001701,Huerta de la Obispalia,Huerta de la Obispalia,Huerta Obispalia,Huerta de la Obispalia
+2013-01,2026-12-23,update,unit,,16112,0004301,Castillejo del Romeral,Castillejo del Romeral,Castillejo Romeral,Castillejo del Romeral
+2013-01,2026-12-23,update,unit,,16112,0007501,Moncalvillo del Huete,Moncalvillo del Huete,Moncalvillo Huete,Moncalvillo del Huete
+2013-01,2026-12-23,update,unit,,16112,0010801,Verdelpino de Huete,Verdelpino de Huete,Verdelpino Huete,Verdelpino de Huete
+2013-01,2026-12-23,update,unit,,16113,0002201,Casas de Juan Fernandez,Casas de Juan Fernandez,Casas Juan Fernandez,Casas de Juan Fernandez
+2013-01,2026-12-23,update,unit,,16115,0001701,Laguna del Marquesado,Laguna del Marquesado,Laguna Marquesado,Laguna del Marquesado
+2013-01,2026-12-23,update,unit,,16131,0001701,Monteagudo de Las Salinas,Monteagudo de Las Salinas,Monteagudo Salinas,Monteagudo de Las Salinas
+2013-01,2026-12-23,update,unit,,16134,0001701,Motilla del Palancar,Motilla del Palancar,Motilla Palancar,Motilla del Palancar
+2013-01,2026-12-23,update,unit,,16135,0005601,Santo Domingo de Moya,Santo Domingo de Moya,Sto Domingo Moya,Santo Domingo de Moya
+2013-01,2026-12-23,update,unit,,16140,0001701,Olmeda de la Cuesta,Olmeda de la Cuesta,Olmeda la Cuesta,Olmeda de la Cuesta
+2013-01,2026-12-23,update,unit,,16142,0002201,Olmedilla de Alarcon,Olmedilla de Alarcon,Olmedilla Alarcon,Olmedilla de Alarcon
+2013-01,2026-12-23,update,unit,,16148,0001701,Palomares del Campo,Palomares del Campo,Palomares Campo,Palomares del Campo
+2013-01,2026-12-23,update,unit,,16152,0001701,Parra de Las Vegas (La),Parra de Las Vegas (La),Parra Vegas (La),Parra de Las Vegas (La)
+2013-01,2026-12-23,update,unit,,16160,0001701,Pineda de Gigüela,Pineda de Gigüela,Pineda de Giguela,Pineda de Giguela
+2013-01,2026-12-23,update,unit,,16161,0001701,Piqueras del Castillo,Piqueras del Castillo,Piqueras Castillo,Piqueras del Castillo
+2013-01,2026-12-23,update,unit,,16172,0001701,Puebla de Almenara,Puebla de Almenara,Puebla Almenara,Puebla de Almenara
+2013-01,2026-12-23,update,unit,,16174,0001701,Puebla del Salvador,Puebla del Salvador,Puebla Salvador,Puebla del Salvador
+2013-01,2026-12-23,update,unit,,16187,0001701,Salinas del Manzano,Salinas del Manzano,Salinas Manzano,Salinas del Manzano
+2013-01,2026-12-23,update,unit,,16188,0001701,Salmeroncillos de Abajo,Salmeroncillos de Abajo,Salmeroncillos Abajo,Salmeroncillos de Abajo
+2013-01,2026-12-23,update,unit,,16188,0002201,Salmeroncillos de Arriba,Salmeroncillos de Arriba,Salmeroncillos Arriba,Salmeroncillos de Arriba
+2013-01,2026-12-23,update,unit,,16191,0001701,San Lorenzo Parrilla,San Lorenzo Parrilla,S Lorenzo Parrilla,S Lorenzo de la Parrilla
+2013-01,2026-12-23,update,unit,,16191,0001799,*Diseminado*,San Lorenzo Parrilla,*Diseminado*,S Lorenzo de la Parrilla
+2013-01,2026-12-23,update,unit,,16192,0001701,San Martin de Boniches,San Martin de Boniches,S Martin Boniches,San Martin de Boniches
+2013-01,2026-12-23,update,unit,,16193,0001701,San Pedro Palmiches,San Pedro Palmiches,S Pedro Palmiches,San Pedro Palmiches
+2013-01,2026-12-23,update,unit,,16194,0004301,Santa Cruz de Moya,Santa Cruz de Moya,Sta Cruz de Moya,Santa Cruz de Moya
+2013-01,2026-12-23,update,unit,,16195,0001701,Santa Maria del Campo Rus,Santa Maria del Campo Rus,Sta M Campo Rus,Santa Maria del Campo Rus
+2013-01,2026-12-23,update,unit,,16196,0001701,Santa Maria de Los Llanos,Santa Maria de Los Llanos,Sta M Los Llanos,Santa Maria de Los Llanos
+2013-01,2026-12-23,update,unit,,16197,0001701,Santa Maria del Val,Santa Maria del Val,Sta Maria del Val,Santa Maria del Val
+2013-01,2026-12-23,update,unit,,16199,0001701,Solera de Gabaldon,Solera de Gabaldon,Solera Gabaldon,Solera de Gabaldon
+2013-01,2026-12-23,update,unit,,16202,0001701,Casillas de Ranera,Casillas de Ranera,Casillas Ranera,Casillas de Ranera
+2013-01,2026-12-23,update,unit,,16211,0001701,Horcajada de la Torre,Horcajada de la Torre,Horcajada Torre,Horcajada de la Torre
+2013-01,2026-12-23,update,unit,,16211,0003801,Torrejoncillo del Rey,Torrejoncillo del Rey,Torrejoncillo Rey,Torrejoncillo del Rey
+2013-01,2026-12-23,update,unit,,16212,0001701,Torrubia del Campo,Torrubia del Campo,Torrubia Campo,Torrubia del Campo
+2013-01,2026-12-23,update,unit,,16213,0001701,Torrubia del Castillo,Torrubia del Castillo,Torrubia Castillo,Torrubia del Castillo
+2013-01,2026-12-23,update,unit,,16225,0001701,Valdemorillo de la Sierra,Valdemorillo de la Sierra,Valdemorillo Sierra,Valdemorillo de la Sierra
+2013-01,2026-12-23,update,unit,,16231,0001701,Valhermoso de la Fuente,Valhermoso de la Fuente,Valhermoso Fuente,Valhermoso de la Fuente
+2013-01,2026-12-23,update,unit,,16242,0001701,Villaconejos de Trabaque,Villaconejos de Trabaque,Villaconejos Trabaque,Villaconejos de Trabaque
+2013-01,2026-12-23,update,unit,,16243,0002201,Villaescusa de Haro,Villaescusa de Haro,Villaescusa Haro,Villaescusa de Haro
+2013-01,2026-12-23,update,unit,,16244,0002201,Villagarcia del Llano,Villagarcia del Llano,Villagarcia Llano,Villagarcia del Llano
+2013-01,2026-12-23,update,unit,,16249,0001701,Villamayor de Santiago,Villamayor de Santiago,Villamayor Santiago,Villamayor de Santiago
+2013-01,2026-12-23,update,unit,,16250,0001701,Villanueva de Guadamejud,Villanueva de Guadamejud,Villanueva Guadamejud,Villanueva de Guadamejud
+2013-01,2026-12-23,update,unit,,16251,0001701,Casas de Santa Cruz,Casas de Santa Cruz,Casas de Sta Cruz,Casas de Santa Cruz
+2013-01,2026-12-23,update,unit,,16251,0003801,Ribera San Hermenegildo,Ribera San Hermenegildo,Ribera S Hermenegildo,Ribera de S Hermenegildo
+2013-01,2026-12-23,update,unit,,16251,0003899,*Diseminado*,Ribera San Hermenegildo,*Diseminado*,Ribera de S Hermenegildo
+2013-01,2026-12-23,update,unit,,16251,0004301,Villanueva de la Jara,Villanueva de la Jara,Villanueva Jara,Villanueva de la Jara
+2013-01,2026-12-23,update,unit,,16254,0004301,Villar de Domingo Garcia,Villar de Domingo Garcia,Villar Domingo Garcia,Villar de Domingo Garcia
+2013-01,2026-12-23,update,unit,,16255,0001701,Villar de la Encina,Villar de la Encina,Villar la Encina,Villar de la Encina
+2013-01,2026-12-23,update,unit,,16259,0001701,Villar del Infantado,Villar del Infantado,Villar Infantado,Villar del Infantado
+2013-01,2026-12-23,update,unit,,16265,0001701,Villarejo de la Peñuela,Villarejo de la Peñuela,Villarejo Peñuela,Villarejo de la Peñuela
+2013-01,2026-12-23,update,unit,,16272,0006901,Villarejo del Espartal,Villarejo del Espartal,Villarejo Espartal,Villarejo del Espartal
+2013-01,2026-12-23,update,unit,,16901,0001701,Carrascosa del Campo,Carrascosa del Campo,Carrascosa Campo,Carrascosa del Campo
+2013-01,2026-12-23,update,unit,,16901,0003801,Olmedilla del Campo,Olmedilla del Campo,Olmedilla Campo,Olmedilla del Campo
+2013-01,2026-12-23,update,unit,,16901,0004301,Valparaiso de Abajo,Valparaiso de Abajo,Valparaiso Abajo,Valparaiso de Abajo
+2013-01,2026-12-23,update,unit,,16901,0005601,Valparaiso de Arriba,Valparaiso de Arriba,Valparaiso Arriba,Valparaiso de Arriba
+2013-01,2026-12-23,update,unit,,16904,0006901,Villar del Saz de Navalon,Villar del Saz de Navalon,Villar Saz Navalon,Villar del Saz de Navalon
+2013-01,2026-12-23,update,unit,,16905,0002201,Villar del Saz de Arcas,Villar del Saz de Arcas,Villar Saz Arcas,Villar del Saz de Arcas
+2013-01,2026-12-23,update,unit,,16906,0001701,Valdecolmenas de Abajo,Valdecolmenas de Abajo,Valdecolmenas Abajo,Valdecolmenas de Abajo
+2013-01,2026-12-23,update,unit,,16906,0002201,Valdecolmenas de Arriba,Valdecolmenas de Arriba,Valdecolmenas Arriba,Valdecolmenas de Arriba
+2013-01,2026-12-23,update,unit,,17008,0001701,Anglès,Anglès,Angles,Angles
+2013-01,2026-12-23,update,unit,,17008,0005699,*Diseminado*,Pla D'Amunt,*Diseminado*,Pla D'Amont
+2013-01,2026-12-23,update,unit,,17013,0001710,Urbanització la Xarmada,Begur,Urbanitzacio Xarnada (La),Begur
+2013-01,2026-12-23,update,unit,,17033,0002201,Veïnat de Franciac,Veïnat de Franciac,Veinat de Franciac,Veinat de Franciac
+2013-01,2026-12-23,update,unit,,17033,0002299,*Diseminado*,Veïnat de Franciac,*Diseminado*,Veinat de Franciac
+2013-01,2026-12-23,update,unit,,17033,0003899,*Diseminado*,Veïnat de Santa Seclina,*Diseminado*,Veinat de Santa Seclina
+2013-01,2026-12-23,update,unit,,17033,0004301,Urb Aigües Bones,Urb Aigües Bones,Urbanitzacio Aigues Bones,Urbanitzacio Aigues Bones
+2013-01,2026-12-23,update,unit,,17033,0006901,Urb Can Solà Gros I,Urb Can Solà Gros I,Urbanitzacio Can Sola Gro,Urbanitzacio Can Sola Gro
+2013-01,2026-12-23,update,unit,,17033,0007501,Urb Can Solà Gros II,Urb Can Solà Gros II,Urbanitzacio Can Sola Gro,Urbanitzacio Can Sola Gro
+2013-01,2026-12-23,update,unit,,17033,0008101,Urb Llac del Cigne,Urb Llac del Cigne,Urbanitzacio Llac del Cig,Urbanitzacio Llac del Cig
+2013-01,2026-12-23,update,unit,,17033,0010801,Urb Turist Club,Urb Turist Club,Urbanitzacio Turist Club,Urbanitzacio Turist Club
+2013-01,2026-12-23,update,unit,,17033,0011599,*Diseminado*,Veïnat D'Israel,*Diseminado*,Veinat D'Israel
+2013-01,2026-12-23,update,unit,,17033,0012099,*Diseminado*,Veïnat de Baix,*Diseminado*,Veinat de Baix
+2013-01,2026-12-23,update,unit,,17033,0013699,*Diseminado*,Veïnat de Dalt,*Diseminado*,Veinat de Dalt
+2013-01,2026-12-23,update,unit,,17033,0014199,*Diseminado*,Veïnat de Les Mateues,*Diseminado*,Veinat de Les Mateues
+2013-01,2026-12-23,update,unit,,17033,0015401,Urb Can Carbonell,Urb Can Carbonell,Urbanitzacio Can Carbonel,Urbanitzacio Can Carbonel
+2013-01,2026-12-23,update,unit,,17033,0016701,Urb Malavella Park,Urb Malavella Park,Urbanitzacio Malavella Pa,Urbanitzacio Malavella Pa
+2013-01,2026-12-23,update,unit,,17103,0001799,*Diseminado*,Comajuliana,*Diseminado*,Coma Juliana
+2013-01,2026-12-23,update,unit,,17207,0403401,Sant Privat D'En Bas,Sant Privat D'En Bas,Sant Privat D'En Bas (N),Sant Privat D'En Bas
+2013-01,2026-12-23,update,unit,,17210,0007501,Nucli L'Arbre Sec,Arbre Sec (L'),Nucli L'Arbre Sec,L'Arbre Sec
+2013-01,2026-12-23,update,unit,,17210,0007599,*Diseminado*,Arbre Sec (L'),*Diseminado*,L'Arbre Sec
+2013-01,2026-12-23,update,unit,,17222,0003801,Vilaur,Vilaür,Vilaur,Vilaur
+2013-01,2026-12-23,update,unit,,17222,0003899,*Diseminado*,Vilaür,*Diseminado*,Vilaur
+2013-01,2026-12-23,update,unit,,17223,0005601,Vilajuïga,Vilajuïga,Vilajuiga,Vilajuiga
+2013-01,2026-12-23,update,unit,,17223,0005699,*Diseminado*,Vilajuïga,*Diseminado*,Vilajuiga
+2013-01,2026-12-23,update,unit,,17232,0001701,Gaüses,Gaüses,Gauses,Gauses
+2013-01,2026-12-23,update,unit,,17232,0001799,*Diseminado*,Gaüses,*Diseminado*,Gauses
+2013-01,2026-12-23,update,unit,,17232,0003801,Valldevià,Valldevià,Valldavia,Valldavia
+2013-01,2026-12-23,update,unit,,17232,0003899,*Diseminado*,Valldevià,*Diseminado*,Valldavia
+2013-01,2026-12-23,update,unit,,18050,0001701,Cogollos de la Vega,Cogollos de la Vega,Cogollos Vega,Cogollos Vega
+2013-01,2026-12-23,update,unit,,18050,0001799,*Diseminado*,Cogollos de la Vega,*Diseminado*,Cogollos Vega
+2013-01,2026-12-23,update,unit,,18094,0002201,Güejar Sierra,Güejar Sierra,Guejar-Sierra,Guejar-Sierra
+2013-01,2026-12-23,update,unit,,18094,0002299,*Diseminado*,Güejar Sierra,*Diseminado*,Guejar-Sierra
+2013-01,2026-12-23,update,unit,,18098,0001702,Barrio Nuevo San Clemente,Barrio Nuevo,Barrio Nuevo S Clemente,Barrio Nuevo
+2013-01,2026-12-23,update,unit,,18099,0001701,Huétor de Santillán,Huétor de Santillán,Huetor-Santillan,Huetor-Santillan
+2013-01,2026-12-23,update,unit,,18099,0001799,*Diseminado*,Huétor de Santillán,*Diseminado*,Huetor-Santillan
+2013-01,2026-12-23,update,unit,,18100,0004301,Huétor Tájar,Huétor Tájar,Huetor-Tajar,Huetor-Tajar
+2013-01,2026-12-23,update,unit,,18101,0001701,Huétor Vega,Huétor Vega,Huetor-Vega,Huetor-Vega
+2013-01,2026-12-23,update,unit,,18120,0001701,Lentegí,Lentegí,Lenteji,Lenteji
+2013-01,2026-12-23,update,unit,,18120,0001799,*Diseminado*,Lentegí,*Diseminado*,Lenteji
+2013-01,2026-12-23,update,unit,,18122,0019201,Barrio San Antonio,Manzanil,Barrio S.Antonio,Manzanil
+2013-01,2026-12-23,update,unit,,18152,0003801,Pedro Martínez,Pedro Martínez,Pedro-Martinez,Pedro-Martinez
+2013-01,2026-12-23,update,unit,,18152,0003899,*Diseminado*,Pedro Martínez,*Diseminado*,Pedro-Martinez
+2013-01,2026-12-23,update,unit,,18157,0001701,Pinos Genil,Pinos Genil,Pinos-Genil,Pinos-Genil
+2013-01,2026-12-23,update,unit,,18157,0001799,*Diseminado*,Pinos Genil,*Diseminado*,Pinos-Genil
+2013-01,2026-12-23,update,unit,,18158,0007501,Pinos Puente,Pinos Puente,Pinos-Puente,Pinos-Puente
+2013-01,2026-12-23,update,unit,,18158,0007599,*Diseminado*,Pinos Puente,*Diseminado*,Pinos-Puente
+2013-01,2026-12-23,update,unit,,18906,0002201,Guajar Faragüit,Guajar Faragüit,Guajar Faraguit,Guajar Faraguit
+2013-01,2026-12-23,update,unit,,18906,0002299,*Diseminado*,Guajar Faragüit,*Diseminado*,Guajar Faraguit
+2013-01,2026-12-23,update,unit,,19006,0001701,Albalate de Zorita,Albalate de Zorita,Albalate Zorita,Albalate de Zorita
+2013-01,2026-12-23,update,unit,,19010,0001701,Alcolea de Las Peñas,Alcolea de Las Peñas,Alcolea Las Peñas,Alcolea de Las Peñas
+2013-01,2026-12-23,update,unit,,19011,0005601,Villaverde del Ducado,Villaverde del Ducado,Villaverde Ducado,Villaverde del Ducado
+2013-01,2026-12-23,update,unit,,19022,0001701,Almonacid de Zorita,Almonacid de Zorita,Almonacid Zorita,Almonacid de Zorita
+2013-01,2026-12-23,update,unit,,19032,0001701,Aguilar de Anguita,Aguilar de Anguita,Aguilar Anguita,Aguilar de Anguita
+2013-01,2026-12-23,update,unit,,19032,0003801,Padilla del Ducado,Padilla del Ducado,Padilla Ducado,Padilla del Ducado
+2013-01,2026-12-23,update,unit,,19032,0004301,Santa Maria del Espino,Santa Maria del Espino,Sta M del Espino,Santa Maria del Espino
+2013-01,2026-12-23,update,unit,,19032,0005601,Villarejo de Medina,Villarejo de Medina,Villarejo Medina,Villarejo de Medina
+2013-01,2026-12-23,update,unit,,19033,0001701,Anquela del Ducado,Anquela del Ducado,Anquela Ducado,Anquela del Ducado
+2013-01,2026-12-23,update,unit,,19034,0001701,Anquela del Pedregal,Anquela del Pedregal,Anquela Pedregal,Anquela del Pedregal
+2013-01,2026-12-23,update,unit,,19046,0001701,Azuqueca de Henares,Azuqueca de Henares,Azuqueca Henares,Azuqueca de Henares
+2013-01,2026-12-23,update,unit,,19059,0001701,Campillo de Dueñas,Campillo de Dueñas,Campillo Dueñas,Campillo de Dueñas
+2013-01,2026-12-23,update,unit,,19067,0003801,Cardoso de la Sierra (El),Cardoso de la Sierra (El),Cardoso Sierra (El),Cardoso de la Sierra (El)
+2013-01,2026-12-23,update,unit,,19067,0004301,Colmenar de la Sierra,Colmenar de la Sierra,Colmenar Sierra,Colmenar de la Sierra
+2013-01,2026-12-23,update,unit,,19067,0006901,Peñalba de la Sierra,Peñalba de la Sierra,Peñalba la Sierra,Peñalba de la Sierra
+2013-01,2026-12-23,update,unit,,19076,0001701,Castellar de la Muela,Castellar de la Muela,Castellar Muela,Castellar de la Muela
+2013-01,2026-12-23,update,unit,,19086,0001701,Carrascosa de Tajo,Carrascosa de Tajo,Carrascosa Tajo,Carrascosa de Tajo
+2013-01,2026-12-23,update,unit,,19086,0004301,Gargoles de Arriba,Gargoles de Arriba,Gargoles Arriba,Gargoles de Arriba
+2013-01,2026-12-23,update,unit,,19095,0001701,Condemios de Abajo,Condemios de Abajo,Condemios Abajo,Condemios de Abajo
+2013-01,2026-12-23,update,unit,,19096,0001701,Aldeanueva de Atienza,Aldeanueva de Atienza,Aldeanueva Atienza,Aldeanueva de Atienza
+2013-01,2026-12-23,update,unit,,19096,0002201,Condemios de Arriba,Condemios de Arriba,Condemios Arriba,Condemios de Arriba
+2013-01,2026-12-23,update,unit,,19102,0001701,Cubillo de Uceda (El),Cubillo de Uceda (El),Cubillo Uceda (El),Cubillo de Uceda (El)
+2013-01,2026-12-23,update,unit,,19115,0001701,Anchuela del Campo,Anchuela del Campo,Anchuela Campo,Anchuela del Campo
+2013-01,2026-12-23,update,unit,,19145,0001701,Hortezuela de Ocen,Hortezuela de Ocen,Hortezuela de Ocen (La),Hortezuela de Ocen (La)
+2013-01,2026-12-23,update,unit,,19147,0001701,Huermeces del Cerro,Huermeces del Cerro,Huermeces Cerro,Huermeces del Cerro
+2013-01,2026-12-23,update,unit,,19156,0001701,Castilblanco de Henares,Castilblanco de Henares,Castilblanco Henares,Castilblanco de Henares
+2013-01,2026-12-23,update,unit,,19159,0003801,Valfermoso de Las Monjas,Valfermoso de Las Monjas,Valfermoso Monjas,Valfermoso de Las Monjas
+2013-01,2026-12-23,update,unit,,19172,0001701,Masegoso de Tajuña,Masegoso de Tajuña,Masegoso Tajuña,Masegoso de Tajuña
+2013-01,2026-12-23,update,unit,,19190,0001701,Anchuela del Pedregal,Anchuela del Pedregal,Anchuela Pedregal,Anchuela del Pedregal
+2013-01,2026-12-23,update,unit,,19190,0002201,Cubillejo de la Sierra,Cubillejo de la Sierra,Cubillejo Sierra,Cubillejo de la Sierra
+2013-01,2026-12-23,update,unit,,19190,0003801,Cubillejo del Sitio,Cubillejo del Sitio,Cubillejo Sitio,Cubillejo del Sitio
+2013-01,2026-12-23,update,unit,,19194,0001701,Moratilla de Los Meleros,Moratilla de Los Meleros,Moratilla Meleros,Moratilla de Los Meleros
+2013-01,2026-12-23,update,unit,,19197,0001701,Navas de Jadraque (Las),Navas de Jadraque (Las),Navas de Jadraque,Navas de Jadraque
+2013-01,2026-12-23,update,unit,,19201,0001701,Buenafuente Sistal,Buenafuente Sistal,Buenafuente Sistal (La),Buenafuente Sistal (La)
+2013-01,2026-12-23,update,unit,,19202,0001701,Olmeda de Jadraque (La),Olmeda de Jadraque (La),Olmeda Jadraque (La),Olmeda de Jadraque (La)
+2013-01,2026-12-23,update,unit,,19203,0001701,Nava de Jadraque (La),Nava de Jadraque (La),Nava Jadraque (La),Nava de Jadraque (La)
+2013-01,2026-12-23,update,unit,,19208,0001701,Palmaces de Jadraque,Palmaces de Jadraque,Palmaces Jadraque,Palmaces de Jadraque
+2013-01,2026-12-23,update,unit,,19210,0001701,Paredes de Sigüenza,Paredes de Sigüenza,Paredes Siguenza,Paredes de Siguenza
+2013-01,2026-12-23,update,unit,,19216,0001701,Peralejos de Las Truchas,Peralejos de Las Truchas,Peralejos Truchas,Peralejos de Las Truchas
+2013-01,2026-12-23,update,unit,,19218,0001701,Pinilla de Jadraque,Pinilla de Jadraque,Pinilla Jadraque,Pinilla de Jadraque
+2013-01,2026-12-23,update,unit,,19222,0001701,Pobo de Dueñas (El),Pobo de Dueñas (El),Pobo Dueñas (El),Pobo de Dueñas (El)
+2013-01,2026-12-23,update,unit,,19223,0001701,Poveda de la Sierra,Poveda de la Sierra,Poveda la Sierra,Poveda de la Sierra
+2013-01,2026-12-23,update,unit,,19231,0001701,Rebollosa de Jadraque,Rebollosa de Jadraque,Rebollosa Jadraque,Rebollosa de Jadraque
+2013-01,2026-12-23,update,unit,,19234,0001701,Pantano de El Vado,Pantano de El Vado,Pantano El Vado,Pantano de El Vado
+2013-01,2026-12-23,update,unit,,19241,0001701,Romanillos de Atienza,Romanillos de Atienza,Romanillos Atienza,Romanillos de Atienza
+2013-01,2026-12-23,update,unit,,19243,0002201,Rueda de la Sierra,Rueda de la Sierra,Rueda la Sierra,Rueda de la Sierra
+2013-01,2026-12-23,update,unit,,19244,0001701,Canales del Ducado,Canales del Ducado,Canales Ducado,Canales del Ducado
+2013-01,2026-12-23,update,unit,,19249,0001701,San Andres del Rey,San Andres del Rey,S Andres del Rey,San Andres del Rey
+2013-01,2026-12-23,update,unit,,19257,0026501,Torrevaldealmendras,Torrevaldealmendras,Torre Valdealmendras,Torre de Valdealmendras
+2013-01,2026-12-23,update,unit,,19268,0002201,Salinas de Armalla (Las),Salinas de Armalla (Las),Las Salinas de Armalla,Las Salinas de Armalla
+2013-01,2026-12-23,update,unit,,19277,0002201,Torrecuadrada de Molina,Torrecuadrada de Molina,Torrecuadrada Molina,Torrecuadrada de Molina
+2013-01,2026-12-23,update,unit,,19281,0001701,Torremocha de Jadraque,Torremocha de Jadraque,Torremocha Jadraque,Torremocha de Jadraque
+2013-01,2026-12-23,update,unit,,19282,0001701,Fuensaviñan (La),Fuensaviñan,Fuensaviñan (La),Fuensaviñan (La)
+2013-01,2026-12-23,update,unit,,19282,0005601,Torrecuadrada Valles,Torrecuadrada Valles,Torrecuadrada Valles,Torrecuadrada Los Valles
+2013-01,2026-12-23,update,unit,,19282,0007501,Torresaviñan (La),Torresaviñan,Torresaviñan (La),Torresaviñan (La)
+2013-01,2026-12-23,update,unit,,19283,0001701,Torremocha del Pinar,Torremocha del Pinar,Torremocha Pinar,Torremocha del Pinar
+2013-01,2026-12-23,update,unit,,19291,0007501,Santa Maria de Ovila,Santa Maria de Ovila,Sta M de Ovila,Santa Maria de Ovila
+2013-01,2026-12-23,update,unit,,19304,0002201,Valdenuño Fernandez,Valdenuño Fernandez,Valdenuño-Fernandez,Valdenuño-Fernandez
+2013-01,2026-12-23,update,unit,,19304,0002299,*Diseminado*,Valdenuño Fernandez,*Diseminado*,Valdenuño-Fernandez
+2013-01,2026-12-23,update,unit,,19308,0001701,Valfermoso de Tajuña,Valfermoso de Tajuña,Valfermoso Tajuña,Valfermoso de Tajuña
+2013-01,2026-12-23,update,unit,,19310,0001701,Valtablado del Rio,Valtablado del Rio,Valtablado Rio,Valtablado del Rio
+2013-01,2026-12-23,update,unit,,19311,0001701,Valverde de Los Arroyos,Valverde de Los Arroyos,Valverde Arroyos,Valverde de Los Arroyos
+2013-01,2026-12-23,update,unit,,19317,0001701,Villanueva de Alcoron,Villanueva de Alcoron,Villanueva Alcoron,Villanueva de Alcoron
+2013-01,2026-12-23,update,unit,,19322,0001701,Villaseca de Henares,Villaseca de Henares,Villaseca Henares,Villaseca de Henares
+2013-01,2026-12-23,update,unit,,19326,0001701,Sanatorio de Alcohete,Sanatorio de Alcohete,Sanatorio Alcohete,Sanatorio de Alcohete
+2013-01,2026-12-23,update,unit,,20065,0001701,Soraluze/Placencia Armas,Soraluze/Placencia de Las,Soraluze-Placencia de Las,Soraluze/Placencia de Las
+2013-01,2026-12-23,update,unit,,20069,0005601,Donostia/San Sebastián,Donostia/San Sebastián,Donostia-San Sebastian,Donostia-San Sebastian
+2013-01,2026-12-23,update,unit,,20069,0005699,*Diseminado*,Donostia/San Sebastián,*Diseminado*,Donostia-San Sebastian
+2013-01,2026-12-23,update,unit,,21027,0001701,Cumbres de Enmedio,Cumbres de Enmedio,Cumbres de En Medio,Cumbres de Enmedio
+2013-01,2026-12-23,update,unit,,21042,0003801,Isla Cristina,Isla Cristina,Isla-Cristina,Isla-Cristina
+2013-01,2026-12-23,update,unit,,21042,0003899,*Diseminado*,Isla Cristina,*Diseminado*,Isla-Cristina
+2013-01,2026-12-23,update,unit,,21059,0002201,Puerto Moral,Puerto Moral,Puerto-Moral,Puerto-Moral
+2013-01,2026-12-23,update,unit,,21059,0002299,*Diseminado*,Puerto Moral,*Diseminado*,Puerto-Moral
+2013-01,2026-12-23,update,unit,,22002,0004301,Ligüerre de Cinca,Ligüerre de Cinca,Liguerre de Cinca,Liguerre de Cinca
+2013-01,2026-12-23,update,unit,,22002,0004399,*Diseminado*,Ligüerre de Cinca,*Diseminado*,Liguerre de Cinca
+2013-01,2026-12-23,update,unit,,22004,0001701,Agüero,Agüero,Aguero,Aguero
+2013-01,2026-12-23,update,unit,,22027,0001701,Angües,Angües,Angues,Angues
+2013-01,2026-12-23,update,unit,,22027,0001799,*Diseminado*,Angües,*Diseminado*,Angues
+2013-01,2026-12-23,update,unit,,22032,0001701,Aragües del Puerto,Aragües del Puerto,Aragues del Puerto,Aragues del Puerto
+2013-01,2026-12-23,update,unit,,22032,0001799,*Diseminado*,Aragües del Puerto,*Diseminado*,Aragues del Puerto
+2013-01,2026-12-23,update,unit,,22109,0009401,Ligüerre de Ara,Ligüerre de Ara,Liguerre de Ara,Liguerre de Ara
+2013-01,2026-12-23,update,unit,,22117,0021301,Ventas de Santa Lucia,Ventas de Santa Lucia,Ventas de Sta Lucia (Las),Ventas de Sta Lucia (Las)
+2013-01,2026-12-23,update,unit,,22117,0021399,*Diseminado*,Ventas de Santa Lucia,*Diseminado*,Ventas de Sta Lucia (Las)
+2013-01,2026-12-23,update,unit,,23009,0009499,*Diseminado*,Llanos San Buenaventura,*Diseminado*,Llanos de S Buenaventura
+2013-01,2026-12-23,update,unit,,23055,0006999,*Diseminado*,Magdalena Castro-Tercios,*Diseminado*,Magdalena Castro-Los Terc
+2013-01,2026-12-23,update,unit,,24006,0002299,*Diseminado*,Benazolve,Diseminado,Benazolve
+2013-01,2026-12-23,update,unit,,24026,0003801,Barrio de Buenos Aires,Barrio de Buenos Aires,Barrio de Buenos Aires(Nu,Barrio de Buenos Aires
+2013-01,2026-12-23,update,unit,,24040,0006901,Santiago de Las Villas,Santiago de Las Villas,Santiago de Las Villas(Nu,Santiago de Las Villas
+2013-01,2026-12-23,update,unit,,24046,0001701,Calzada de la Valderia,Calzada de la Valderia,Calzada de la Valderia(Nu,Calzada de la Valderia
+2013-01,2026-12-23,update,unit,,24058,0003801,Rebollar de Los Oteros,Rebollar de Los Oteros,Rebollar de Los Oteros(Nu,Rebollar de Los Oteros
+2013-01,2026-12-23,update,unit,,24062,0001701,Cubillas de Los Oteros,Cubillas de Los Oteros,Cubillas de Los Oteros(Nu,Cubillas de Los Oteros
+2013-01,2026-12-23,update,unit,,24068,0001701,Acisa de Las Arrimadas,Acisa de Las Arrimadas,Acisa de Las Arrimadas(Nu,Acisa de Las Arrimadas
+2013-01,2026-12-23,update,unit,,24068,0008101,Palacio de Valdellormar,Palacio de Valdellorma,Palacio de Valdellorma(Nu,Palacio de Valdellorma
+2013-01,2026-12-23,update,unit,,24079,0008101,Nava de Los Caballeros,Nava de Los Caballeros,Nava de Los Caballeros(Nu,Nava de Los Caballeros
+2013-01,2026-12-23,update,unit,,24079,0010801,San Bartolome de Rueda,San Bartolome de Rueda,San Bartolomo de Rueda(Nu,San Bartolome de Rueda
+2013-01,2026-12-23,update,unit,,24079,0011501,San Miguel de Escalada,San Miguel de Escalada,San Miguel de Escalada(Nu,San Miguel de Escalada
+2013-01,2026-12-23,update,unit,,24079,0012001,Santa Olaja de Eslonza,Santa Olaja de Eslonza,Santa Olaja de Eslonza(Nu,Santa Olaja de Eslonza
+2013-01,2026-12-23,update,unit,,24081,0001701,Gusendos de Los Oteros,Gusendos de Los Oteros,Gusendos de Los Oteros(Nu,Gusendos de Los Oteros
+2013-01,2026-12-23,update,unit,,24086,0002201,San Miguel de Montañan,San Miguel de Montañan,San Miguel de Montañan(Nu,San Miguel de Montañan
+2013-01,2026-12-23,update,unit,,24090,0008101,Pobladura de la Sierra,Pobladura de la Sierra,Pobladura de la Sierra(Nu,Pobladura de la Sierra
+2013-01,2026-12-23,update,unit,,24097,0001701,Fontanil de Los Oteros,Fontanil de Los Oteros,Fontanil de Los Oteros(Nu,Fontanil de Los Oteros
+2013-01,2026-12-23,update,unit,,24104,0005601,Santiago del Molinillo,Santiago del Molinillo,Santiago del Molinillo(Nu,Santiago del Molinillo
+2013-01,2026-12-23,update,unit,,24107,0006901,Valdesaz de Los Oteros,Valdesaz de Los Oteros,Valdesaz de Los Oteros(Nu,Valdesaz de Los Oteros
+2013-01,2026-12-23,update,unit,,24117,0003801,Saludes de Castroponce,Saludes de Castroponce,Saludes de Castroponce(Nu,Saludes de Castroponce
+2013-01,2026-12-23,update,unit,,24118,0002201,Llama de la Guzpeña,Llama de la Guzpeña,Llama la Guzpeña,Llama de la Guzpeña
+2013-01,2026-12-23,update,unit,,24122,0003801,Robledo de Sobrecastro,Robledo de Sobrecastro,Robledo de Sobrecastro(Nu,Robledo de Sobrecastro
+2013-01,2026-12-23,update,unit,,24125,0004301,Quintanilla de Florez,Quintanilla de Florez,Quintanilla Florez,Quintanilla de Florez
+2013-01,2026-12-23,update,unit,,24132,0028701,Santibañez de la Lomba,Santibañez de la Lomba,Santibañez de la Lomba(Nu,Santibañez de la Lomba
+2013-01,2026-12-23,update,unit,,24139,0007501,San Martin de la Cueza,San Martin de la Cueza,San Martin de la Cueza(Nu,San Martin de la Cueza
+2013-01,2026-12-23,update,unit,,24144,0007501,Villagarcia de la Vega,Villagarcia de la Vega,Villagarcia de la Vega(Nu,Villagarcia de la Vega
+2013-01,2026-12-23,update,unit,,24146,0001701,San Esteban de Nogales,San Esteban de Nogales,San Esteban de Nogales(Nu,San Esteban de Nogales
+2013-01,2026-12-23,update,unit,,24152,0010801,San Martin del Agostedo,San Martin del Agostedo,San Martin de Agustedo(Nu,San Martin de Agostedo
+2013-01,2026-12-23,update,unit,,24152,0012001,Santa Marina de Somoza,Santa Marina de Somoza,Santa Marina de Somoza(Nu,Santa Marina de Somoza
+2013-01,2026-12-23,update,unit,,24156,0003801,Sta M del Monte de Cea,Sta M del Monte de Cea,Santa Maria del Monte de,Santa Maria del Monte de
+2013-01,2026-12-23,update,unit,,24156,0003899,Diseminado,Sta M del Monte de Cea,Diseminado,Santa Maria del Monte de
+2013-01,2026-12-23,update,unit,,24157,0001701,Santa Maria del Paramo,Santa Maria del Paramo,Santa Maria del Paramo(Nu,Santa Maria del Paramo
+2013-01,2026-12-23,update,unit,,24158,0009401,Villarrodrigo de Ordas,Villarrodrigo de Ordas,Villarrodrigo de Ordas(Nu,Villarrodrigo de Ordas
+2013-01,2026-12-23,update,unit,,24162,0006901,Villanueva del Carnero,Villanueva del Carnero,Villanueva del Carnero(Nu,Villanueva del Carnero
+2013-01,2026-12-23,update,unit,,24163,0003801,Pobladura del Bernesga,Pobladura del Bernesga,Pobladura del Bernesga(Nu,Pobladura del Bernesga
+2013-01,2026-12-23,update,unit,,24180,0009401,Villaverde la Chiquita,Villaverde la Chiquita,Villaverde la Chiquita(Nu,Villaverde la Chiquita
+2013-01,2026-12-23,update,unit,,24205,0003801,Villadangos del Paramo,Villadangos del Paramo,Villadangos del Paramo(Nu,Villadangos del Paramo
+2013-01,2026-12-23,update,unit,,24209,0017301,Villafranca del Bierzo,Villafranca del Bierzo,Villafranca del Bierzo(Nu,Villafranca del Bierzo
+2013-01,2026-12-23,update,unit,,24217,0001701,Grajalejo de Las Matas,Grajalejo de Las Matas,Grajalejo de Las Matas(Nu,Grajalejo de Las Matas
+2013-01,2026-12-23,update,unit,,24219,0006901,Villaobispo de Otero,Villaobispo de Otero,Villaobispo de Otero,Villaobispo de Otero (Cap
+2013-01,2026-12-23,update,unit,,24229,0006901,Velilla de Valderaduey,Velilla de Valderaduey,Velilla de Valderaduey(Nu,Velilla de Valderaduey
+2013-01,2026-12-23,update,unit,,25001,0001701,Abella de la Conca,Abella de la Conca,Abella de la Conca(Nuc),Abella de la Conca
+2013-01,2026-12-23,update,unit,,25019,0004301,Saira (La),Saira (La),La Saira,La Saira
+2013-01,2026-12-23,update,unit,,25019,0004399,*Diseminado*,Saira (La),*Diseminado*,La Saira
+2013-01,2026-12-23,update,unit,,25023,0001707,Angels (Els),Alpicat,Els Angels,Alpicat
+2013-01,2026-12-23,update,unit,,25030,0004301,Castellnou de Carcolze,Castellnou de Carcolze,Castellnou Carcolze(Nuc),Castellnou de Carcolze
+2013-01,2026-12-23,update,unit,,25038,0003899,*Diseminado*,Casetes D'Urtxesa (Les),*Diseminado*,Les Casetes D'Utxesa
+2013-01,2026-12-23,update,unit,,25043,0008101,Taüll,Taüll,Taull,Taull
+2013-01,2026-12-23,update,unit,,25047,0001701,Bellcaire D'Urgell,Bellcaire D'Urgell,Bellcaire D'Urgell(Nuc),Bellcaire D'Urgell
+2013-01,2026-12-23,update,unit,,25052,0001701,Arcs (Els),Arcs (Els),Els Arcs,Els Arcs
+2013-01,2026-12-23,update,unit,,25061,0003801,Vilar de Cabo (El),Vilar de Cabo (El),Vilar Cabo (El),Vilar de Cabo (El)
+2013-01,2026-12-23,update,unit,,25062,0004301,Figuerola de Meia,Figuerola de Meia,Figuerola de Meia (Nuc),Figuerola de Meia
+2013-01,2026-12-23,update,unit,,25063,0005601,Moron I Mola I Navias,Moron I Mola,Moron I Mola I Navias (N),Moron I Mola
+2013-01,2026-12-23,update,unit,,25063,0009401,Sant Joan de Toran,Sant Joan de Toran,Sant Joan de Toran (N),Sant Joan de Toran
+2013-01,2026-12-23,update,unit,,25072,0002201,Castellnou D'Oluges,Castellnou D'Oluges,Castellnou D'Oluges(Nuc),Castellnou D'Oluges
+2013-01,2026-12-23,update,unit,,25079,0002201,Torre de Fluvia (La),Torre de Fluvia (La),Torre Fluvia (La),Torre de Fluvia (La)
+2013-01,2026-12-23,update,unit,,25098,0009401,Sant Marti de Barcedana,Sant Marti de Barcedana,Sant Marti Barcedana(Nuc),Sant Marti de Barcedana
+2013-01,2026-12-23,update,unit,,25098,0010801,Sant Miquel de la Vall,Sant Miquel de la Vall,Sant Miquel la Vall(Nuc),Sant Miquel de la Vall
+2013-01,2026-12-23,update,unit,,25098,0011501,Sant Salvador de Tolo,Sant Salvador de Tolo,Sant Salvador Tolo(Nuc),Sant Salvador de Tolo
+2013-01,2026-12-23,update,unit,,25104,0001701,Granyena de Segarra,Granyena de Segarra,Granyena de Segarra(Nuc),Granyena de Segarra
+2013-01,2026-12-23,update,unit,,25115,0002201,Benavent de la Conca,Benavent de la Conca,Benavent de la Conca(Nuc),Benavent de la Conca
+2013-01,2026-12-23,update,unit,,25115,0011501,Sant Roma D'Abella,Sant Roma D'Abella,Sant Roma D'Abella(Nuc),Sant Roma D'Abella
+2013-01,2026-12-23,update,unit,,25132,0003801,Talteüll,Talteüll,Talteull,Talteull
+2013-01,2026-12-23,update,unit,,25143,0001701,Mas de Bondia (El),Mas de Bondia (El),Mas Bondia (El),Mas de Bondia (El)
+2013-01,2026-12-23,update,unit,,25152,0001701,Montfalco Murallat,Montfalco Murallat,Montfalco Murallat(Nuc),Montfalco Murallat
+2013-01,2026-12-23,update,unit,,25157,0003801,Montfalco D'Agramunt,Montfalco D'Agramunt,Montfalco D'Agramunt(Nuc),Montfalco D'Agramunt
+2013-01,2026-12-23,update,unit,,25171,0003801,Sant Joan de Vinyafrescal,Sant Joan de Vinyafrescal,S.Joan Vinyafrescal(Nuc),Sant Joan de Vinyafrescal
+2013-01,2026-12-23,update,unit,,25173,0009499,*Diseminado*,Igüerri,*Diseminado*,Iguerri
+2013-01,2026-12-23,update,unit,,25173,0016701,Pont de Suert (El),Pont de Suert (El),Pont Suert (El),Pont de Suert (El)
+2013-01,2026-12-23,update,unit,,25182,0001701,Puigverd de Lleida,Puigverd de Lleida,Puigverd de Lleida(Nuc),Puigverd de Lleida
+2013-01,2026-12-23,update,unit,,25191,0001701,Sanaüja,Sanaüja,Sanauja,Sanauja
+2013-01,2026-12-23,update,unit,,25191,0001799,*Diseminado*,Sanaüja,*Diseminado*,Sanauja
+2013-01,2026-12-23,update,unit,,25193,0001701,Sant Llorenç de Morunys,Sant Llorenç de Morunys,Sant Llorenç Morunys(Nuc),Sant Llorenç de Morunys
+2013-01,2026-12-23,update,unit,,25197,0002201,Sant Guim de la Plana,Sant Guim de la Plana,Sant Guim Plana,Sant Guim de la Plana
+2013-01,2026-12-23,update,unit,,25215,0002201,Academia General Basica D,Academia General Basica D,Academia Gral. Basica Sub,Academia Gral. Basica Sub
+2013-01,2026-12-23,update,unit,,25217,0006901,Sta M de Montmagastrell,Sta M de Montmagastrell,Sta Maria Montmagastrell,Sta M de Montmagastrell
+2013-01,2026-12-23,update,unit,,25227,0014101,Paüls de Flamicell,Paüls de Flamicell,Pauls de Flamicell,Pauls de Flamicell
+2013-01,2026-12-23,update,unit,,25227,0014199,*Diseminado*,Paüls de Flamicell,*Diseminado*,Pauls de Flamicell
+2013-01,2026-12-23,update,unit,,25234,0025201,Torre de Tamurcia (La),Torre de Tamurcia (La),Torre Tamurcia (La)(Nuc),Torre de Tamurcia (La)
+2013-01,2026-12-23,update,unit,,25239,0007501,Baixos de Calbinya,Baixos de Calbinya,Baixos Calbinya,Baixos de Calbinya
+2013-01,2026-12-23,update,unit,,25239,0011501,Farga de Moles (La),Farga de Moles (La),Farga Moles (La),Farga de Moles (La)
+2013-01,2026-12-23,update,unit,,25240,0002201,Hostal Nou I la Codosa,Hostal Nou I la Codosa,L'Hostal Nou I la Codosa,L'Hostal Nou I la Codosa
+2013-01,2026-12-23,update,unit,,25240,0002299,*Diseminado*,Hostal Nou I la Codosa,*Diseminado*,L'Hostal Nou I la Codosa
+2013-01,2026-12-23,update,unit,,25249,0005601,Vilanova de L'Aguda,Vilanova de L'Aguda,Vilanova de L'Aguda(Nuc),Vilanova de L'Aguda
+2013-01,2026-12-23,update,unit,,25251,0002201,Urbanitzacio Seca de Mele,Secà del Melé,Urbanització Secà de Melé,Secà del Melé
+2013-01,2026-12-23,update,unit,,25907,0012001,Sant Marti de la Morana,Sant Marti de la Morana,Sant Marti de Morana(Nuc),Sant Marti de la Morana
+2013-01,2026-12-23,update,unit,,26056,0001701,Cuzcurrita de Rio Tiron,Cuzcurrita de Rio Tiron,Cuzcurrita-Rio Tiron,Cuzcurrita-Rio Tiron
+2013-01,2026-12-23,update,unit,,26056,0001799,*Diseminado*,Cuzcurrita de Rio Tiron,*Diseminado*,Cuzcurrita-Rio Tiron
+2013-01,2026-12-23,update,unit,,27003,0101699,*Diseminado*,Agüela,*Diseminado*,Aguela
+2013-01,2026-12-23,update,unit,,27003,0103701,San Mamede de Agüela,San Mamede de Agüela,San Mamede de Aguela,San Mamede de Aguela
+2013-01,2026-12-23,update,unit,,27025,0512599,*Diseminado*,Regosangüento,*Diseminado*,Regosanguento
+2013-01,2026-12-23,update,unit,,27041,0404999,*Diseminado*,Güiande,*Diseminado*,Guiande
+2013-01,2026-12-23,update,unit,,27041,1801601,Següin,Següin,Seguin,Seguin
+2013-01,2026-12-23,update,unit,,27041,1801699,*Diseminado*,Següin,*Diseminado*,Seguin
+2013-01,2026-12-23,update,unit,,27042,1803799,*Diseminado*,Güian,*Diseminado*,Guian
+2013-01,2026-12-23,update,unit,,27063,0606399,*Diseminado*,Güin,*Diseminado*,Guin
+2013-01,2026-12-23,update,unit,,28008,0003803,Rodriguez (Los),Dehesa de Hernan Vicente,Los Rodriguez,Dehesa de Hernan Vicente
+2013-01,2026-12-23,update,unit,,29012,0007503,Puente (El),Barriada Estacion,Puente El,Barriada Estacion
+2013-01,2026-12-23,update,unit,,29012,0009402,Llanos (Los),Mellizas-Los Llanos (Las),Llanos Los,Mellizas-Los Llanos (Las)
+2013-01,2026-12-23,update,unit,,29012,0009403,Mellizas Estacion (Las),Mellizas-Los Llanos (Las),Mellizas Estacion Las,Mellizas-Los Llanos (Las)
+2013-01,2026-12-23,update,unit,,29023,0001704,Zagaleta (La),Artola,La Zagaleta,Artola
+2013-01,2026-12-23,update,unit,,29023,0003802,Alquería-El Paraíso (La),Cortes,La Alquería-El Paraíso,Cortes
+2013-01,2026-12-23,update,unit,,30002,0007599,*Diseminado*,Rbla Benito O Cuesta Egea,*Diseminado*,Rambla Benito O Cuesta Eg
+2013-01,2026-12-23,update,unit,,30003,0406501,Rincon de la Casa Grande,Rincon de la Casa Grande,Rincon Casa Grande,Rincon de la Casa Grande
+2013-01,2026-12-23,update,unit,,30016,0208902,Urb Estrella de Mar,Urrutias (Los),Urbanizacion Estrella Mar,Urrutias (Los)
+2013-01,2026-12-23,update,unit,,30016,0503301,Estrecho de San Gines (El,Estrecho de San Gines (El,Estrecho S Gines (El),Estrecho S Gines (El)
+2013-01,2026-12-23,update,unit,,30016,0503399,*Diseminado*,Estrecho de San Gines (El,*Diseminado*,Estrecho S Gines (El)
+2013-01,2026-12-23,update,unit,,30016,1103401,Cuesta Blanca de Abajo,Cuesta Blanca de Abajo,Cuesta Blanca Abajo,Cuesta Blanca de Abajo
+2013-01,2026-12-23,update,unit,,30016,1504501,Cuesta Blanca de Arriba,Cuesta Blanca de Arriba,Cuesta Blanca Arriba,Cuesta Blanca de Arriba
+2013-01,2026-12-23,update,unit,,30016,1804201,Ermita Santa Barbara,Ermita Santa Barbara,Ermita Sta Barbara,Ermita Santa Barbara
+2013-01,2026-12-23,update,unit,,30016,1807401,Puertos de Santa Barbara,Puertos de Santa Barbara,Puertos de Santa Barbara,Puertos Sta Barbara (Los)
+2013-01,2026-12-23,update,unit,,30016,1807499,*Diseminado*,Puertos de Santa Barbara,*Diseminado*,Puertos Sta Barbara (Los)
+2013-01,2026-12-23,update,unit,,30016,1901502,Urb Campo de Golf,Atamaria,Urbanizacion Campo Golf,Atamaria
+2013-01,2026-12-23,update,unit,,30016,1908901,Manga del Mar Menor (La),Manga del Mar Menor (La),Manga Mar Menor (La),Manga del Mar Menor (La)
+2013-01,2026-12-23,update,unit,,30016,2001902,Barrio de la Concepcion,Barrio de la Concepcion,Barrio Concepcion,Barrio de la Concepcion
+2013-01,2026-12-23,update,unit,,30017,0003801,Campillo de Los Jimenez,Campillo de Los Jimenez,Campillo Jimenez,Campillo de Los Jimenez
+2013-01,2026-12-23,update,unit,,30021,1002901,Campillo de Arriba,Campillo de Arriba,Campillo Arriba,Campillo de Arriba
+2013-01,2026-12-23,update,unit,,30029,0012001,Puebla de Mula (La),Puebla de Mula (La),Puebla Mula (La),Puebla de Mula (La)
+2013-01,2026-12-23,update,unit,,30030,0001709,Ntra Sra de la Fuensanta,Murcia,Nuestra Sñra la Fuensanta,Murcia
+2013-01,2026-12-23,update,unit,,30030,0009401,Martinez del Puerto (Los),Martinez del Puerto (Los),Martinez Puerto (Los),Martinez del Puerto (Los)
+2013-01,2026-12-23,update,unit,,30030,0012003,Rincon de Beniscornia,Rincon de Beniscornia,Rincon Beniscornia,Rincon de Beniscornia
+2013-01,2026-12-23,update,unit,,30030,0019203,San Jose de la Vega,San Jose de la Vega,S Jose de la Vega,San Jose de la Vega
+2013-01,2026-12-23,update,unit,,30030,0102102,Carril de Los Penchos,Carril de Los Penchos,Carril Penchos,Carril de Los Penchos
+2013-01,2026-12-23,update,unit,,30030,0201501,Alberca de Las Torres,Alberca de Las Torres,Alberca Torres,Alberca de Las Torres
+2013-01,2026-12-23,update,unit,,30030,1201201,Cabezo de la Plata,Cabezo de la Plata,Cabezo la Plata,Cabezo de la Plata
+2013-01,2026-12-23,update,unit,,30030,2303701,Guadalupe de Maciascoque,Guadalupe de Maciascoque,Guadalupe Maciascoque,Guadalupe de Maciascoque
+2013-01,2026-12-23,update,unit,,30030,2801101,Huerta de Llano de Brujas,Huerta de Llano de Brujas,Huerta Llano Brujas,Huerta de Llano de Brujas
+2013-01,2026-12-23,update,unit,,30030,3602401,Conjunto Residencial,Casas Cementerio Ntro P.J,Conjunto Residencial,Casas Cementerio Nuestro
+2013-01,2026-12-23,update,unit,,30030,3602402,Mirador de Agridulce,Casas Cementerio Ntro P.J,Mirador de Agridulce,Casas Cementerio Nuestro
+2013-01,2026-12-23,update,unit,,30030,3602403,Rectores (Los),Casas Cementerio Ntro P.J,Rectores (Los),Casas Cementerio Nuestro
+2013-01,2026-12-23,update,unit,,30030,3602499,*Diseminado*,Casas Cementerio Ntro P.J,*Diseminado*,Casas Cementerio Nuestro
+2013-01,2026-12-23,update,unit,,30030,4208201,Barrio del Progreso,Barrio del Progreso,Barrio Progreso,Barrio del Progreso
+2013-01,2026-12-23,update,unit,,30030,4601401,Casas del Camino Churra,Casas del Camino Churra,Casas Camino Churra,Casas del Camino Churra
+2013-01,2026-12-23,update,unit,,30030,4602901,Casas del Carril Iglesia,Casas del Carril Iglesia,Casas Carril Iglesia,Casas del Carril Iglesia
+2013-01,2026-12-23,update,unit,,30036,0025201,San Pedro del Pinatar,San Pedro del Pinatar,S Pedro Pinatar,San Pedro del Pinatar
+2013-01,2026-12-23,update,unit,,30042,0007501,Villanueva del Rio Segura,Villanueva del Rio Segura,Villanueva Rio Segura,Villanueva del Rio Segura
+2013-01,2026-12-23,update,unit,,31007,0001701,Adiós,Adiós,Adios,Adios
+2013-01,2026-12-23,update,unit,,31007,0002299,*Diseminado*,Larráin,*Diseminado*,Larrain
+2013-01,2026-12-23,update,unit,,31013,0003801,Baríndano,Baríndano,Barindano,Barindano
+2013-01,2026-12-23,update,unit,,31013,0006901,San Martín de Améscoa,San Martín de Améscoa,San Martin de Amescoa,San Martin de Amescoa
+2013-01,2026-12-23,update,unit,,31013,0006999,*Diseminado*,San Martín de Améscoa,*Diseminado*,San Martin de Amescoa
+2013-01,2026-12-23,update,unit,,31016,0002201,Ansoáin/Antsoain,Ansoáin/Antsoain,Ansoain,Ansoain
+2013-01,2026-12-23,update,unit,,31016,0002202,Casco Antiguo,Ansoáin/Antsoain,Casco Antiguo,Ansoain
+2013-01,2026-12-23,update,unit,,31028,0012099,*Diseminado*,Miniáin de Arce/Muniain-A,*Diseminado*,Muniain de Arce/Muniain-A
+2013-01,2026-12-23,update,unit,,31028,0015499,*Diseminado*,Saragüeta,*Diseminado*,Saragueta
+2013-01,2026-12-23,update,unit,,31028,0017399,*Diseminado*,Urdíroz/Urdirotz,*Diseminado*,Urdiroz/Urdirotz
+2013-01,2026-12-23,update,unit,,31028,0018999,*Diseminado*,Úriz/Uritz,*Diseminado*,Uriz/Uritz
+2013-01,2026-12-23,update,unit,,31045,0001701,Barásoain,Barásoain,Barasoain,Barasoain
+2013-01,2026-12-23,update,unit,,31069,0001701,Cáseda,Cáseda,Caseda,Caseda
+2013-01,2026-12-23,update,unit,,31069,0001799,*Diseminado*,Cáseda,*Diseminado*,Caseda
+2013-01,2026-12-23,update,unit,,31070,0001701,Castejón,Castejón,Castejon,Castejon
+2013-01,2026-12-23,update,unit,,31074,0001701,Cirauqui/Zirauki,Cirauqui/Zirauki,Cirauqui,Cirauqui
+2013-01,2026-12-23,update,unit,,31074,0001799,*Diseminado*,Cirauqui/Zirauki,*Diseminado*,Cirauqui
+2013-01,2026-12-23,update,unit,,31086,0004301,Badostáin,Badostáin,Badostain,Badostain
+2013-01,2026-12-23,update,unit,,31086,0004399,*Diseminado*,Badostáin,*Diseminado*,Badostain
+2013-01,2026-12-23,update,unit,,31086,0005601,Echálaz,Echálaz,Echalaz,Echalaz
+2013-01,2026-12-23,update,unit,,31086,0006901,Egüés,Egüés,Egues,Egues
+2013-01,2026-12-23,update,unit,,31086,0006999,*Diseminado*,Egüés,*Diseminado*,Egues
+2013-01,2026-12-23,update,unit,,31086,0009401,Elía,Elía,Elia,Elia
+2013-01,2026-12-23,update,unit,,31086,0017301,Ustárroz,Ustárroz,Ustarroz,Ustarroz
+2013-01,2026-12-23,update,unit,,31089,0001701,Enériz/Eneritz,Enériz/Eneritz,Eneriz,Eneriz
+2013-01,2026-12-23,update,unit,,31089,0001799,*Diseminado*,Enériz/Eneritz,*Diseminado*,Eneriz
+2013-01,2026-12-23,update,unit,,31109,0002299,*Diseminado*,Barbatáin,*Diseminado*,Barbatain
+2013-01,2026-12-23,update,unit,,31109,0005601,Esquíroz,Esquíroz,Esquiroz,Esquiroz
+2013-01,2026-12-23,update,unit,,31109,0005699,*Diseminado*,Esquíroz,*Diseminado*,Esquiroz
+2013-01,2026-12-23,update,unit,,31110,0001701,Gallipienzo/Galipentzu,Gallipienzo/Galipentzu,Gallipienzo,Gallipienzo
+2013-01,2026-12-23,update,unit,,31110,0001799,*Diseminado*,Gallipienzo/Galipentzu,*Diseminado*,Gallipienzo
+2013-01,2026-12-23,update,unit,,31120,0003801,Esténoz,Esténoz,Estenoz,Estenoz
+2013-01,2026-12-23,update,unit,,31120,0003899,*Diseminado*,Esténoz,*Diseminado*,Estenoz
+2013-01,2026-12-23,update,unit,,31120,0004301,Garísoain,Garísoain,Garisoain,Garisoain
+2013-01,2026-12-23,update,unit,,31120,0004399,*Diseminado*,Garísoain,*Diseminado*,Garisoain
+2013-01,2026-12-23,update,unit,,31125,0001701,Ázqueta,Ázqueta,Azqueta,Azqueta
+2013-01,2026-12-23,update,unit,,31125,0002201,Igúzquiza,Igúzquiza,Iguzquiza,Iguzquiza
+2013-01,2026-12-23,update,unit,,31131,0013699,*Diseminado*,Ordériz,*Diseminado*,Orderiz
+2013-01,2026-12-23,update,unit,,31136,0001701,Arístregui,Arístregui,Aristregui,Aristregui
+2013-01,2026-12-23,update,unit,,31136,0001799,*Diseminado*,Arístregui,*Diseminado*,Aristregui
+2013-01,2026-12-23,update,unit,,31136,0004399,*Diseminado*,Garciriáin,*Diseminado*,Garciriain
+2013-01,2026-12-23,update,unit,,31136,0005601,Larráyoz,Larráyoz,Larrayoz,Larrayoz
+2013-01,2026-12-23,update,unit,,31136,0006901,Marcaláin,Marcaláin,Marcalain,Marcalain
+2013-01,2026-12-23,update,unit,,31136,0010899,*Diseminado*,Osácar,*Diseminado*,Osacar
+2013-01,2026-12-23,update,unit,,31145,0001701,Lazagurría,Lazagurría,Lazagurria,Lazagurria
+2013-01,2026-12-23,update,unit,,31152,0001701,Lerín,Lerín,Lerin,Lerin
+2013-01,2026-12-23,update,unit,,31152,0001799,*Diseminado*,Lerín,*Diseminado*,Lerin
+2013-01,2026-12-23,update,unit,,31158,0002201,Aós/Aos,Aós/Aos,Aos,Aos
+2013-01,2026-12-23,update,unit,,31158,0002299,*Diseminado*,Aós/Aos,*Diseminado*,Aos
+2013-01,2026-12-23,update,unit,,31158,0005601,Ekay de Lónguida/Ekai-Lon,Ekay de Lónguida/Ekai-Lon,Ekay de Longuida/Ekai-Lon,Ekay de Longuida/Ekai-Lon
+2013-01,2026-12-23,update,unit,,31158,0006999,*Diseminado*,Erdozáin/Erdotzain,*Diseminado*,Erdozain/Erdotzain
+2013-01,2026-12-23,update,unit,,31158,0008199,*Diseminado*,Górriz/Gorritz,*Diseminado*,Gorriz/Gorritz
+2013-01,2026-12-23,update,unit,,31158,0011599,*Diseminado*,Larrángoz/Larrangotz,*Diseminado*,Larrangoz/Larrangotz
+2013-01,2026-12-23,update,unit,,31158,0015401,Murillo de Lónguida/Murel,Murillo de Lónguida/Murel,Murillo de Longuida/Murel,Murillo de Longuida/Murel
+2013-01,2026-12-23,update,unit,,31158,0018901,Orbáiz/Orbaitz,Orbáiz/Orbaitz,Orbaiz/Orbaitz,Orbaiz/Orbaitz
+2013-01,2026-12-23,update,unit,,31158,0021399,*Diseminado*,Villanueva de Lónguida/Hi,*Diseminado*,Villanueva de Longuida/Hi
+2013-01,2026-12-23,update,unit,,31158,0024999,*Diseminado*,Zuasti de Lónguida/Zuasti,*Diseminado*,Zuasti de Longuida/Zuasti
+2013-01,2026-12-23,update,unit,,31180,0001701,Muruzábal,Muruzábal,Muruzabal,Muruzabal
+2013-01,2026-12-23,update,unit,,31180,0001799,*Diseminado*,Muruzábal,*Diseminado*,Muruzabal
+2013-01,2026-12-23,update,unit,,31181,0002201,Navascués/Nabaskoze,Navascués/Nabaskoze,Navascues,Navascues
+2013-01,2026-12-23,update,unit,,31181,0102101,Ustés,Ustés,Ustes,Ustes
+2013-01,2026-12-23,update,unit,,31189,0001701,Olazti/Olazagutía,Olazti/Olazagutía,Olazti/Olazagutia,Olazti/Olazagutia
+2013-01,2026-12-23,update,unit,,31199,0002201,Oroz-Betelu/Orotz-Betelu,Oroz-Betelu/Orotz-Betelu,Oroz-Betelu,Oroz-Betelu
+2013-01,2026-12-23,update,unit,,31202,0003801,Peralta/Azkoien,Peralta/Azkoien,Peralta,Peralta
+2013-01,2026-12-23,update,unit,,31202,0003899,*Diseminado*,Peralta/Azkoien,*Diseminado*,Peralta
+2013-01,2026-12-23,update,unit,,31214,0001701,Salinas de Oro/Jaitz,Salinas de Oro/Jaitz,Salinas de Oro,Salinas de Oro
+2013-01,2026-12-23,update,unit,,31214,0001799,*Diseminado*,Salinas de Oro/Jaitz,*Diseminado*,Salinas de Oro
+2013-01,2026-12-23,update,unit,,31215,0001701,San Adrián,San Adrián,San Adrian,San Adrian
+2013-01,2026-12-23,update,unit,,31215,0001799,*Diseminado*,San Adrián,*Diseminado*,San Adrian
+2013-01,2026-12-23,update,unit,,31216,0003801,Sanguesa,Sanguesa,Sangüesa,Sangüesa
+2013-01,2026-12-23,update,unit,,31216,0003899,*Diseminado*,Sanguesa,*Diseminado*,Sangüesa
+2013-01,2026-12-23,update,unit,,31230,0002299,*Diseminado*,Nuestra Señora de Codés,*Diseminado*,Nuestra Señora de Codes
+2013-01,2026-12-23,update,unit,,31230,0003801,Torralba del Río,Torralba del Río,Torralba del Rio,Torralba del Rio
+2013-01,2026-12-23,update,unit,,31230,0003899,*Diseminado*,Torralba del Río,*Diseminado*,Torralba del Rio
+2013-01,2026-12-23,update,unit,,31231,0001701,Torres del Río,Torres del Río,Torres del Rio,Torres del Rio
+2013-01,2026-12-23,update,unit,,31231,0001799,*Diseminado*,Torres del Río,*Diseminado*,Torres del Rio
+2013-01,2026-12-23,update,unit,,31245,0001701,Urzainqui/Urzainki,Urazinqui/Urzainki,Urzainqui,Urzainqui
+2013-01,2026-12-23,update,unit,,31255,0001701,Villamayor de Monjardín,Villamayor de Monjardín,Villamayor de Monjardin,Villamayor de Monjardin
+2013-01,2026-12-23,update,unit,,31260,0011501,Lácar/Lakar,Lácar/Lakar,Lacar/Lakar,Lacar/Lakar
+2013-01,2026-12-23,update,unit,,31902,0001701,Aizoáin,Aizoáin,Aizoain,Aizoain
+2013-01,2026-12-23,update,unit,,31902,0002201,Añézcar,Añézcar,Añezcar,Añezcar
+2013-01,2026-12-23,update,unit,,31902,0004301,Ballariáin,Ballariáin,Ballariain,Ballariain
+2013-01,2026-12-23,update,unit,,31905,0001701,Casco Viejo,Beriáin,Casco Viejo,Beriain
+2013-01,2026-12-23,update,unit,,31905,0001702,Casco Nuevo,Beriáin,Casco Nuevo,Beriain
+2013-01,2026-12-23,update,unit,,32004,0107401,Mangüeiro,Mangüeiro,Mangueiro,Mangueiro
+2013-01,2026-12-23,update,unit,,32006,0801901,Güin,Güin,Guin,Guin
+2013-01,2026-12-23,update,unit,,32018,0401301,Carballeda de Avia,Carballeda de Avia,Carballeda de Avia,Carballeda de Avia (Capit
+2013-01,2026-12-23,update,unit,,32018,0501201,Faramontaos,Faramontaos,Faramontaos,Faramonatos
+2013-01,2026-12-23,update,unit,,32018,0701001,Santo Estevo,Santo Estevo,San Estevo,San Estevo
+2013-01,2026-12-23,update,unit,,32023,0905799,*Diseminado*,Casgüil,*Diseminado*,Casguil
+2013-01,2026-12-23,update,unit,,32039,0408799,*Diseminado*,Carraxoó,*Diseminado*,Carrax.
+2013-01,2026-12-23,update,unit,,32049,0510301,San Paio Do Carballal,San Paio Do Carballal,San Paio Do Carbal,San Paio Do Carbal
+2013-01,2026-12-23,update,unit,,32051,1201201,Güimil,Güimil,Guimil,Guimil
+2013-01,2026-12-23,update,unit,,32052,0508699,*Diseminado*,Santa Següiña,*Diseminado*,Santa Seguiña
+2013-01,2026-12-23,update,unit,,32058,0105501,Reboredo,Reboredo,Reboredo Nucleo,Reboredo
+2013-01,2026-12-23,update,unit,,32059,1406299,*Diseminado*,Conchouso,*Diseminado*,Conchouso (O)
+2013-01,2026-12-23,update,unit,,32071,0302901,Navallo (O),Navallo (O),Navallo,Navallo
+2013-01,2026-12-23,update,unit,,32071,0708401,San Pedro de Trasverea,San Pedro de Trasverea,Trasverea,Trasverea
+2013-01,2026-12-23,update,unit,,32071,0803001,Trepa (A),Trepa (A),Trepa,Trepa
+2013-01,2026-12-23,update,unit,,33002,1108701,Fistiel.la (La),Fistiel.la (La),Fistiel.la (La),Fiestiel.la (La)
+2013-01,2026-12-23,update,unit,,33005,0401301,Ferreiría (La),Albariza,Ferrería (La),Albariza
+2013-01,2026-12-23,update,unit,,33005,0704699,*Diseminado*,Acicorvu,*Diseminado*,Acicorbu
+2013-01,2026-12-23,update,unit,,33005,0803001,Lleiguarda,Lleiguarda,Lliguarda,Lleiguarda
+2013-01,2026-12-23,update,unit,,33005,1001401,Montoubu,Montoubu,Montoubo,Montoubu
+2013-01,2026-12-23,update,unit,,33006,0213401,Correoria (La),Correoria (La),Correoria (La),Correoira (La)
+2013-01,2026-12-23,update,unit,,33006,0220401,Puentevega,Puentevega,Puentevega,Punetevega
+2013-01,2026-12-23,update,unit,,33011,5003401,Monesteriu,Monesteriu,Monesteiru,Monesteriu
+2013-01,2026-12-23,update,unit,,33020,0604701,Huertas Las/Güertes Les,Huertas Las/Güertes Les,Huertas (Las )/Güertes,Huertas (Las)/Güertes
+2013-01,2026-12-23,update,unit,,33020,0604799,*Diseminado*,Huertas Las/Güertes Les,*Diseminado*,Huertas (Las)/Güertes
+2013-01,2026-12-23,update,unit,,33020,0611901,Tras la Iglesia,Tras la Iglesia,Tras la Iglesia/Treslaile,Tras la Iglesias/Treslail
+2013-01,2026-12-23,update,unit,,33020,0702501,Vegas (Las)/Vegues (Les),Vegas (Las)/Vegues (Les),Vegas(Las)/Vegues(Les),Vegas(Las)/Vegues(Les)
+2013-01,2026-12-23,update,unit,,33026,1220101,Prioutu,Prioutu,Prioutu,Priouto
+2013-01,2026-12-23,update,unit,,33026,1227601,Santu Dolfu,Santu Dolfu,Santu Dolfu,Santuu Dolfu
+2013-01,2026-12-23,update,unit,,33026,2701299,*Diseminado*,Acebéu,*Diseminado*,Acébeu
+2013-01,2026-12-23,update,unit,,33030,0105501,Caizuela (La),Caizuela (La),Callezuela (La),Callezuela (La)
+2013-01,2026-12-23,update,unit,,33030,0105599,*Diseminado*,Caizuela (La),*Diseminado*,Callezuela (La)
+2013-01,2026-12-23,update,unit,,33030,0107499,*Diseminado*,Faéu,*Diseminado*,Faedo
+2013-01,2026-12-23,update,unit,,33030,0113599,*Diseminado*,Xuyana,*Diseminado*,Joyana
+2013-01,2026-12-23,update,unit,,33030,0114001,Llaguna (La),Llaguna (La),Laguna (La),Laguna (La)
+2013-01,2026-12-23,update,unit,,33030,0114099,*Diseminado*,Llaguna (La),*Diseminado*,Laguna (La)
+2013-01,2026-12-23,update,unit,,33030,0115399,*Diseminado*,Llanaváu (La),*Diseminado*,Llanavao
+2013-01,2026-12-23,update,unit,,33030,0117299,*Diseminado*,Lláscara (La),*Diseminado*,Llascara (La)
+2013-01,2026-12-23,update,unit,,33030,0127001,Trexu,Trexu,Trejo,Trejo
+2013-01,2026-12-23,update,unit,,33030,0129999,*Diseminado*,Ventanueva (La),*Diseminado*,Ventanueva
+2013-01,2026-12-23,update,unit,,33030,0304099,*Diseminado*,Llaguna (La),*Diseminado*,Laguna (La)
+2013-01,2026-12-23,update,unit,,33030,0316401,Piñella,Piñella,Piniella,Piniella
+2013-01,2026-12-23,update,unit,,33030,0316499,*Diseminado*,Piñella,*Diseminado*,Piniella
+2013-01,2026-12-23,update,unit,,33030,0317001,Zanzabornín,Zanzabornín,Sanzadornin,Sanzadornin
+2013-01,2026-12-23,update,unit,,33030,0317099,*Diseminado*,Zanzabornín,*Diseminado*,Sanzadornin
+2013-01,2026-12-23,update,unit,,33033,1301101,Brañil.lín (El),Brañil.lín (El),Brañil.lín,Brañil.lín (El)
+2013-01,2026-12-23,update,unit,,33037,1212599,*Diseminado*,Forqueta (La),*Diseminado*,Fprqueta (La)
+2013-01,2026-12-23,update,unit,,33048,0111499,*Diseminado*,San Pedro D'Agüeira,*Diseminado*,San Pedro D Agüeira
+2013-01,2026-12-23,update,unit,,33049,1002901,Covayes (Les),Covayes (Les),Covayes (El),Covayes (Les)
+2013-01,2026-12-23,update,unit,,33049,2202201,Castiellu,Castiellu,Castiellu,Caastiellu
+2013-01,2026-12-23,update,unit,,33049,2202299,*Diseminado*,Castiellu,*Diseminado*,Caastiellu
+2013-01,2026-12-23,update,unit,,33076,2201799,*Diseminado*,Agüelle,*Diseminado*,Aguelle
+2013-01,2026-12-23,update,unit,,34012,0001701,Antigüedad,Antigüedad,Antiguedad,Antiguedad
+2013-01,2026-12-23,update,unit,,34012,0001799,Diseminado,Antigüedad,Diseminado,Antiguedad
+2013-01,2026-12-23,update,unit,,37014,0001701,Aldeadavila de la Ribera,Aldeadavila de la Ribera,Aldeadavila Ribera,Aldeadavila de la Ribera
+2013-01,2026-12-23,update,unit,,37014,0003801,Salto de Aldeadavila,Salto de Aldeadavila,Salto Aldeadavila,Salto de Aldeadavila
+2013-01,2026-12-23,update,unit,,37018,0001701,Aldeanueva de la Sierra,Aldeanueva de la Sierra,Aldeanueva Sierra,Aldeanueva de la Sierra
+2013-01,2026-12-23,update,unit,,37022,0001701,Aldeaseca de la Frontera,Aldeaseca de la Frontera,Aldeaseca Frontera,Aldeaseca de la Frontera
+2013-01,2026-12-23,update,unit,,37025,0001701,Aldehuela de la Boveda,Aldehuela de la Boveda,Aldehuela Boveda,Aldehuela de la Boveda
+2013-01,2026-12-23,update,unit,,37036,0001701,San Miguel del Robledo,San Miguel del Robledo,S Miguel Robledo,San Miguel del Robledo
+2013-01,2026-12-23,update,unit,,37050,0001701,Berrocal de Huebra,Berrocal de Huebra,Berrocal Huebra,Berrocal de Huebra
+2013-01,2026-12-23,update,unit,,37050,0003801,Coquilla de Huebra,Coquilla de Huebra,Coquilla Huebra,Coquilla de Huebra
+2013-01,2026-12-23,update,unit,,37073,0001701,Calzada de Valdunciel,Calzada de Valdunciel,Calzada Valdunciel,Calzada de Valdunciel
+2013-01,2026-12-23,update,unit,,37085,0001701,Carbajosa de la Sagrada,Carbajosa de la Sagrada,Carbajosa Sagrada,Carbajosa de la Sagrada
+2013-01,2026-12-23,update,unit,,37085,0005601,Poligono El Montalvo,Montalvo (El),Poligono Montalvo,Montalvo (El)
+2013-01,2026-12-23,update,unit,,37092,0001701,Castellanos de Moriscos,Castellanos de Moriscos,Castellanos Moriscos,Castellanos de Moriscos
+2013-01,2026-12-23,update,unit,,37117,0002201,Doñinos de Salamanca,Doñinos de Salamanca,Doñinos Salamanca,Doñinos de Salamanca
+2013-01,2026-12-23,update,unit,,37117,0003801,San Julian de Valmuza,San Julian de Valmuza,S Julian Valmuza,San Julian de Valmuza
+2013-01,2026-12-23,update,unit,,37117,0004301,Santibañez del Rio,Santibañez del Rio,Santibañez Rio,Santibañez del Rio
+2013-01,2026-12-23,update,unit,,37140,0001701,Colonia de la Estacion,Colonia de la Estacion,Colonia Estacion,Colonia de la Estacion
+2013-01,2026-12-23,update,unit,,37149,0004301,Casasola de la Encomienda,Casasola de la Encomienda,Casasola Encomienda,Casasola de la Encomienda
+2013-01,2026-12-23,update,unit,,37172,0001701,Linares de Riofrio,Linares de Riofrio,Linares Riofrio,Linares de Riofrio
+2013-01,2026-12-23,update,unit,,37185,0001701,Mata de Armuña (La),Mata de Armuña (La),Mata Armuña (La),Mata de Armuña (La)
+2013-01,2026-12-23,update,unit,,37185,0002201,Carbajosa de Armuña,Carbajosa de Armuña,Carbajosa Armuña,Carbajosa de Armuña
+2013-01,2026-12-23,update,unit,,37185,0003801,Castellanos de Villiquera,Castellanos de Villiquera,Castellanos Villiquera,Castellanos de Villiquera
+2013-01,2026-12-23,update,unit,,37185,0004301,Mozodiel de Sanchiñigo,Mozodiel de Sanchiñigo,Mozodiel Sanchiñigo,Mozodiel de Sanchiñigo
+2013-01,2026-12-23,update,unit,,37185,0006901,Urb Arroyo de la Encina,Urb Arroyo de la Encina,Urbanizacion Arroyo Encin,Urbanizacion Arroyo Encin
+2013-01,2026-12-23,update,unit,,37185,0007501,Urb Camino de la Mata,Urb Camnino de la Mata,Urbanizacion Camino Mata,Urbanizacion Camino Mata
+2013-01,2026-12-23,update,unit,,37185,0008101,Urbanizacion El Arroyo,Urbanizacion El Arroyo,Urbanizacion Arroyo,Urbanizacion El Arroyo
+2013-01,2026-12-23,update,unit,,37185,0009401,Urbanizacion la Guadaña,Urbanizacion la Guadaña,Urbanizacion Guadaña,Urbanizacion la Guadaña
+2013-01,2026-12-23,update,unit,,37185,0010801,Urb Las Castellanas,Urb Las Castellanas,Urbanizacion Castellanas,Urbanizacion Castellanas
+2013-01,2026-12-23,update,unit,,37185,0011501,Urbanizacion Las Cecilias,Urbanizacion Las Cecilias,Urbanizacion Cecilias,Urbanizacion Las Cecilias
+2013-01,2026-12-23,update,unit,,37185,0012001,Urbanizacion Las Gavias,Urbanizacion Las Gavias,Urbanizacion Gavias,Urbanizacion Las Gavias
+2013-01,2026-12-23,update,unit,,37185,0013601,Urbanizacion Las Palomas,Urbanizacion Las Palomas,Urbanizacion Palomas,Urbanizacion Las Palomas
+2013-01,2026-12-23,update,unit,,37232,0001701,Paradinas de San Juan,Paradinas de San Juan,Paradinas S Juan,Paradinas de San Juan
+2013-01,2026-12-23,update,unit,,37246,0001701,Peñaranda de Bracamonte,Peñaranda de Bracamonte,Peñaranda Bracamonte,Peñaranda de Bracamonte
+2013-01,2026-12-23,update,unit,,37281,0001701,Sanchon de la Sagrada,Sanchon de la Sagrada,Sanchon Sagrada,Sanchon de la Sagrada
+2013-01,2026-12-23,update,unit,,37286,0001701,San Martin del Castañar,San Martin del Castañar,S Martin Castañar,San Martin del Castañar
+2013-01,2026-12-23,update,unit,,37294,0002201,Santa Marta de Tormes,Santa Marta de Tormes,Sta Marta Tormes,Santa Marta de Tormes
+2013-01,2026-12-23,update,unit,,37338,0004301,Huelmos de San Joaquin,Huelmos de San Joaquin,Huelmos S Joaquin,Huelmos de San Joaquin
+2013-01,2026-12-23,update,unit,,37338,0005601,Naharros de Valdunciel,Naharros de Valdunciel,Naharros Valdunciel,Naharros de Valdunciel
+2013-01,2026-12-23,update,unit,,37338,0008101,Urbanizacion El Chinarral,Urbanizacion El Chinarral,Urbanizacion Chinarral,Urbanizacion El Chinarral
+2013-01,2026-12-23,update,unit,,37343,0001701,Vallejera de Riofrio,Vallejera de Riofrio,Vallejera Riofrio,Vallejera de Riofrio
+2013-01,2026-12-23,update,unit,,37345,0008101,Tirados de la Vega,Tirados de la Vega,Tirados la Vega,Tirados de la Vega
+2013-01,2026-12-23,update,unit,,37353,0007501,Villalba de Los Llanos,Villalba de Los Llanos,Villalba Llanos,Villalba de Los Llanos
+2013-01,2026-12-23,update,unit,,37362,0002201,Pol Ind Los Villares,Pol Ind Los Villares,Poligono Industrial Villa,Poligono Industrial Los V
+2013-01,2026-12-23,update,unit,,37362,0002299,*Diseminado*,Pol Ind Los Villares,*Diseminado*,Poligono Industrial Los V
+2013-01,2026-12-23,update,unit,,38005,0001701,Arico El Nuevo,Arico El Nuevo,Arico El Nuevo,Arico Nuevo
+2013-01,2026-12-23,update,unit,,38006,0001702,Casas (Las),Arona,Casas(Las),Arona
+2013-01,2026-12-23,update,unit,,38006,0001706,Sabinita Alta,Arona,"Sabinita Alta,la",Arona
+2013-01,2026-12-23,update,unit,,38006,0002202,Bebedero (El),Buzanada,Bebedero(El),Buzanada
+2013-01,2026-12-23,update,unit,,38006,0003803,Toscales (Los),Cabo Blanco,"Toscales,Los",Cabo Blanco
+2013-01,2026-12-23,update,unit,,38006,0004301,Camella (La),Camella (La),Camella(La),Camella(La)
+2013-01,2026-12-23,update,unit,,38006,0004302,Casas Viejas (Las),Camella (La),Casas Viejas(Las),Camella(La)
+2013-01,2026-12-23,update,unit,,38006,0004303,Sabinita (La),Camella (La),Sabinita(La),Camella(La)
+2013-01,2026-12-23,update,unit,,38006,0004399,*Diseminado*,Camella (La),*Diseminado*,Camella(La)
+2013-01,2026-12-23,update,unit,,38006,0005601,Cristianos (Los),Cristianos (Los),Cristianos(Los),Cristianos(Los)
+2013-01,2026-12-23,update,unit,,38006,0005602,Oasis del Sur,Cristianos (Los),Oasis del Sur,Cristianos(Los)
+2013-01,2026-12-23,update,unit,,38006,0005699,*Diseminado*,Cristianos (Los),*Diseminado*,Cristianos(Los)
+2013-01,2026-12-23,update,unit,,38006,0008101,Estrella (La),Galletas (Las),Estrella(La),Galletas(Las)
+2013-01,2026-12-23,update,unit,,38006,0008103,Galletas (Las),Galletas (Las),Galletas(Las),Galletas(Las)
+2013-01,2026-12-23,update,unit,,38006,0008104,Rosas (Las),Galletas (Las),Rosas(Las),Galletas(Las)
+2013-01,2026-12-23,update,unit,,38006,0008199,*Diseminado*,Galletas (Las),*Diseminado*,Galletas(Las)
+2013-01,2026-12-23,update,unit,,38006,0017301,Playa Americas (Arona),Playa Americas (Arona),Playa de Las Americas(Aro,Playa de Las Americas(Aro
+2013-01,2026-12-23,update,unit,,38006,0018901,Cruz del Guanche (La),Valle de San Lorenzo,Cruz del Guanche(La),Valle de San Lorenzo
+2013-01,2026-12-23,update,unit,,38006,0018902,Florida (La),Valle de San Lorenzo,Florida(La),Valle de San Lorenzo
+2013-01,2026-12-23,update,unit,,38006,0018903,Rosas del Guanche (Las),Valle de San Lorenzo,Rosas(Las),Valle de San Lorenzo
+2013-01,2026-12-23,update,unit,,38010,0001701,Buenavista del Norte,Buenavista del Norte,Buenavista del Norte (Nuc,Buenavista del Norte
+2013-01,2026-12-23,update,unit,,38012,0004301,Roques (Los),Roques (Los),Los Roques,Los Roques
+2013-01,2026-12-23,update,unit,,38012,0006999,*Diseminado*,Sombrera (La),*Diseminado*,La Sombrera
+2013-01,2026-12-23,update,unit,,38012,0007501,Zarza (La),Zarza (La),La Zarza,La Zarza
+2013-01,2026-12-23,update,unit,,38012,0007599,*Diseminado*,Zarza (La),*Diseminado*,La Zarza
+2013-01,2026-12-23,update,unit,,38017,0001701,Abrigos (Los),Abrigos (Los),Los Abrigos,Abrigos (Los)
+2013-01,2026-12-23,update,unit,,38017,0001702,Mareta (La),Abrigos (Los),La Mareta,Abrigos (Los)
+2013-01,2026-12-23,update,unit,,38017,0001705,Tejita (La),Abrigos (Los),La Tejita,Abrigos (Los)
+2013-01,2026-12-23,update,unit,,38017,0003801,Blanquitos (Los),Blanquitos (Los),Los Blanquitos,Blanquitos (Los)
+2013-01,2026-12-23,update,unit,,38017,0003803,Higuera (La),Blanquitos (Los),La Higuera,Blanquitos (Los)
+2013-01,2026-12-23,update,unit,,38017,0008102,Llanos (Los),Charco del Pino,Los Llanos,Charco del Pino
+2013-01,2026-12-23,update,unit,,38017,0009402,Rosas (Las),Chimiche,Las Rosas,Chimiche
+2013-01,2026-12-23,update,unit,,38017,0009403,Vegas (Las),Chimiche,Las Vegas,Chimiche
+2013-01,2026-12-23,update,unit,,38017,0010801,Desierto (El),Desierto (El),El Desierto,Desierto (El)
+2013-01,2026-12-23,update,unit,,38017,0012002,Cantera (La),Granadilla de Abona,La Cantera,Granadilla de Abona
+2013-01,2026-12-23,update,unit,,38017,0012004,Cuervos (Los),Granadilla de Abona,Los Cuervos,Granadilla de Abona
+2013-01,2026-12-23,update,unit,,38017,0012006,Llanos (Los),Granadilla de Abona,Los Llanos,Granadilla de Abona
+2013-01,2026-12-23,update,unit,,38017,0014102,Cabezo (El),Medano (El),El Cabezo,Medano (El)
+2013-01,2026-12-23,update,unit,,38017,0014104,Medano (El),Medano (El),El Medano,Medano (El)
+2013-01,2026-12-23,update,unit,,38017,0014106,Topo (El),Medano (El),El Topo,Medano (El)
+2013-01,2026-12-23,update,unit,,38017,0016702,Palomas (Las),Salto (El),Las Palomas,Salto (El)
+2013-01,2026-12-23,update,unit,,38017,0016703,Salto (El),Salto (El),El Salto,Salto (El)
+2013-01,2026-12-23,update,unit,,38019,0011502,Agua Dulce,Playa de San Juan,Aguadulce,Playa de San Juan
+2013-01,2026-12-23,update,unit,,38022,0001799,*Diseminado*,Amparo (El),*Diseminado*,El Amparo
+2013-01,2026-12-23,update,unit,,38022,0003899,*Diseminado*,Cañas (Las),*Diseminado*,Las Cañas
+2013-01,2026-12-23,update,unit,,38022,0005601,Florida (La),Florida (La),Florida (La),La Florida
+2013-01,2026-12-23,update,unit,,38022,0005699,*Diseminado*,Florida (La),*Diseminado*,La Florida
+2013-01,2026-12-23,update,unit,,38022,0006901,Abiertas (Las),Fuente la Vega,Abiertas (Las),Fuente de la Vega
+2013-01,2026-12-23,update,unit,,38022,0006902,Cruz del Camino,Fuente la Vega,Cruz del Camino,Fuente de la Vega
+2013-01,2026-12-23,update,unit,,38022,0006999,*Diseminado*,Fuente la Vega,*Diseminado*,Fuente de la Vega
+2013-01,2026-12-23,update,unit,,38022,0008101,Mancha (La),Mancha (La),Mancha (La),La Mancha
+2013-01,2026-12-23,update,unit,,38022,0012001,Vega (La),Vega (La),Vega (La),La Vega
+2013-01,2026-12-23,update,unit,,38022,0012002,Mirabal Alto,Vega (La),Mirabal Alto,La Vega
+2013-01,2026-12-23,update,unit,,38022,0012003,Molledo (El),Vega (La),Molledo (El),La Vega
+2013-01,2026-12-23,update,unit,,38022,0012099,*Diseminado*,Vega (La),*Diseminado*,La Vega
+2013-01,2026-12-23,update,unit,,38023,0001701,Andenes (Los),Andenes (Los),Los Andenes,"Andenes, Los"
+2013-01,2026-12-23,update,unit,,38023,0003801,Baldios (Los),Baldios (Los),Los Baldios,"Baldios, Los"
+2013-01,2026-12-23,update,unit,,38023,0004302,Cuesta (La),Cuesta (La),La Cuesta,"Cuesta, la"
+2013-01,2026-12-23,update,unit,,38023,0005601,Chumberas (Las),Chumberas (Las),Las Chumberas,"Chumberas, Las"
+2013-01,2026-12-23,update,unit,,38023,0012001,Mercedes (Las),Mercedes (Las),Mercedes (Las),"Mercedes, Las"
+2013-01,2026-12-23,update,unit,,38023,0013602,Montañas (Las),Montañas (Las),Las Montañas,"Montañas, Las"
+2013-01,2026-12-23,update,unit,,38023,0014103,Ortigal (El),Ortigal (El),El Ortigal,"Ortigal, El"
+2013-01,2026-12-23,update,unit,,38023,0016702,Rodeos (Los),Rodeos (Los),Rodeos (Los),"Rodeos, Los"
+2013-01,2026-12-23,update,unit,,38023,0017301,S Cristobal Laguna,S Cristobal Laguna,San Cristobal,San Cristobal
+2013-01,2026-12-23,update,unit,,38023,0022803,Valles (Los),Valles (Los),Los Valles,"Valles, Los"
+2013-01,2026-12-23,update,unit,,38023,0023402,Vega (La),Vega Lagunera (La),La Vega Lagunera,"Vega, la"
+2013-01,2026-12-23,update,unit,,38036,0001799,*Diseminado*,Atajo (El),*Diseminado*,El Atajo
+2013-01,2026-12-23,update,unit,,38036,0003801,Barranco de Santiago,Barranco de Santiago,Barranco Santiago,Barranco Santiago
+2013-01,2026-12-23,update,unit,,38036,0005699,*Diseminado*,Cabrito (El),*Diseminado*,El Cabrito
+2013-01,2026-12-23,update,unit,,38036,0009499,*Diseminado*,Jorado (El),*Diseminado*,El Jorado
+2013-01,2026-12-23,update,unit,,38036,0011501,Laja (La),Laja (La),La Laja,La Laja
+2013-01,2026-12-23,update,unit,,38036,0014101,Molinito (El),Molinito (El),El Molinito,El Molinito
+2013-01,2026-12-23,update,unit,,38036,0019299,*Diseminado*,Toscas (Las),*Diseminado*,Las Toscas
+2013-01,2026-12-23,update,unit,,38038,0008101,Casas de la Cumbre,Casas de la Cumbre (Las),Casas de la Cumbre (Las),Casas de la Cumbre (Las)
+2013-01,2026-12-23,update,unit,,38039,0001701,Cantillo (El),Cantillo (El),El Cantillo,El Cantillo
+2013-01,2026-12-23,update,unit,,38039,0002201,Corujera (La),Corujera (La),La Corujera,La Corujera
+2013-01,2026-12-23,update,unit,,38039,0002202,Pino Alto-Santa Ursula,Corujera (La),Pino Alto,La Corujera
+2013-01,2026-12-23,update,unit,,38039,0002203,Tamaide,Corujera (La),Tamaide,La Corujera
+2013-01,2026-12-23,update,unit,,38039,0002204,Tosquita (La),Corujera (La),La Tosquita,La Corujera
+2013-01,2026-12-23,update,unit,,38039,0004399,*Diseminado*,Farrobillo (El),*Diseminado*,El Farrobillo
+2013-01,2026-12-23,update,unit,,38039,0005601,Calvario (El),Santa Ursula,El Calvario,Santa Ursula
+2013-01,2026-12-23,update,unit,,38039,0005603,Puntilla (La),Santa Ursula,La Puntilla,Santa Ursula
+2013-01,2026-12-23,update,unit,,38039,0007599,*Diseminado*,Vera (La),*Diseminado*,La Vera
+2013-01,2026-12-23,update,unit,,38039,0008199,*Diseminado*,Quinta (La),*Diseminado*,La Quinta
+2013-01,2026-12-23,update,unit,,38042,0009401,Tierra del Trigo (La),Tierra del Trigo (La),Tierra del Trigo,Tierra del Trigo
+2013-01,2026-12-23,update,unit,,38042,0009499,*Diseminado*,Tierra del Trigo (La),*Diseminado*,Tierra del Trigo
+2013-01,2026-12-23,update,unit,,38043,0006901,Casas Altas (Las),Casas Altas (Las),Casas Altas,Casas Altas
+2013-01,2026-12-23,update,unit,,38043,0011501,Naranjeros (Los),Naranjeros (Los),Naranjeros,Naranjeros
+2013-01,2026-12-23,update,unit,,38043,0015401,San Jeronimo Los Perales,San Jeronimo Los Perales,San Jeronimo Perales,San Jeronimo Perales
+2013-01,2026-12-23,update,unit,,38044,0005601,El Tanque,Tanque (El),El Tanque,El Tanque
+2013-01,2026-12-23,update,unit,,38051,0004301,Vera-Carril (La),Vera-Carril (La),Vera - Carril (La),Vera - Carril (La)
+2013-01,2026-12-23,update,unit,,39008,0001701,Astillero (El),Astillero (El),Astillero,Astillero
+2013-01,2026-12-23,update,unit,,39020,0003801,Castro-Urdiales,Castro Urdiales,Castro Urdiales,Castro Urdiales
+2013-01,2026-12-23,update,unit,,40008,0001701,Aldealengua Santa Maria,Aldealengua Santa Maria,Aldealengua de Sta Maria,Aldealengua de Sta Maria
+2013-01,2026-12-23,update,unit,,40008,0001799,*Diseminado*,Aldealengua Santa Maria,*Diseminado*,Aldealengua de Sta Maria
+2013-01,2026-12-23,update,unit,,40009,0001701,Aldeanueva Serrezuela,Aldeanueva Serrezuela,Aldeanueva la Serrezuela,Aldeanueva la Serrezuela
+2013-01,2026-12-23,update,unit,,40076,0001701,Angeles de San Rafael,Angeles de S Rafael (Los),Angeles de S Rafael (Los),Angeles de S Rafael (Los)
+2013-01,2026-12-23,update,unit,,40104,0003801,Urb Coto S Isidro,Urb Coto S Isidro,Urb. Coto de San Isidro,Urb. Coto de San Isidro
+2013-01,2026-12-23,update,unit,,40104,0003899,*Diseminado*,Urb Coto S Isidro,*Diseminado*,Urb. Coto de San Isidro
+2013-01,2026-12-23,update,unit,,40121,0001701,Martin Muñoz Posadas,Martin Muñoz Posadas,Martin Muñoz Las Posadas,Martin Muñoz Las Posadas
+2013-01,2026-12-23,update,unit,,40121,0001799,*Diseminado*,Martin Muñoz Posadas,*Diseminado*,Martin Muñoz Las Posadas
+2013-01,2026-12-23,update,unit,,40181,0004301,Pradera Navalhorno,Pradera Navalhorno,Pradera Navalhorno (La),Pradera Navalhorno (La)
+2013-01,2026-12-23,update,unit,,40181,0004399,*Diseminado*,Pradera Navalhorno,*Diseminado*,Pradera Navalhorno (La)
+2013-01,2026-12-23,update,unit,,40223,0002201,Angeles Vegas Matute,Angeles Vegas Matute,Angeles Vegas de Matute,Angeles Vegas de Matute
+2013-01,2026-12-23,update,unit,,40223,0002299,*Diseminado*,Angeles Vegas Matute,*Diseminado*,Angeles Vegas de Matute
+2013-01,2026-12-23,update,unit,,42103,0002201,Bocigas de Perales,Bocigas de Perales,Bocigas Perales,Bocigas de Perales
+2013-01,2026-12-23,update,unit,,42113,0007501,Fuencaliente de Medinacel,Fuencaliente de Medinacel,Fuencaliente Medinaceli,Fuencaliente Medinaceli
+2013-01,2026-12-23,update,unit,,42119,0001701,Monteagudo de Las Vicaria,Monteagudo Delas Vicarias,Monteagudo Las Vicarias,Monteagudo Las Vicarias
+2013-01,2026-12-23,update,unit,,42119,0001799,*Diseminado*,Monteagudo Delas Vicarias,*Diseminado*,Monteagudo Las Vicarias
+2013-01,2026-12-23,update,unit,,42144,0009401,Revilla de Calatañazor la,Revilla de Calatañazor la,Revilla Calatañazor (La),Revilla Calatañazor (La)
+2013-01,2026-12-23,update,unit,,42162,0011501,Quintanas Rubias de Arrib,Quintanas Rubias de Arrib,Quintanas Rubias Arriba,Quintanas Rubias Arriba
+2013-01,2026-12-23,update,unit,,42162,0012001,Quintanilla de Tres Barri,Quintanilla de Tres Barri,Quintanilla Tres Barrios,Quintanilla Tres Barrios
+2013-01,2026-12-23,update,unit,,42164,0002201,San Leonardo de Yagüe,San Leonardo de Yagüe,San Leonardo de Yague,San Leonardo de Yague
+2013-01,2026-12-23,update,unit,,42165,0001701,Fuentes de San Pedro (Las,Fuentes de San Pedro (Las,Fuentes de S Pedro (Las),Fuentes de S Pedro (Las)
+2013-01,2026-12-23,update,unit,,43016,0003801,Casetes de Puigmolto,Casetes de Puigmolto,Casetes de Puigmolto Les,Casetes de Puigmolto Les
+2013-01,2026-12-23,update,unit,,43016,0003899,*Diseminado*,Casetes de Puigmolto,*Diseminado*,Casetes de Puigmolto Les
+2013-01,2026-12-23,update,unit,,43027,0001701,Bisbal de Falset (La),Bisbal de Falset (La),Bisbal de Falset,Bisbal de Falset (La)
+2013-01,2026-12-23,update,unit,,43053,0001701,Duesaigües,Duesaigües,Duesaigues,Duesaigues
+2013-01,2026-12-23,update,unit,,43053,0001799,*Diseminado*,Duesaigües,*Diseminado*,Duesaigues
+2013-01,2026-12-23,update,unit,,43092,0001702,Urbanitzacio El Casalot,Miami Platja,Urb. El Casalot,Miami Platja
+2013-01,2026-12-23,update,unit,,43092,0001703,Urb Costa del Zefir,Miami Platja,Urb. Costa del Zefir,Miami Platja
+2013-01,2026-12-23,update,unit,,43092,0001709,Urbanitzacio Via Marina,Miami Platja,Urb. Via Marina,Miami Platja
+2013-01,2026-12-23,update,unit,,43092,0002202,Urb Bonmont Terres Noves,Mont-Roig del Camp,Urb. Bonmont Terres Noves,Mont-Roig del Camp
+2013-01,2026-12-23,update,unit,,43092,0003801,Urb Club Mont-Roig,Pobles (Les),Urb. Club Mont-Roig,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003802,Urbanitzacio Etersa,Pobles (Les),Urb. Etersa,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003803,Urb Masos D'En Blader,Pobles (Les),Urb. Masos D'En Blader,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003804,Urbanitzacio Mainou,Pobles (Les),Urb. Mainou,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003805,Urb Mont-Roig Badia,Pobles (Les),Urb. Mont-Roig Badia,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003806,Urb Jardins del Paradis,Pobles (Les),Urb. Jardins del Paradis,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003807,Urb Parc de Mont-Roig,Pobles (Les),Urb. Parc de Mont-Roig,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003808,Urb El Pins de Miramar,Pobles (Les),Urb. Els Pins de Miramar,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003809,Urbanitzacio la Ribera,Pobles (Les),Urb. la Ribera,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003810,Urb Rustical Balneari,Pobles (Les),Urb. Rustical Balneari,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003811,Urb Rustical Mont-Roig,Pobles (Les),Urb. Rustical Mont-Roig,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003812,Urb Sant Miquel,Pobles (Les),Urb. Sant Miquel,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43092,0003814,Urbanitzacio Solemio,Pobles (Les),Urb. Solemio,Pobles (Les)
+2013-01,2026-12-23,update,unit,,43111,0005601,Urb Eixample-Llevant,Urb Eixample-Llevant,Urbat. Eixample-Llevant,Urbat. Eixample-Llevant
+2013-01,2026-12-23,update,unit,,43128,0002201,Partida Las Costas,Riudecols,Riudecols Ptda Las Costas,Riudecols
+2013-01,2026-12-23,update,unit,,43131,0005601,Martorella (La),Martorella (La),Martorella (La),Martorells (La)
+2013-01,2026-12-23,update,unit,,46207,0001701,Rafelbunyol,Rafelbunyol,Rafelbuñol,Rafelbuñol
+2013-01,2026-12-23,update,unit,,46207,0001799,*Diseminado*,Rafelbunyol,*Diseminado*,Rafelbuñol
+2013-01,2026-12-23,update,unit,,47007,0001702,Aljibes (Los),Aldeamayor de San Martin,Los Aljibes,Aldeamayor de San Martin
+2013-01,2026-12-23,update,unit,,47007,0001704,Soto (El),Aldeamayor de San Martin,El Soto,Aldeamayor de San Martin
+2013-01,2026-12-23,update,unit,,47023,0001708,Parque Tecn de Boecillo,Boecillo,Parque Tecnologico,Boecillo
+2013-01,2026-12-23,update,unit,,47023,0001709,Urb Pago de la Barca,Boecillo,Urbanizacion Pago Barca,Boecillo
+2013-01,2026-12-23,update,unit,,47052,0001702,Pol Ind la Mora,Cisterniga,Poligono Ind. la Mora,Cisterniga
+2013-01,2026-12-23,update,unit,,47161,0001709,Plantio (El),Simancas,El Plantio,Simancas
+2013-01,2026-12-23,update,unit,,47161,0001710,Silo (El),Simancas,El Silo,Simancas
+2013-01,2026-12-23,update,unit,,48044,0002201,Las Arenas-Areeta,Las Arenas-Areeta,Las Arenas - Areeta,Las Arenas-Areeta
+2013-01,2026-12-23,update,unit,,48080,0008101,Valle de Trapaga,Valle de Trapaga,Valle de Trapaga,Valle de Trapaga (Capital
+2013-01,2026-12-23,update,unit,,50297,0010805,Urb Huerto del Regado,Peñaflor,Urbanizacion Huerto Regad,Peñaflor
+2013-01,2026-12-23,update,unit,,50297,0017302,Urb Peña El Zorongo,Zaragoza,Urbanizacion Peña Zorongo,Zaragoza
+2013-01,2026-12-23,create,zipcode_municipality,05640,05082,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,06186,06903,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,06249,06031,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,07760,07057,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,08220,08200,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,09197,09429,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,09570,09012,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,09678,09179,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,12135,12067,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,13097,13034,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,16043,16043,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,16514,16173,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,18053,18053,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,21710,21005,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,24512,16173,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,26200,26102,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,27169,27028,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,28524,28123,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,28954,28095,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,32990,32054,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,35129,35012,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,39592,39012,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,44630,46128,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,45540,45066,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,48160,48089,,,,,
+2013-01,2026-12-23,create,zipcode_municipality,50022,50297,,,,,
+2013-01,2026-12-23,create,zipcode_unit,03113,03014,0002202,,,,
+2013-01,2026-12-23,create,zipcode_unit,03188,03133,0002205,,,,
+2013-01,2026-12-23,create,zipcode_unit,04140,04032,0021301,,,,
+2013-01,2026-12-23,create,zipcode_unit,04149,04032,0002299,,,,
+2013-01,2026-12-23,create,zipcode_unit,05640,05082,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,06186,06903,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,06186,06903,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,06249,06031,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,07560,07062,0008199,,,,
+2013-01,2026-12-23,create,zipcode_unit,07660,07057,0004301,,,,
+2013-01,2026-12-23,create,zipcode_unit,07760,07057,0002201,,,,
+2013-01,2026-12-23,create,zipcode_unit,08220,08200,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,08529,08129,0002299,,,,
+2013-01,2026-12-23,create,zipcode_unit,08698,08142,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,09197,09429,0002201,,,,
+2013-01,2026-12-23,create,zipcode_unit,09345,09389,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,09514,09214,0012001,,,,
+2013-01,2026-12-23,create,zipcode_unit,09570,09012,0003801,,,,
+2013-01,2026-12-23,create,zipcode_unit,09678,09179,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,10310,10180,0012099,,,,
+2013-01,2026-12-23,create,zipcode_unit,12135,12067,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,13097,13034,0002299,,,,
+2013-01,2026-12-23,create,zipcode_unit,13118,13065,0009401,,,,
+2013-01,2026-12-23,create,zipcode_unit,13120,13065,0011501,,,,
+2013-01,2026-12-23,create,zipcode_unit,13120,13065,0013601,,,,
+2013-01,2026-12-23,create,zipcode_unit,13120,13065,0015401,,,,
+2013-01,2026-12-23,create,zipcode_unit,13129,13065,0008101,,,,
+2013-01,2026-12-23,create,zipcode_unit,13129,13065,0010801,,,,
+2013-01,2026-12-23,create,zipcode_unit,13129,13065,0014101,,,,
+2013-01,2026-12-23,create,zipcode_unit,13129,13065,0015401,,,,
+2013-01,2026-12-23,create,zipcode_unit,13450,13024,0003899,,,,
+2013-01,2026-12-23,create,zipcode_unit,14720,14005,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,14720,14005,0006999,,,,
+2013-01,2026-12-23,create,zipcode_unit,15106,15019,0703101,,,,
+2013-01,2026-12-23,create,zipcode_unit,15126,15092,1310299,,,,
+2013-01,2026-12-23,create,zipcode_unit,15707,15078,1002901,,,,
+2013-01,2026-12-23,create,zipcode_unit,15707,15078,2103901,,,,
+2013-01,2026-12-23,create,zipcode_unit,16043,16043,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,16514,16173,0002201,,,,
+2013-01,2026-12-23,create,zipcode_unit,16639,16196,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,17133,17068,0004301,,,,
+2013-01,2026-12-23,create,zipcode_unit,17489,17140,0012002,,,,
+2013-01,2026-12-23,create,zipcode_unit,17489,17140,0012003,,,,
+2013-01,2026-12-23,create,zipcode_unit,17489,17140,0012004,,,,
+2013-01,2026-12-23,create,zipcode_unit,17489,17140,0020601,,,,
+2013-01,2026-12-23,create,zipcode_unit,17722,17060,0007599,,,,
+2013-01,2026-12-23,create,zipcode_unit,18053,18053,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,18195,18057,0003801,,,,
+2013-01,2026-12-23,create,zipcode_unit,20280,20036,0005601,,,,
+2013-01,2026-12-23,create,zipcode_unit,20749,20027,0006999,,,,
+2013-01,2026-12-23,create,zipcode_unit,21330,21004,0004399,,,,
+2013-01,2026-12-23,create,zipcode_unit,21400,21010,0005699,,,,
+2013-01,2026-12-23,create,zipcode_unit,21440,21010,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,21440,21010,0002299,,,,
+2013-01,2026-12-23,create,zipcode_unit,21710,21005,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,22130,22174,0002299,,,,
+2013-01,2026-12-23,create,zipcode_unit,22365,22227,0005601,,,,
+2013-01,2026-12-23,create,zipcode_unit,24195,24175,0002299,,,,
+2013-01,2026-12-23,create,zipcode_unit,24195,24175,0004303,,,,
+2013-01,2026-12-23,create,zipcode_unit,24195,24175,0010899,,,,
+2013-01,2026-12-23,create,zipcode_unit,24238,24211,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,24410,24007,0006901,,,,
+2013-01,2026-12-23,create,zipcode_unit,24512,16173,0002201,,,,
+2013-01,2026-12-23,create,zipcode_unit,25631,25904,0006902,,,,
+2013-01,2026-12-23,create,zipcode_unit,25632,25904,0007501,,,,
+2013-01,2026-12-23,create,zipcode_unit,25692,25002,0004301,,,,
+2013-01,2026-12-23,create,zipcode_unit,25712,25140,0024999,,,,
+2013-01,2026-12-23,create,zipcode_unit,25714,25140,0027101,,,,
+2013-01,2026-12-23,create,zipcode_unit,26200,26102,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,26374,26096,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,26520,26047,0005601,,,,
+2013-01,2026-12-23,create,zipcode_unit,27169,27028,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,27850,27066,0824199,,,,
+2013-01,2026-12-23,create,zipcode_unit,27865,27038,0824199,,,,
+2013-01,2026-12-23,create,zipcode_unit,28190,28088,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,28524,28123,0010801,,,,
+2013-01,2026-12-23,create,zipcode_unit,28792,28085,0003899,,,,
+2013-01,2026-12-23,create,zipcode_unit,28922,28007,0005699,,,,
+2013-01,2026-12-23,create,zipcode_unit,28954,28095,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,29190,29067,0001702,,,,
+2013-01,2026-12-23,create,zipcode_unit,30394,30016,1607699,,,,
+2013-01,2026-12-23,create,zipcode_unit,31799,31236,0004399,,,,
+2013-01,2026-12-23,create,zipcode_unit,32990,32054,0115301,,,,
+2013-01,2026-12-23,create,zipcode_unit,33126,33069,0105599,,,,
+2013-01,2026-12-23,create,zipcode_unit,33126,33069,0106899,,,,
+2013-01,2026-12-23,create,zipcode_unit,33126,33069,0108099,,,,
+2013-01,2026-12-23,create,zipcode_unit,33126,33069,0201501,,,,
+2013-01,2026-12-23,create,zipcode_unit,33126,33069,0303599,,,,
+2013-01,2026-12-23,create,zipcode_unit,33390,33024,1501999,,,,
+2013-01,2026-12-23,create,zipcode_unit,33458,33069,0201501,,,,
+2013-01,2026-12-23,create,zipcode_unit,33458,33069,0209201,,,,
+2013-01,2026-12-23,create,zipcode_unit,35129,35012,0027101,,,,
+2013-01,2026-12-23,create,zipcode_unit,36810,36045,1303201,,,,
+2013-01,2026-12-23,create,zipcode_unit,36950,36029,0408701,,,,
+2013-01,2026-12-23,create,zipcode_unit,37607,37320,0005699,,,,
+2013-01,2026-12-23,create,zipcode_unit,39108,39073,0003801,,,,
+2013-01,2026-12-23,create,zipcode_unit,39108,39073,0004301,,,,
+2013-01,2026-12-23,create,zipcode_unit,39592,39012,0004301,,,,
+2013-01,2026-12-23,create,zipcode_unit,39718,39037,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,39722,39037,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,39722,39037,0001702,,,,
+2013-01,2026-12-23,create,zipcode_unit,39722,39037,0001709,,,,
+2013-01,2026-12-23,create,zipcode_unit,41019,41091,0002299,,,,
+2013-01,2026-12-23,create,zipcode_unit,41409,41039,0006901,,,,
+2013-01,2026-12-23,create,zipcode_unit,41567,41039,0006901,,,,
+2013-01,2026-12-23,create,zipcode_unit,41890,41031,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,41890,41031,0010801,,,,
+2013-01,2026-12-23,create,zipcode_unit,43320,43118,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,43714,43090,0010801,,,,
+2013-01,2026-12-23,create,zipcode_unit,44169,44148,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,44479,44171,0006901,,,,
+2013-01,2026-12-23,create,zipcode_unit,44630,46128,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,45540,45066,0001701,,,,
+2013-01,2026-12-23,create,zipcode_unit,46169,46182,0001706,,,,
+2013-01,2026-12-23,create,zipcode_unit,46380,46109,0001706,,,,
+2013-01,2026-12-23,create,zipcode_unit,46511,46058,0001799,,,,
+2013-01,2026-12-23,create,zipcode_unit,47194,47066,0001702,,,,
+2013-01,2026-12-23,create,zipcode_unit,48160,48089,0003801,,,,
+2013-01,2026-12-23,create,zipcode_unit,49270,49152,0011501,,,,
+2013-01,2026-12-23,create,zipcode_unit,50022,50297,0017301,,,,
+2013-01,2026-12-23,delete,zipcode_unit,03006,30030,3507801,,,,
+2013-01,2026-12-23,delete,zipcode_unit,04238,30028,0804599,,,,
+2013-01,2026-12-23,delete,zipcode_unit,06186,06015,0011501,,,,
+2013-01,2026-12-23,delete,zipcode_unit,06186,06015,0011599,,,,
+2013-01,2026-12-23,delete,zipcode_unit,08520,08112,0001701,,,,
+2013-01,2026-12-23,delete,zipcode_unit,08699,08142,0001701,,,,
+2013-01,2026-12-23,delete,zipcode_unit,08699,08142,0001799,,,,
+2013-01,2026-12-23,delete,zipcode_unit,08699,08190,0001799,,,,
+2013-01,2026-12-23,delete,zipcode_unit,09553,09903,0019201,,,,
+2013-01,2026-12-23,delete,zipcode_unit,10310,10180,0008199,,,,
+2013-01,2026-12-23,delete,zipcode_unit,10697,10181,0002299,,,,
+2013-01,2026-12-23,delete,zipcode_unit,12134,12025,0001799,,,,
+2013-01,2026-12-23,delete,zipcode_unit,13118,13065,0006999,,,,
+2013-01,2026-12-23,delete,zipcode_unit,13129,13065,0002299,,,,
+2013-01,2026-12-23,delete,zipcode_unit,13449,13024,0003801,,,,
+2013-01,2026-12-23,delete,zipcode_unit,14449,13024,0003801,,,,
+2013-01,2026-12-23,delete,zipcode_unit,14720,14005,0004301,,,,
+2013-01,2026-12-23,delete,zipcode_unit,14720,14005,0004399,,,,
+2013-01,2026-12-23,delete,zipcode_unit,14720,14005,0007501,,,,
+2013-01,2026-12-23,delete,zipcode_unit,14720,14005,0007599,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15229,15002,0320301,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15240,15053,0208901,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15240,15053,0209201,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15281,15074,1215901,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0301401,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0403401,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0505101,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0601101,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0608501,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0609801,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0804501,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0902301,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0905701,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,0907601,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,1209901,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,1213101,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,1214601,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,1401001,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,1403101,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15881,15012,1406201,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15882,15012,1009101,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15882,15012,1106501,,,,
+2013-01,2026-12-23,delete,zipcode_unit,15882,15012,1305001,,,,
+2013-01,2026-12-23,delete,zipcode_unit,20300,20036,0005601,,,,
+2013-01,2026-12-23,delete,zipcode_unit,22340,22066,0012001,,,,
+2013-01,2026-12-23,delete,zipcode_unit,23338,23048,0001799,,,,
+2013-01,2026-12-23,delete,zipcode_unit,23470,23030,0005699,,,,
+2013-01,2026-12-23,delete,zipcode_unit,24812,24137,0004302,,,,
+2013-01,2026-12-23,delete,zipcode_unit,24814,24137,0005602,,,,
+2013-01,2026-12-23,delete,zipcode_unit,25594,25140,0024999,,,,
+2013-01,2026-12-23,delete,zipcode_unit,25598,25025,0004301,,,,
+2013-01,2026-12-23,delete,zipcode_unit,25598,25025,0006903,,,,
+2013-01,2026-12-23,delete,zipcode_unit,25613,25062,0001701,,,,
+2013-01,2026-12-23,delete,zipcode_unit,25692,25062,0001799,,,,
+2013-01,2026-12-23,delete,zipcode_unit,25700,25140,0023401,,,,
+2013-01,2026-12-23,delete,zipcode_unit,25795,25140,0015499,,,,
+2013-01,2026-12-23,delete,zipcode_unit,25795,25140,0027101,,,,
+2013-01,2026-12-23,delete,zipcode_unit,27233,27028,0304099,,,,
+2013-01,2026-12-23,delete,zipcode_unit,28540,28110,0003899,,,,
+2013-01,2026-12-23,delete,zipcode_unit,28692,28176,0004399,,,,
+2013-01,2026-12-23,delete,zipcode_unit,28760,28903,0001702,,,,
+2013-01,2026-12-23,delete,zipcode_unit,29631,29025,0001702,,,,
+2013-01,2026-12-23,delete,zipcode_unit,29631,29025,0001799,,,,
+2013-01,2026-12-23,delete,zipcode_unit,29670,29069,0013699,,,,
+2013-01,2026-12-23,delete,zipcode_unit,30370,30016,1908901,,,,
+2013-01,2026-12-23,delete,zipcode_unit,30629,30020,0002299,,,,
+2013-01,2026-12-23,delete,zipcode_unit,31192,31023,0007501,,,,
+2013-01,2026-12-23,delete,zipcode_unit,31192,31023,0007599,,,,
+2013-01,2026-12-23,delete,zipcode_unit,32593,32054,0115301,,,,
+2013-01,2026-12-23,delete,zipcode_unit,32940,32081,0102199,,,,
+2013-01,2026-12-23,delete,zipcode_unit,33390,33024,0901801,,,,
+2013-01,2026-12-23,delete,zipcode_unit,36213,36057,2510501,,,,
+2013-01,2026-12-23,delete,zipcode_unit,39109,39073,0003801,,,,
+2013-01,2026-12-23,delete,zipcode_unit,39109,39073,0004301,,,,
+2013-01,2026-12-23,delete,zipcode_unit,40142,40122,0002299,,,,
+2013-01,2026-12-23,delete,zipcode_unit,45120,45098,0001701,,,,
+2013-01,2026-12-23,delete,zipcode_unit,47620,47186,0001799,,,,
+2013-01,2026-12-23,delete,zipcode_unit,50197,50297,0004399,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,03006,30030,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,04238,30028,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,06186,06015,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,08520,08112,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,08699,08142,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,14449,13024,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,20300,20036,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,25594,25140,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,25700,25140,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,25795,25140,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,39109,39073,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,47620,47186,,,,,
+2013-01,2026-12-23,delete,zipcode_municipality,50197,50297,,,,,
+2013-01,2026-12-23,delete,unit,,06015,0011501,Guadiana del Caudillo,Guadiana del Caudillo,,
+2013-01,2026-12-23,delete,unit,,06015,0011599,*Diseminado*,Guadiana del Caudillo,,
+2013-01,2026-12-23,delete,unit,,10180,0008199,*Diseminado*,Palancoso,,
+2013-01,2026-12-23,delete,unit,,10181,0002299,,Valdeiñigos,,
+2013-01,2026-12-23,delete,unit,,12025,0001799,*Diseminado*,Benafigos,,
+2013-01,2026-12-23,delete,unit,,13024,0003801,Garganta (La),Garganta (La),,
+2013-01,2026-12-23,delete,unit,,14005,0004301,Llanos (Los),Llanos (Los),,
+2013-01,2026-12-23,delete,unit,,14005,0004399,*Diseminado*,Llanos (Los),,
+2013-01,2026-12-23,delete,unit,,14005,0007501,Nuestra Señora del Rosari,Nuestra Señora del Rosari,,
+2013-01,2026-12-23,delete,unit,,14005,0007599,*Diseminado*,Nuestra Señora del Rosari,,
+2013-01,2026-12-23,delete,unit,,15002,0320301,Pedrouzos-Vilar,Pedrouzos-Vilar,,
+2013-01,2026-12-23,delete,unit,,15012,0301401,Donas,Donas,,
+2013-01,2026-12-23,delete,unit,,15012,0403401,Giadas,Xiadas,,
+2013-01,2026-12-23,delete,unit,,15012,0505101,Granxa,Granxa,,
+2013-01,2026-12-23,delete,unit,,15012,0601101,Burgo (O),Burgo (O),,
+2013-01,2026-12-23,delete,unit,,15012,0608501,Senande,Senande,,
+2013-01,2026-12-23,delete,unit,,15012,0609801,Torre,Torre (A),,
+2013-01,2026-12-23,delete,unit,,15012,0804501,Lestedo,Lestedo,,
+2013-01,2026-12-23,delete,unit,,15012,0902301,Caneda,Caneda,,
+2013-01,2026-12-23,delete,unit,,15012,0905701,Loureda,Loureda,,
+2013-01,2026-12-23,delete,unit,,15012,0907601,Moa,Moa (A),,
+2013-01,2026-12-23,delete,unit,,15012,1009101,Rebordaos,Rebordaos,,
+2013-01,2026-12-23,delete,unit,,15012,1106501,Loureiro,Loureiro,,
+2013-01,2026-12-23,delete,unit,,15012,1209901,Quian,Quian,,
+2013-01,2026-12-23,delete,unit,,15012,1213101,Rodiño,Rodiño,,
+2013-01,2026-12-23,delete,unit,,15012,1214601,Sergude,Sergude,,
+2013-01,2026-12-23,delete,unit,,15012,1305001,Sub-Cira,Sucira,,
+2013-01,2026-12-23,delete,unit,,15012,1401001,Caraban,Caraban,,
+2013-01,2026-12-23,delete,unit,,15012,1403101,Cubelo,Covelo (O),,
+2013-01,2026-12-23,delete,unit,,15012,1406201,Santa Baia,Santa Baia,,
+2013-01,2026-12-23,delete,unit,,15053,0208901,Ribeira de Creo,Ribeira de Creo,,
+2013-01,2026-12-23,delete,unit,,15053,0209201,Ribeira de Maio,Ribeira de Maio,,
+2013-01,2026-12-23,delete,unit,,15074,1215901,Calle-Pomar (A),Calle-Pomar (A),,
+2013-01,2026-12-23,delete,unit,,22066,0012001,Silves,Silves,,
+2013-01,2026-12-23,delete,unit,,23030,0005699,*Diseminado*,Chilluevar Vieja,,
+2013-01,2026-12-23,delete,unit,,23048,0001799,*Diseminado*,Bardazoso,,
+2013-01,2026-12-23,delete,unit,,24137,0004302,Barrio la Herrera,Saelices de Sabero,,
+2013-01,2026-12-23,delete,unit,,24137,0005602,Barrio Colominas,Sotillos de Sabero,,
+2013-01,2026-12-23,delete,unit,,25025,0006903,Val de Ruda,Salardu,,
+2013-01,2026-12-23,delete,unit,,27028,0304099,*Diseminado*,Camiño Da Costa,,
+2013-01,2026-12-23,delete,unit,,28110,0003899,*Diseminado*,Prado de Arriba Callejone,,
+2013-01,2026-12-23,delete,unit,,29025,0001799,*Diseminado*,Arroyo de la Miel-Benalma,,
+2013-01,2026-12-23,delete,unit,,29069,0013699,*Diseminado*,San Pedro Alcantara,,
+2013-01,2026-12-23,delete,unit,,31023,0007501,Mutilva Baja/Mutiloabeiti,Mutilva Baja/Mutiloabeiti,,
+2013-01,2026-12-23,delete,unit,,31023,0007599,*Diseminado*,Mutilva Baja/Mutiloabeiti,,
+2013-01,2026-12-23,delete,unit,,32081,0102199,*Diseminado*,Carretera (A),,
+2013-01,2026-12-23,delete,unit,,40122,0002299,Diseminado,Pinar Jardin,,
+2013-07,2026-12-23,create,unit,,01002,0005699,*Diseminado*,Baranbio,,
+2013-07,2026-12-23,create,unit,,01002,0006999,*Diseminado*,Delika,,
+2013-07,2026-12-23,create,unit,,01002,0007501,Larrinbe,Larrinbe,,
+2013-07,2026-12-23,create,unit,,01002,0008199,*Diseminado*,Lekamaña,,
+2013-07,2026-12-23,create,unit,,01002,0011501,Saratxo,Saratxo,,
+2013-07,2026-12-23,create,unit,,01002,0012099,*Diseminado*,Tertanga,,
+2013-07,2026-12-23,create,unit,,02003,0002210,Urbanizacion Huerta Monro,Albacete,,
+2013-07,2026-12-23,create,unit,,02003,0005610,Urbanizacion Aguacampada,Bacariza,,
+2013-07,2026-12-23,create,unit,,02003,0005611,Urbanizacion Centro,Bacariza,,
+2013-07,2026-12-23,create,unit,,02003,0005612,Urbanizacion El Palo,Bacariza,,
+2013-07,2026-12-23,create,unit,,02003,0015402,Urbanizacion Campoalegre,Torrecica (La),,
+2013-07,2026-12-23,create,unit,,11007,0010899,*Diseminado*,Cañillo (El),,
+2013-07,2026-12-23,create,unit,,11016,0002299,*Diseminado*,Costa Ballena,,
+2013-07,2026-12-23,create,unit,,12902,0005601,Mas del Pi,Mas del Pi,,
+2013-07,2026-12-23,create,unit,,15041,0119199,*Diseminado*,Xeriz,,
+2013-07,2026-12-23,create,unit,,15041,0120599,*Diseminado*,Igrexario (O),,
+2013-07,2026-12-23,create,unit,,15041,0205499,*Diseminado*,Xermaña,,
+2013-07,2026-12-23,create,unit,,15041,0408799,*Diseminado*,Igrexario (O),,
+2013-07,2026-12-23,create,unit,,15041,0415099,*Diseminado*,Sampaio,,
+2013-07,2026-12-23,create,unit,,15041,0417999,*Diseminado*,Vilarmaior,,
+2013-07,2026-12-23,create,unit,,15041,0506499,*Diseminado*,Igrexario (O),,
+2013-07,2026-12-23,create,unit,,15041,0513199,*Diseminado*,Sampantaion,,
+2013-07,2026-12-23,create,unit,,15041,0606399,*Diseminado*,Igrexario (O),,
+2013-07,2026-12-23,create,unit,,15041,0710199,*Diseminado*,Igrexario (O),,
+2013-07,2026-12-23,create,unit,,15041,0808399,*Diseminado*,Igrexario (O),,
+2013-07,2026-12-23,create,unit,,15041,0924099,*Diseminado*,Igrexario (O),,
+2013-07,2026-12-23,create,unit,,15041,1047499,*Diseminado*,Santabaia,,
+2013-07,2026-12-23,create,unit,,15041,1106599,*Diseminado*,Igrexario (O),,
+2013-07,2026-12-23,create,unit,,16085,0001799,*Diseminado*,Frontera (La),,
+2013-07,2026-12-23,create,unit,,17140,0019299,*Diseminado*,Cap de Creus,,
+2013-07,2026-12-23,create,unit,,17140,0020699,*Diseminado*,Serra de Rodes,,
+2013-07,2026-12-23,create,unit,,19132,0001799,*Diseminado*,Henche,,
+2013-07,2026-12-23,create,unit,,19218,0001799,*Diseminado*,Pinilla de Jadraque,,
+2013-07,2026-12-23,create,unit,,21043,0002299,*Diseminado*,Quejigo (El),,
+2013-07,2026-12-23,create,unit,,22199,0019299,*Diseminado*,Gillue,,
+2013-07,2026-12-23,create,unit,,23006,0002299,*Diseminado*,Arjona,,
+2013-07,2026-12-23,create,unit,,24175,0001799,*Diseminado*,Arcahueja,,
+2013-07,2026-12-23,create,unit,,24175,0003802,Quintas (Las),Corbillos de la Sobarriba,,
+2013-07,2026-12-23,create,unit,,24214,0007599,*Diseminado*,Villamejil,,
+2013-07,2026-12-23,create,unit,,25017,0003899,*Diseminado*,Araos,,
+2013-07,2026-12-23,create,unit,,27014,2209499,*Diseminado*,Trasmeilan,,
+2013-07,2026-12-23,create,unit,,27014,3407999,*Diseminado*,Muiños (Os),,
+2013-07,2026-12-23,create,unit,,29076,0001702,Mairena (La),Ojen,,
+2013-07,2026-12-23,create,unit,,31226,0002299,*Diseminado*,Añerdi Auzoa,,
+2013-07,2026-12-23,create,unit,,31226,0003899,*Diseminado*,Askin Auzoa,,
+2013-07,2026-12-23,create,unit,,31226,0004399,*Diseminado*,Bidasoa Ekialde Auzoa,,
+2013-07,2026-12-23,create,unit,,31226,0005699,*Diseminado*,Bidasoa Mendebalde Auzoa,,
+2013-07,2026-12-23,create,unit,,31226,0006999,*Diseminado*,Meaka Auzoa,,
+2013-07,2026-12-23,create,unit,,31226,0007599,*Diseminado*,Mendaur Auzoa,,
+2013-07,2026-12-23,create,unit,,31226,0008199,*Diseminado*,Aritzeder Auzoa,,
+2013-07,2026-12-23,create,unit,,32035,0803099,*Diseminado*,Frixe,,
+2013-07,2026-12-23,create,unit,,32035,0805899,*Diseminado*,Parteme,,
+2013-07,2026-12-23,create,unit,,32089,0601199,*Diseminado*,Prado,,
+2013-07,2026-12-23,create,unit,,33016,0712399,*Diseminado*,San Miguel de Quiloño,,
+2013-07,2026-12-23,create,unit,,33041,0605002,Hontamió,Vigo,,
+2013-07,2026-12-23,create,unit,,33047,0103701,Cerébanes,Cerébanes,,
+2013-07,2026-12-23,create,unit,,33047,0201599,*Diseminado*,Alevia,,
+2013-07,2026-12-23,create,unit,,33047,0301402,Zalce (La),Buelles,,
+2013-07,2026-12-23,create,unit,,33047,0701002,Serna (La),Bores,,
+2013-07,2026-12-23,create,unit,,33047,0702502,Lles,Robriguero,,
+2013-07,2026-12-23,create,unit,,33047,0703101,Tobes,Tobes,,
+2013-07,2026-12-23,create,unit,,35015,0008106,Urbanizacion El Granillo,Costa Calma,,
+2013-07,2026-12-23,create,unit,,36014,1115099,*Diseminado*,Framilo,,
+2013-07,2026-12-23,create,unit,,37360,0003899,*Diseminado*,Villar de Peralonso,,
+2013-07,2026-12-23,create,unit,,39090,0007599,*Diseminado*,Toporias,,
+2013-07,2026-12-23,create,unit,,40125,0001799,*Diseminado*,Matilla (La),,
+2013-07,2026-12-23,create,unit,,40163,0001799,*Diseminado*,Puebla de Pedraza,,
+2013-07,2026-12-23,create,unit,,42095,0006902,Urb. Las Camaretas,Golmayo,,
+2013-07,2026-12-23,create,unit,,43042,0009401,Puig (El),Puig (El),,
+2013-07,2026-12-23,create,unit,,43042,0010801,Rouredes (Les),Rouredes (Les),,
+2013-07,2026-12-23,create,unit,,43042,0011501,Suvians (Els),Suvians (Els),,
+2013-07,2026-12-23,create,unit,,43163,0008101,Mas Astor,Mas Astor,,
+2013-07,2026-12-23,create,unit,,43163,0009401,Mas Borràs,Mas Borràs,,
+2013-07,2026-12-23,create,unit,,43163,0010801,Masos (Els),Masos (Els),,
+2013-07,2026-12-23,create,unit,,44216,0002299,*Diseminado*,Campillo (El),,
+2013-07,2026-12-23,create,unit,,44216,0003899,*Diseminado*,Castralvo,,
+2013-07,2026-12-23,create,unit,,46089,0001702,Urb. El Pinar de Casinos,Casinos,,
+2013-07,2026-12-23,create,unit,,46178,0001721,Cabeç Bort,Naquera,,
+2013-07,2026-12-23,create,unit,,49152,0003899,*Diseminado*,Cernecina,,
+2013-07,2026-12-23,create,unit,,49152,0004399,*Diseminado*,Enillas (Las),,
+2013-07,2026-12-23,create,unit,,49152,0005699,*Diseminado*,Malillos,,
+2013-07,2026-12-23,create,unit,,49209,0003899,*Diseminado*,San Juan del Rebollar,,
+2013-07,2026-12-23,update,unit,,01042,0006999,*Diseminado*,Zudubiarte,*Diseminado*,Zudiviarte
+2013-07,2026-12-23,update,unit,,01055,0030401,Villanueva de Valdegovia,Villanueva de Valdegovia,Villanueva de Valdegovia,Villanueva Valdegovia(Cap
+2013-07,2026-12-23,update,unit,,01056,0003801,San Vicente de Arana,San Vicente de Arana/Done,San Vicente de Arana,San Vicente de Arana
+2013-07,2026-12-23,update,unit,,01056,0004301,Ullibarri-Arana/Uribarri-,Ullibarri-Arana/Uribarri-,Ullibarri-Arana,Ullibarri-Arana
+2013-07,2026-12-23,update,unit,,03012,0001704,Rellana (La),Algorfa,La Rellana,Algorfa
+2013-07,2026-12-23,update,unit,,03012,0001705,Crispin (Lo),Algorfa,Lo Crispin,Algorfa
+2013-07,2026-12-23,update,unit,,03048,0001703,Urbanizacion Santa Clara,Callosa D'En Sarria,Urb. Santa Clara,Callosa D'En Sarria
+2013-07,2026-12-23,update,unit,,03048,0001704,Urbanizacion Sierra Verde,Callosa D'En Sarria,Urb. Sierra Verde,Callosa D'En Sarria
+2013-07,2026-12-23,update,unit,,03048,0001705,Urbanizacion Almedia,Callosa D'En Sarria,Urb. Almedia,Callosa D'En Sarria
+2013-07,2026-12-23,update,unit,,03053,0001702,Campellos (Els),Castalla,Els Campellos,Castalla
+2013-07,2026-12-23,update,unit,,03089,0004301,Monóvar/Monòver,Monóvar/Monòver,Monovar,Monovar
+2013-07,2026-12-23,update,unit,,03089,0004302,Alquebla,Monóvar/Monòver,Alquebla,Monovar
+2013-07,2026-12-23,update,unit,,03089,0004399,*Diseminado*,Monóvar/Monòver,*Diseminado*,Monovar
+2013-07,2026-12-23,update,unit,,03092,0004301,Muro de Alcoy,Muro de Alcoy,Muro del Alcoy,Muro del Alcoy
+2013-07,2026-12-23,update,unit,,03092,0004399,*Diseminado*,Muro de Alcoy,*Diseminado*,Muro del Alcoy
+2013-07,2026-12-23,update,unit,,03098,0001702,Orxeta,Orxeta,Orcheta,Orcheta
+2013-07,2026-12-23,update,unit,,03098,0001703,Urbanizacion Bella Orxeta,Orxeta,Urbanizacion Bella Orchet,Orcheta
+2013-07,2026-12-23,update,unit,,03098,0001799,*Diseminado*,Orxeta,*Diseminado*,Orcheta
+2013-07,2026-12-23,update,unit,,03099,0008109,Urb.Blue Lagoon T2 Pau 27,Orihuela Costa,"Blue Lagoon, T-2 Y Pau 27",Orihuela Costa
+2013-07,2026-12-23,update,unit,,03099,0008110,Urb.Castillo D Juan Pau25,Orihuela Costa,Castillo de Don Juan Y Pa,Orihuela Costa
+2013-07,2026-12-23,update,unit,,03099,0008119,Balcones Y Los Altos (Los,Orihuela Costa,Los Balcones Y Los Altos,Orihuela Costa
+2013-07,2026-12-23,update,unit,,04902,0008101,San Agustín,San Agustín,San Agustin,San Agustin
+2013-07,2026-12-23,update,unit,,04902,0008199,*Diseminado*,San Agustín,*Diseminado*,San Agustin
+2013-07,2026-12-23,update,unit,,04902,0009401,Redonda (La),Santa María del Águila,Redonda (La),Santa Maria del Aguila
+2013-07,2026-12-23,update,unit,,04902,0009402,Santa María del Águila,Santa María del Águila,Santa Maria del Aguila,Santa Maria del Aguila
+2013-07,2026-12-23,update,unit,,04902,0009499,*Diseminado*,Santa María del Águila,*Diseminado*,Santa Maria del Aguila
+2013-07,2026-12-23,update,unit,,05240,0003801,Las Lastras,Las Lastras,Lastras (Las),Lastras (Las)
+2013-07,2026-12-23,update,unit,,10013,0001701,Aldea del Obispo,Aldea del Obispo (La),Aldea del Obispo,Aldea del Obispo
+2013-07,2026-12-23,update,unit,,10013,0001799,*Diseminado*,Aldea del Obispo (La),*Diseminado*,Aldea del Obispo
+2013-07,2026-12-23,update,unit,,10016,0001701,Aldehuela del Jerte,Aldehuela de Jerte,Aldehuela del Jerte,Aldehuela del Jerte
+2013-07,2026-12-23,update,unit,,10016,0001799,,Aldehuela de Jerte,,Aldehuela del Jerte
+2013-07,2026-12-23,update,unit,,10017,0003801,Calera (La),Calera (La),La Calera (Nucleo),Calera (La)
+2013-07,2026-12-23,update,unit,,10045,0002201,Estacion (La),Estacion (La),Estacion la,Estacion (La)
+2013-07,2026-12-23,update,unit,,10081,0001701,Gargüera,Gargüera,Garguera,Gargüera
+2013-07,2026-12-23,update,unit,,10135,0005601,Gasco (El),Gasco (El),Gasco(El),Gasco (El)
+2013-07,2026-12-23,update,unit,,10167,0001701,Bronco (El),Bronco (El),Bronco(El,Bronco (El)
+2013-07,2026-12-23,update,unit,,10203,0003803,Molinos (Los),Casiñas (Las),Molinos(Los),Casiñas (Las)
+2013-07,2026-12-23,update,unit,,10203,0005601,Fontañera (La),Fontañera (La),Fontañera(La),Fontañera (La)
+2013-07,2026-12-23,update,unit,,10203,0006901,Huertas de Cansa (Las),Huertas de Cansa (Las),Huertas de Cansa(Las),Huertas de Cansa (Las)
+2013-07,2026-12-23,update,unit,,10203,0008101,Lanchuelas (Las),Lanchuelas (Las),Lanchuelas(Las),Lanchuelas (Las)
+2013-07,2026-12-23,update,unit,,10903,0002299,*Diseminado*,Rincón (El),*Diseminado*,El Rincón
+2013-07,2026-12-23,update,unit,,15041,0811701,Paiosaco,Paiosaco,Payosaco,Payosaco
+2013-07,2026-12-23,update,unit,,15041,1001499,*Diseminado*,Abeleira de Bocixa (A),*Diseminado*,Abeleira de Bocija
+2013-07,2026-12-23,update,unit,,15041,1206401,Laracha (A),Laracha (A),Laracha,Laracha
+2013-07,2026-12-23,update,unit,,15048,0303599,*Diseminado*,Escorial (O),*Diseminado*,Escurial
+2013-07,2026-12-23,update,unit,,15048,0304099,*Diseminado*,Fontao (O),*Diseminado*,Fontao
+2013-07,2026-12-23,update,unit,,15048,0305399,*Diseminado*,Lameira (A),*Diseminado*,Lameira
+2013-07,2026-12-23,update,unit,,15048,0306699,*Diseminado*,Parruchas (As),*Diseminado*,Parruchas
+2013-07,2026-12-23,update,unit,,15048,0307299,*Diseminado*,Pedrosas (As),*Diseminado*,Pedrosas
+2013-07,2026-12-23,update,unit,,15048,0309199,*Diseminado*,Torrelonga (A),*Diseminado*,Torrelonga
+2013-07,2026-12-23,update,unit,,15048,0310599,*Diseminado*,Xuncal (O),*Diseminado*,Xuncal
+2013-07,2026-12-23,update,unit,,15078,0309101,Sigüeiro,Sigüeiro,Sigueiro,Sigueiro
+2013-07,2026-12-23,update,unit,,17091,0002299,*Diseminado*,Feitús,*Diseminado*,Faitus
+2013-07,2026-12-23,update,unit,,17093,0001701,Hostalets (Els),Hostalets (Els),Hostalets-Nucli,Hostalets
+2013-07,2026-12-23,update,unit,,17093,0001799,*Diseminado*,Hostalets (Els),*Diseminado*,Hostalets
+2013-07,2026-12-23,update,unit,,17093,0002201,Llers,Llers,Llers-Nucli,Llers
+2013-07,2026-12-23,update,unit,,17093,0003801,Poble Nou,Poble Nou,Poble Nou-Nucli,Poble Nou
+2013-07,2026-12-23,update,unit,,17093,0004301,Vall (La),Vall (La),La Vall-Nucli,La Vall
+2013-07,2026-12-23,update,unit,,17093,0004399,*Diseminado*,Vall (La),*Diseminado*,La Vall
+2013-07,2026-12-23,update,unit,,17103,0005601,Urbanització Mas Altaba,Urbanització Mas Altaba,Urbanitzacio Mas Altaba,Mas Altaba
+2013-07,2026-12-23,update,unit,,17103,0006901,Maçanet de la Selva,Maçanet de la Selva,Maçanet de la Selva - Nuc,Maçanet de la Selva - Nuc
+2013-07,2026-12-23,update,unit,,17103,0007501,Urb Maçanet Residen Park,Urb Maçanet Residen Park,Urbanitzacio Massanet Res,Maçanet Residencial Park
+2013-07,2026-12-23,update,unit,,17103,0009401,Urbanització El Molí,Urbanització El Molí,Urbanitzacio El Moli,Moli (El)
+2013-07,2026-12-23,update,unit,,17103,0010801,Urb Pantans de Montbarbat,Urb Pantans de Montbarbat,Urbanitzacio Pantans de M,Pantans de Montbarbat (El
+2013-07,2026-12-23,update,unit,,17103,0012099,*Diseminado*,Puig Marí,*Diseminado*,Puig-Mari
+2013-07,2026-12-23,update,unit,,17103,0015401,Pol Industrial Puigtió,Pol Industrial Puigtió,Poligon Industrial Puigti,Poligon Industrial Puigti
+2013-07,2026-12-23,update,unit,,17105,0001799,*Diseminado*,Brugueroles,*Diseminado*,Burgueroles
+2013-07,2026-12-23,update,unit,,17140,0012004,S'Aranella,Port de la Selva (El),S'Arnella,Port de la Selva (El)
+2013-07,2026-12-23,update,unit,,17160,0004301,Punta Brava,Punta Brava,Puntabrava,Punta Brava
+2013-07,2026-12-23,update,unit,,17189,0002299,*Diseminado*,Plademont,*Diseminado*,Pladamont
+2013-07,2026-12-23,update,unit,,17189,0003899,*Diseminado*,Pladevall,*Diseminado*,Pladavall
+2013-07,2026-12-23,update,unit,,17210,0001701,Montiró,Montiró,Montiro,Montiro
+2013-07,2026-12-23,update,unit,,17210,0001799,*Diseminado*,Montiró,*Diseminado*,Montiro
+2013-07,2026-12-23,update,unit,,17210,0002202,Mas Gros,Pelacalç,Urbanit. Mas Gros,Pelacalç
+2013-07,2026-12-23,update,unit,,17210,0003801,Can Jordi,Saldet,Can Jordi (Urb),Saldet
+2013-07,2026-12-23,update,unit,,17210,0003802,Saldet,Saldet,Saldet Nucli,Saldet
+2013-07,2026-12-23,update,unit,,17210,0004302,Nucli Ventallo,Ventalló,Nucli Ventallo,Ventallo
+2013-07,2026-12-23,update,unit,,17210,0004399,*Diseminado*,Ventalló,*Diseminado*,Ventallo
+2013-07,2026-12-23,update,unit,,17210,0005601,Vila-Robau,Vila-Robau,Nucli Vila-Robau,Vila-Robau
+2013-07,2026-12-23,update,unit,,17210,0006902,Valveralla,Valveralla,Valver. Nucli,Valveralla
+2013-07,2026-12-23,update,unit,,17210,0007501,Arbre Sec (L'),Arbre Sec (L'),Nucli L'Arbre Sec,Arbre Sec (L')
+2013-07,2026-12-23,update,unit,,17210,0008101,Masos (Els),Els Masos,(Nucli) Els Masos,Els Masos
+2013-07,2026-12-23,update,unit,,18149,0001701,Villa de Otura,Villa de Otura,Otura,Otura
+2013-07,2026-12-23,update,unit,,18149,0001799,*Diseminado*,Villa de Otura,*Diseminado*,Otura
+2013-07,2026-12-23,update,unit,,20035,0004399,*Diseminado*,Aratz-Matxinbenta,*Diseminado*,Matximenta
+2013-07,2026-12-23,update,unit,,20035,0006901,Anduaga (Santa Lutzia),Anduaga (Santa Lutzia),Santa Lutzi-Anduaga,Santa Lutzi-Anduaga
+2013-07,2026-12-23,update,unit,,20035,0006999,*Diseminado*,Anduaga (Santa Lutzia),*Diseminado*,Santa Lutzi-Anduaga
+2013-07,2026-12-23,update,unit,,20066,0001799,*Diseminado*,Artzalluz,*Diseminado*,Artzailuz
+2013-07,2026-12-23,update,unit,,20066,0007599,*Diseminado*,Argisain (Santa Marina),*Diseminado*,Santa Marina
+2013-07,2026-12-23,update,unit,,24021,0012001,Poblado del Pantano del P,Poblado del Pantano del P,Poblado del Pantano del P,Pantano del Poblado del P
+2013-07,2026-12-23,update,unit,,24190,0002201,Valverde-Enrique,Valverde-Enrique,Valverde Enrique,Valverde Enrique
+2013-07,2026-12-23,update,unit,,25140,0018999,*Diseminado*,Seix,*Diseminado*,Sex
+2013-07,2026-12-23,update,unit,,28092,0004301,Parque Guadarrama,Parque Guadarrama,Rio Guadarrama,Rio Guadarrama
+2013-07,2026-12-23,update,unit,,30030,2202205,Lo Santiago,Tercia (La),Trampolin (El),Tercia (La)
+2013-07,2026-12-23,update,unit,,31008,0001701,Aguilar de Codés,Aguilar de Codés,Aguilar de Codes,Aguilar de Codes
+2013-07,2026-12-23,update,unit,,31008,0001799,*Diseminado*,Aguilar de Codés,*Diseminado*,Aguilar de Codes
+2013-07,2026-12-23,update,unit,,31065,0002201,Estación (La),Estación (La),Estacion (La),Estacion (La)
+2013-07,2026-12-23,update,unit,,31065,0002299,*Diseminado*,Estación (La),*Diseminado*,Estacion (La)
+2013-07,2026-12-23,update,unit,,31072,0001701,Cintruénigo,Cintruénigo,Cintruenigo,Cintruenigo
+2013-07,2026-12-23,update,unit,,31072,0001799,*Diseminado*,Cintruénigo,*Diseminado*,Cintruenigo
+2013-07,2026-12-23,update,unit,,31076,0001701,Astráin,Astráin,Astrain,Astrain
+2013-07,2026-12-23,update,unit,,31076,0005601,Gazólaz,Gazólaz,Gazolaz,Gazolaz
+2013-07,2026-12-23,update,unit,,31076,0005699,*Diseminado*,Gazólaz,*Diseminado*,Gazolaz
+2013-07,2026-12-23,update,unit,,31076,0006999,*Diseminado*,Guenduláin,*Diseminado*,Guendulain
+2013-07,2026-12-23,update,unit,,31076,0008101,Muru-Astráin,Muru-Astráin,Muru-Astrain,Muru-Astrain
+2013-07,2026-12-23,update,unit,,31076,0008199,*Diseminado*,Muru-Astráin,*Diseminado*,Muru-Astrain
+2013-07,2026-12-23,update,unit,,31076,0009401,Paternáin,Paternáin,Paternain,Paternain
+2013-07,2026-12-23,update,unit,,31076,0009499,*Diseminado*,Paternáin,*Diseminado*,Paternain
+2013-07,2026-12-23,update,unit,,31076,0010899,*Diseminado*,Sagüés,*Diseminado*,Sagues
+2013-07,2026-12-23,update,unit,,31088,0003899,*Diseminado*,Guerendiáin,*Diseminado*,Guerendiain
+2013-07,2026-12-23,update,unit,,31088,0004301,Imárcoain,Imárcoain,Imarcoain,Imarcoain
+2013-07,2026-12-23,update,unit,,31088,0004399,*Diseminado*,Imárcoain,*Diseminado*,Imarcoain
+2013-07,2026-12-23,update,unit,,31088,0005601,Noáin,Noáin,Noain,Noain
+2013-07,2026-12-23,update,unit,,31088,0005699,*Diseminado*,Noáin,*Diseminado*,Noain
+2013-07,2026-12-23,update,unit,,31088,0006901,Óriz,Óriz,Oriz,Oriz
+2013-07,2026-12-23,update,unit,,31088,0006999,*Diseminado*,Óriz,*Diseminado*,Oriz
+2013-07,2026-12-23,update,unit,,31088,0009401,Yárnoz,Yárnoz,Yarnoz,Yarnoz
+2013-07,2026-12-23,update,unit,,31088,0009499,*Diseminado*,Yárnoz,*Diseminado*,Yarnoz
+2013-07,2026-12-23,update,unit,,31097,0001701,Estella-Lizarra,Estella-Lizarra,Estella O Lizarra,Estella O Lizarra
+2013-07,2026-12-23,update,unit,,31114,0001701,Garínoain,Garínoain,Garinoain,Garinoain
+2013-07,2026-12-23,update,unit,,31114,0001799,*Diseminado*,Garínoain,*Diseminado*,Garinoain
+2013-07,2026-12-23,update,unit,,31131,0006901,Zia,Zia,Cia,Cia
+2013-07,2026-12-23,update,unit,,31139,0002201,Gastiáin,Gastiáin,Gastiain,Gastiain
+2013-07,2026-12-23,update,unit,,31139,0003801,Narcué,Narcué,Narcue,Narcue
+2013-07,2026-12-23,update,unit,,31141,0001701,Lapoblación,Lapoblación,Lapoblacion,Lapoblacion
+2013-07,2026-12-23,update,unit,,31155,0001701,Liédena,Liédena,Liedena,Liedena
+2013-07,2026-12-23,update,unit,,31155,0001799,*Diseminado*,Liédena,*Diseminado*,Liedena
+2013-07,2026-12-23,update,unit,,31162,0001701,Marañón,Marañón,Marañon,Marañon
+2013-07,2026-12-23,update,unit,,31162,0001799,*Diseminado*,Marañón,*Diseminado*,Marañon
+2013-07,2026-12-23,update,unit,,31164,0001701,Mélida,Mélida,Melida,Melida
+2013-07,2026-12-23,update,unit,,31175,0001799,*Diseminado*,Cábrega,*Diseminado*,Cabrega
+2013-07,2026-12-23,update,unit,,31193,0002201,Artázcoz,Artázcoz,Artazcoz,Artazcoz
+2013-07,2026-12-23,update,unit,,31193,0003801,Asiáin,Asiáin,Asiain,Asiain
+2013-07,2026-12-23,update,unit,,31193,0003899,*Diseminado*,Asiáin,*Diseminado*,Asiain
+2013-07,2026-12-23,update,unit,,31193,0007501,Lizasoáin,Lizasoáin,Lizasoain,Lizasoain
+2013-07,2026-12-23,update,unit,,31193,0007599,*Diseminado*,Lizasoáin,*Diseminado*,Lizasoain
+2013-07,2026-12-23,update,unit,,31238,0002201,Unzué/Untzue,Unzué/Untzue,Unzue,Unzue
+2013-07,2026-12-23,update,unit,,32006,1002901,Campinas,Campinas (As),Campinas,Campinas
+2013-07,2026-12-23,update,unit,,32019,0501201,Carballiño (O),Carballiño (O),Carballiño,Carballiño
+2013-07,2026-12-23,update,unit,,32023,0401301,Castro de Caldelas (O),Castro de Caldelas (O),Castro de Caldelas (O),Castro de Caldelas (O) (C
+2013-07,2026-12-23,update,unit,,32030,0103701,Terracha (A),Terracha (A),Terrachan (A),Terrachan (A)
+2013-07,2026-12-23,update,unit,,32049,0605001,Santiago Da Medorra,Santiago Da Medorra,Santiago Da Medorr,Santiago Da Medorr
+2013-07,2026-12-23,update,unit,,32049,1103499,*Diseminado*,Graña de Seoane (A),*Diseminado*,Graña de Seoane (A
+2013-07,2026-12-23,update,unit,,32049,1302601,Montederramo,Montederramo,Montederramo,Montederramo (Capi
+2013-07,2026-12-23,update,unit,,33047,0103799,*Diseminado*,Cerébanes,*Diseminado*,Cerebanes
+2013-07,2026-12-23,update,unit,,36006,0401399,*Diseminado*,Abelleira (A),*Diseminado*,"Abelleira, A"
+2013-07,2026-12-23,update,unit,,36006,0511001,Quintans (As),Quintans (As),"Quintans, As","Quintans, As"
+2013-07,2026-12-23,update,unit,,36017,0602601,Bruñido E Cacharela,Bruñido E Cacharela,Bruñido E Cacharela (A),Bruñido E Cacharela (A)
+2013-07,2026-12-23,update,unit,,36017,0602699,*Diseminado*,Bruñido E Cacharela,*Diseminado*,Bruñido E Cacharela (A)
+2013-07,2026-12-23,update,unit,,36026,0502701,Barda Mogor Perez Crespo,Barda Mogor Perez Crespo,Barriada Mogor Perez Cre,Barriada Mogor Perez Cre
+2013-07,2026-12-23,update,unit,,36032,0101601,Apedrado (O),Apedrado (O),"Apedrado, O","Apedrado, O"
+2013-07,2026-12-23,update,unit,,36032,0104299,*Diseminado*,Castriño (O),*Diseminado*,"Castriño, O"
+2013-07,2026-12-23,update,unit,,36032,0105599,*Diseminado*,Outeiro (O),*Diseminado*,"Outeiro, O"
+2013-07,2026-12-23,update,unit,,36032,0106801,Picota (A),Picota (A),"Picota, A","Picota, A"
+2013-07,2026-12-23,update,unit,,36032,0109399,*Diseminado*,Rozavella (A),*Diseminado*,"Rozavella, A"
+2013-07,2026-12-23,update,unit,,36032,0114099,*Diseminado*,Chan (A),*Diseminado*,"Chan, A"
+2013-07,2026-12-23,update,unit,,36032,0301499,*Diseminado*,Muiño (O),*Diseminado*,"Muiño, O"
+2013-07,2026-12-23,update,unit,,36032,0304099,*Diseminado*,Espedregueira (A),*Diseminado*,"Espedregueira, A"
+2013-07,2026-12-23,update,unit,,36032,0401301,Casal (O),Casal (O),"Casal, O","Casal, O"
+2013-07,2026-12-23,update,unit,,36032,0405201,Penagrande (A),Penagrande (A),"Penagrande, A","Penagrande, A"
+2013-07,2026-12-23,update,unit,,36032,0501299,*Diseminado*,Aldea Da Fonte (A),*Diseminado*,"Aldea Da Fonte, A"
+2013-07,2026-12-23,update,unit,,36032,0504801,Igrexa (A),Igrexa (A),"Igrexa, A","Igrexa, A"
+2013-07,2026-12-23,update,unit,,36032,0505199,*Diseminado*,Peroxa (A),*Diseminado*,"Peroxa, A"
+2013-07,2026-12-23,update,unit,,36032,0507001,Souto (O),Souto (O),"Souto, O","Souto, O"
+2013-07,2026-12-23,update,unit,,36032,0601199,*Diseminado*,Cerdeiras (As),*Diseminado*,"Cerdeiras, As"
+2013-07,2026-12-23,update,unit,,36032,0702501,Bouza (A),Bouza (A),"Bouza, A","Bouza, A"
+2013-07,2026-12-23,update,unit,,36032,0703199,*Diseminado*,Casiñas (As),*Diseminado*,"Casiñas, As"
+2013-07,2026-12-23,update,unit,,36032,0704601,Igrexa (A),Igrexa (A),"Igrexa, A","Igrexa, A"
+2013-07,2026-12-23,update,unit,,36032,0705999,*Diseminado*,Laxe (A),*Diseminado*,"Laxe, A"
+2013-07,2026-12-23,update,unit,,36032,0706299,*Diseminado*,Lameiro (O),*Diseminado*,"Lameiro, O"
+2013-07,2026-12-23,update,unit,,36032,0708401,Pontellas (As),Pontellas (As),"Pontellas, As","Pontellas, As"
+2013-07,2026-12-23,update,unit,,36032,0710199,*Diseminado*,Teixugueiras (As),*Diseminado*,"Teixugueiras, As"
+2013-07,2026-12-23,update,unit,,36032,0801999,*Diseminado*,Batan (O),*Diseminado*,"Batan, O"
+2013-07,2026-12-23,update,unit,,36032,0802499,*Diseminado*,Vexildo (O),*Diseminado*,"Vexildo, O"
+2013-07,2026-12-23,update,unit,,36032,0803099,*Diseminado*,Bouza (A),*Diseminado*,"Bouza, A"
+2013-07,2026-12-23,update,unit,,36032,0804501,Calvo (O),Calvo (O),"Calvo, O","Calvo, O"
+2013-07,2026-12-23,update,unit,,36032,0806199,*Diseminado*,Fontaiña (A),*Diseminado*,"Fontaiña, A"
+2013-07,2026-12-23,update,unit,,36032,0807799,*Diseminado*,Laxes (As),*Diseminado*,"Laxes, As"
+2013-07,2026-12-23,update,unit,,36032,0808399,*Diseminado*,Pallota (A),*Diseminado*,"Pallota, A"
+2013-07,2026-12-23,update,unit,,36032,0809699,*Diseminado*,Pasada (A),*Diseminado*,"Pasada, A"
+2013-07,2026-12-23,update,unit,,36032,0810001,Pazo (O),Pazo (O),"Pazo, O","Pazo, O"
+2013-07,2026-12-23,update,unit,,36032,0901801,Albergueria (A),Albergueria (A),"Albergueria, A","Albergueria, A"
+2013-07,2026-12-23,update,unit,,36032,0902301,Barosela (A),Barosela (A),"Barosela, A","Barosela, A"
+2013-07,2026-12-23,update,unit,,36032,0904401,Cortiñas (As),Cortiñas (As),"Cortiñas, As","Cortiñas, As"
+2013-07,2026-12-23,update,unit,,36032,0905701,Covelo (O),Covelo (O),"Covelo, O","Covelo, O"
+2013-07,2026-12-23,update,unit,,36032,0906099,*Diseminado*,Chociña (A),*Diseminado*,"Chociña, A"
+2013-07,2026-12-23,update,unit,,36032,0908299,*Diseminado*,Rio (O),*Diseminado*,"Rio, O"
+2013-07,2026-12-23,update,unit,,36032,0914201,Buelo (O),Buelo (O),"Buelo, O","Buelo, O"
+2013-07,2026-12-23,update,unit,,36034,0220401,Santa Eulalia,Santa Eulalia,Sta Eulalia de Batallans,Sta Eulalia de Batallans
+2013-07,2026-12-23,update,unit,,36044,0101699,*Diseminado*,Cagaxol (O),*Diseminado*,"Cagaxol, O"
+2013-07,2026-12-23,update,unit,,36044,0104299,*Diseminado*,Couto (O),*Diseminado*,"Couto, O"
+2013-07,2026-12-23,update,unit,,36044,0113599,*Diseminado*,Toxa (A),*Diseminado*,"Toxa, A"
+2013-07,2026-12-23,update,unit,,37008,0005601,Pinar de Alba (El),Pinar de Alba (El),Pinar Alba (El),Pinar de Alba (El)
+2013-07,2026-12-23,update,unit,,37069,0002201,Calvarrasa de Abajo,Calvarrasa de Abajo,Calvarrasa Abajo,Calvarrasa de Abajo
+2013-07,2026-12-23,update,unit,,37203,0004301,Monterrubio de la Sierra,Monterrubio de la Sierra,Monterrubio Sierra,Monterrubio de la Sierra
+2013-07,2026-12-23,update,unit,,37209,0001702,Urbanizacion la Carreta,Alizaces,Urbanizacion Carreta,Alizaces
+2013-07,2026-12-23,update,unit,,37209,0009499,*Diseminado*,San Cristobal de Monte Ag,*Diseminado*,S Cristobal Monte Agudo
+2013-07,2026-12-23,update,unit,,37209,0010801,Santo Tome de Rozados,Santo Tome de Rozados,Sto Tome Rozados,Santo Tome de Rozados
+2013-07,2026-12-23,update,unit,,37230,0002201,Carrascal de Pericalvo,Carrascal de Pericalvo,Carrascal Pericalvo,Carrascal de Pericalvo
+2013-07,2026-12-23,update,unit,,37237,0008101,Pedrosillo de Los Aires,Pedrosillo de Los Aires,Pedrosillo Aires,Pedrosillo de Los Aires
+2013-07,2026-12-23,update,unit,,37261,0002201,Puente del Congosto,Puente del Congosto,Puente Congosto,Puente del Congosto
+2013-07,2026-12-23,update,unit,,37322,0006901,Urbanizacion El Encinar,Urbanizacion El Encinar,Urbanizacion Encinar,Urbanizacion El Encinar
+2013-07,2026-12-23,update,unit,,37322,0007501,Urbanizacion Los Cisnes,Urbanizacion Los Cisnes,Urbanizacion Cisnes,Urbanizacion Los Cisnes
+2013-07,2026-12-23,update,unit,,37322,0010801,Urbanizacion Alba Nova,Urbanizacion Alba Nova,Urbanizacion Alba Nova(Nu,Urbanizacion Alba Nova
+2013-07,2026-12-23,update,unit,,38041,0002208,Sauzal (El),Sauzal (El),Sauzal,Sauzal
+2013-07,2026-12-23,update,unit,,38041,0002209,Costa (La),Sauzal (El),Costa (La),Sauzal
+2013-07,2026-12-23,update,unit,,38041,0002210,Montillo (El),Sauzal (El),Montillo (El),Sauzal
+2013-07,2026-12-23,update,unit,,38044,0005601,Tanque (El),Tanque (El),El Tanque,Tanque (El)
+2013-07,2026-12-23,update,unit,,39020,0003801,Castro-Urdiales,Castro-Urdiales,Castro-Urdiales,Castro Urdiales
+2013-07,2026-12-23,update,unit,,43013,0003809,Sant Jorge de Alfama,Ametlla de Mar (L'),S. Jorge de Alfama,Ametlla de Mar (L')
+2013-07,2026-12-23,update,unit,,43043,0015401,Mas de Cosme,Mas de Cosme,Mas de Cosme,
+2013-07,2026-12-23,update,unit,,43057,0001701,Febró (La),Febró (La),Febro (La),Febro (La)
+2013-07,2026-12-23,update,unit,,43057,0001799,*Diseminado*,Febró (La),*Diseminado*,Febro (La)
+2013-07,2026-12-23,update,unit,,43102,0001701,Paüls,Paüls,Pauls,Pauls
+2013-07,2026-12-23,update,unit,,43102,0001799,*Diseminado*,Paüls,*Diseminado*,Pauls
+2013-07,2026-12-23,update,unit,,43126,0005601,Urb Residencial la Riera,Urb Residencial la Riera,Urb. Residencial la Riera,Urb. Residencial la Riera
+2013-07,2026-12-23,update,unit,,43131,0001701,Merymar,Roda de Berà,Merymar,Roda de Bara
+2013-07,2026-12-23,update,unit,,43131,0001702,Roda de Berà,Roda de Berà,Roda de Bara,Roda de Bara
+2013-07,2026-12-23,update,unit,,43131,0001703,Torres (Les),Roda de Berà,Torres (Les),Roda de Bara
+2013-07,2026-12-23,update,unit,,43131,0001704,Pol. Industrial L'Avenar,Roda de Berà,Pol. Industrial L'Avenar,Roda de Bara
+2013-07,2026-12-23,update,unit,,43131,0001799,*Diseminado*,Roda de Berà,*Diseminado*,Roda de Bara
+2013-07,2026-12-23,update,unit,,45068,0001701,Garciotum,Garciotum,Garciotun,Garciotun
+2013-07,2026-12-23,update,unit,,45068,0001799,*Diseminado*,Garciotum,*Diseminado*,Garciotun
+2013-07,2026-12-23,update,unit,,46204,0001701,Cabes Bort,Puig de Santa Maria (El),Cabes Bort,Puig
+2013-07,2026-12-23,update,unit,,46204,0001702,Playa,Puig de Santa Maria (El),Playa,Puig
+2013-07,2026-12-23,update,unit,,46204,0001703,Puig de Santa Maria (El),Puig de Santa Maria (El),Puig,Puig
+2013-07,2026-12-23,update,unit,,46204,0001799,*Diseminado*,Puig de Santa Maria (El),*Diseminado*,Puig
+2013-07,2026-12-23,update,unit,,48025,0001799,*Diseminado*,Ametzola,*Diseminado*,Amezola
+2013-07,2026-12-23,update,unit,,48025,0004399,*Diseminado*,Argiñao,*Diseminado*,Argiñano
+2013-07,2026-12-23,update,unit,,48025,0005699,*Diseminado*,Areiltza-Olatzar,*Diseminado*,Ariltza-Olatzar
+2013-07,2026-12-23,update,unit,,48058,0005699,*Diseminado*,Berano Nagusia,*Diseminado*,Berano Nagusi
+2013-07,2026-12-23,update,unit,,48058,0008199,*Diseminado*,Berano Txikia,*Diseminado*,Berano Txiki
+2013-07,2026-12-23,update,unit,,48066,0001701,Andra Mari,Andra Mari,Andra-Mari,Andra-Mari
+2013-07,2026-12-23,update,unit,,48066,0001799,*Diseminado*,Andra Mari,*Diseminado*,Andra-Mari
+2013-07,2026-12-23,update,unit,,48075,0001799,*Diseminado*,Arbaitza,*Diseminado*,Arbaiza
+2013-07,2026-12-23,update,unit,,48075,0006901,Albizuelexaga (San Martin,Albizuelexaga (San Martin,San Martin,San Martin
+2013-07,2026-12-23,update,unit,,48075,0006999,*Diseminado*,Albizuelexaga (San Martin,*Diseminado*,San Martin
+2013-07,2026-12-23,update,unit,,48076,0003899,*Diseminado*,Abiña Andoni Deuna,*Diseminado*,Abiñako Andoni Deunaren
+2013-07,2026-12-23,create,zipcode_municipality,00045,45165,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,00298,50209,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,00412,43147,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,04450,04050,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,04721,04102,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,05146,05013,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,07730,07037,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,08283,08060,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,08517,08188,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,08585,08131,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,09163,09312,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,11520,11010,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,13179,13015,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,14450,14042,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,15884,15060,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,17227,17227,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,17532,08131,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,18016,18087,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,21280,21046,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,21600,21054,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,21700,21013,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,22588,22053,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,28222,28049,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,28342,28161,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,28924,28047,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,29193,29067,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,29612,29076,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,33570,33041,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,34470,34062,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,35628,35031,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,35629,35015,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,39178,39037,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,41500,41091,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,46909,46244,,,,,
+2013-07,2026-12-23,create,zipcode_municipality,70702,07032,,,,,
+2013-07,2026-12-23,create,zipcode_unit,00045,45165,0005601,,,,
+2013-07,2026-12-23,create,zipcode_unit,00298,50209,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,00412,43147,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,01450,01002,0005699,,,,
+2013-07,2026-12-23,create,zipcode_unit,01450,01002,0008199,,,,
+2013-07,2026-12-23,create,zipcode_unit,01468,01002,0006999,,,,
+2013-07,2026-12-23,create,zipcode_unit,01468,01002,0007501,,,,
+2013-07,2026-12-23,create,zipcode_unit,01468,01002,0011501,,,,
+2013-07,2026-12-23,create,zipcode_unit,01468,01002,0012099,,,,
+2013-07,2026-12-23,create,zipcode_unit,02008,02003,0002210,,,,
+2013-07,2026-12-23,create,zipcode_unit,02099,02003,0005610,,,,
+2013-07,2026-12-23,create,zipcode_unit,02099,02003,0005611,,,,
+2013-07,2026-12-23,create,zipcode_unit,02099,02003,0005612,,,,
+2013-07,2026-12-23,create,zipcode_unit,02099,02003,0015402,,,,
+2013-07,2026-12-23,create,zipcode_unit,03191,03902,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,04450,04050,0010899,,,,
+2013-07,2026-12-23,create,zipcode_unit,04721,04102,0006902,,,,
+2013-07,2026-12-23,create,zipcode_unit,05146,05013,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,07630,07013,0003801,,,,
+2013-07,2026-12-23,create,zipcode_unit,07630,07013,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,07690,07057,0005699,,,,
+2013-07,2026-12-23,create,zipcode_unit,07714,07032,0010801,,,,
+2013-07,2026-12-23,create,zipcode_unit,07730,07037,0002202,,,,
+2013-07,2026-12-23,create,zipcode_unit,07800,07054,0002202,,,,
+2013-07,2026-12-23,create,zipcode_unit,07817,07048,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,08243,08113,0003801,,,,
+2013-07,2026-12-23,create,zipcode_unit,08283,08060,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,08517,08188,0002299,,,,
+2013-07,2026-12-23,create,zipcode_unit,08585,08131,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,08585,08131,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,09163,09312,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,11393,11007,0006999,,,,
+2013-07,2026-12-23,create,zipcode_unit,11393,11007,0010899,,,,
+2013-07,2026-12-23,create,zipcode_unit,11520,11010,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,11550,11016,0002299,,,,
+2013-07,2026-12-23,create,zipcode_unit,12130,12902,0005601,,,,
+2013-07,2026-12-23,create,zipcode_unit,12460,12140,0005699,,,,
+2013-07,2026-12-23,create,zipcode_unit,12529,12082,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,13179,13015,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,13580,13015,0007599,,,,
+2013-07,2026-12-23,create,zipcode_unit,14450,14042,0006901,,,,
+2013-07,2026-12-23,create,zipcode_unit,14512,14056,0002201,,,,
+2013-07,2026-12-23,create,zipcode_unit,14700,14049,0003801,,,,
+2013-07,2026-12-23,create,zipcode_unit,14700,14049,0003802,,,,
+2013-07,2026-12-23,create,zipcode_unit,14700,14049,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,14700,14049,0004301,,,,
+2013-07,2026-12-23,create,zipcode_unit,14700,14049,0004399,,,,
+2013-07,2026-12-23,create,zipcode_unit,14700,14049,0007501,,,,
+2013-07,2026-12-23,create,zipcode_unit,14700,14049,0007599,,,,
+2013-07,2026-12-23,create,zipcode_unit,14700,14049,0012001,,,,
+2013-07,2026-12-23,create,zipcode_unit,14700,14049,0012099,,,,
+2013-07,2026-12-23,create,zipcode_unit,14880,14039,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,15105,15041,0205499,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,0408799,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,0415099,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,0417999,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,0506499,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,0513199,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,0710199,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,0808399,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,0924099,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,1047499,,,,
+2013-07,2026-12-23,create,zipcode_unit,15145,15041,1106599,,,,
+2013-07,2026-12-23,create,zipcode_unit,15146,15041,0119199,,,,
+2013-07,2026-12-23,create,zipcode_unit,15146,15041,0120599,,,,
+2013-07,2026-12-23,create,zipcode_unit,15146,15041,0606399,,,,
+2013-07,2026-12-23,create,zipcode_unit,15173,15058,0603201,,,,
+2013-07,2026-12-23,create,zipcode_unit,15884,15060,0707801,,,,
+2013-07,2026-12-23,create,zipcode_unit,16144,16085,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,17227,17227,0002201,,,,
+2013-07,2026-12-23,create,zipcode_unit,17467,17187,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,17473,17210,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,17473,17210,0002201,,,,
+2013-07,2026-12-23,create,zipcode_unit,17489,17140,0019299,,,,
+2013-07,2026-12-23,create,zipcode_unit,17489,17140,0020699,,,,
+2013-07,2026-12-23,create,zipcode_unit,17532,08131,0002201,,,,
+2013-07,2026-12-23,create,zipcode_unit,18016,18087,0004301,,,,
+2013-07,2026-12-23,create,zipcode_unit,18260,18102,0008199,,,,
+2013-07,2026-12-23,create,zipcode_unit,18330,18059,0003801,,,,
+2013-07,2026-12-23,create,zipcode_unit,19246,19218,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,19491,19132,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,21230,21025,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,21280,21046,0002299,,,,
+2013-07,2026-12-23,create,zipcode_unit,21290,21043,0002299,,,,
+2013-07,2026-12-23,create,zipcode_unit,21600,21054,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,21700,21013,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,22471,22143,0006901,,,,
+2013-07,2026-12-23,create,zipcode_unit,22588,22053,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,22623,22199,0019299,,,,
+2013-07,2026-12-23,create,zipcode_unit,23760,23006,0002299,,,,
+2013-07,2026-12-23,create,zipcode_unit,24227,24175,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,24228,24175,0003802,,,,
+2013-07,2026-12-23,create,zipcode_unit,24711,24214,0007599,,,,
+2013-07,2026-12-23,create,zipcode_unit,25573,25017,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,26526,26054,0002201,,,,
+2013-07,2026-12-23,create,zipcode_unit,27162,27014,3407999,,,,
+2013-07,2026-12-23,create,zipcode_unit,27163,27014,2209499,,,,
+2013-07,2026-12-23,create,zipcode_unit,27710,27051,0801901,,,,
+2013-07,2026-12-23,create,zipcode_unit,28222,28049,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,28280,28054,0006999,,,,
+2013-07,2026-12-23,create,zipcode_unit,28342,28161,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,28523,28123,0010801,,,,
+2013-07,2026-12-23,create,zipcode_unit,28760,28903,0001702,,,,
+2013-07,2026-12-23,create,zipcode_unit,28924,28047,0005601,,,,
+2013-07,2026-12-23,create,zipcode_unit,29193,29067,0009402,,,,
+2013-07,2026-12-23,create,zipcode_unit,29610,29076,0001702,,,,
+2013-07,2026-12-23,create,zipcode_unit,29612,29076,0001702,,,,
+2013-07,2026-12-23,create,zipcode_unit,29720,29067,0005602,,,,
+2013-07,2026-12-23,create,zipcode_unit,30003,30030,0001703,,,,
+2013-07,2026-12-23,create,zipcode_unit,30394,30016,0712399,,,,
+2013-07,2026-12-23,create,zipcode_unit,30700,30037,0008199,,,,
+2013-07,2026-12-23,create,zipcode_unit,30708,30037,0013699,,,,
+2013-07,2026-12-23,create,zipcode_unit,31791,31226,0002299,,,,
+2013-07,2026-12-23,create,zipcode_unit,31791,31226,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,31791,31226,0004399,,,,
+2013-07,2026-12-23,create,zipcode_unit,31791,31226,0005699,,,,
+2013-07,2026-12-23,create,zipcode_unit,31791,31226,0006999,,,,
+2013-07,2026-12-23,create,zipcode_unit,31791,31226,0007599,,,,
+2013-07,2026-12-23,create,zipcode_unit,31791,31226,0008199,,,,
+2013-07,2026-12-23,create,zipcode_unit,32539,32035,0803099,,,,
+2013-07,2026-12-23,create,zipcode_unit,32539,32035,0805899,,,,
+2013-07,2026-12-23,create,zipcode_unit,32702,32089,0601199,,,,
+2013-07,2026-12-23,create,zipcode_unit,33126,33069,0306699,,,,
+2013-07,2026-12-23,create,zipcode_unit,33459,33016,0712399,,,,
+2013-07,2026-12-23,create,zipcode_unit,33570,33041,0605002,,,,
+2013-07,2026-12-23,create,zipcode_unit,33579,33047,0103701,,,,
+2013-07,2026-12-23,create,zipcode_unit,33579,33047,0201599,,,,
+2013-07,2026-12-23,create,zipcode_unit,33579,33047,0301402,,,,
+2013-07,2026-12-23,create,zipcode_unit,33579,33047,0701002,,,,
+2013-07,2026-12-23,create,zipcode_unit,33579,33047,0702502,,,,
+2013-07,2026-12-23,create,zipcode_unit,33579,33047,0703101,,,,
+2013-07,2026-12-23,create,zipcode_unit,33584,33049,0706201,,,,
+2013-07,2026-12-23,create,zipcode_unit,33870,33073,0414701,,,,
+2013-07,2026-12-23,create,zipcode_unit,34470,34062,0001701,,,,
+2013-07,2026-12-23,create,zipcode_unit,34470,34062,0003801,,,,
+2013-07,2026-12-23,create,zipcode_unit,34473,34190,0002201,,,,
+2013-07,2026-12-23,create,zipcode_unit,34870,34171,0011599,,,,
+2013-07,2026-12-23,create,zipcode_unit,35259,35011,0004399,,,,
+2013-07,2026-12-23,create,zipcode_unit,35627,35015,0007501,,,,
+2013-07,2026-12-23,create,zipcode_unit,35627,35015,0008106,,,,
+2013-07,2026-12-23,create,zipcode_unit,35627,35015,0009401,,,,
+2013-07,2026-12-23,create,zipcode_unit,35627,35015,0010801,,,,
+2013-07,2026-12-23,create,zipcode_unit,35627,35015,0013601,,,,
+2013-07,2026-12-23,create,zipcode_unit,35628,35015,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,35628,35015,0011501,,,,
+2013-07,2026-12-23,create,zipcode_unit,35628,35031,0022804,,,,
+2013-07,2026-12-23,create,zipcode_unit,35628,35031,0028701,,,,
+2013-07,2026-12-23,create,zipcode_unit,35628,35031,0029001,,,,
+2013-07,2026-12-23,create,zipcode_unit,35629,35015,0006901,,,,
+2013-07,2026-12-23,create,zipcode_unit,36390,36057,1023101,,,,
+2013-07,2026-12-23,create,zipcode_unit,36390,36057,1027801,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0101699,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0102199,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0103799,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0104299,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0105599,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0106899,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0107499,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0108099,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0109399,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0801999,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0802401,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0802499,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0803099,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0804501,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0804502,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0804599,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0805899,,,,
+2013-07,2026-12-23,create,zipcode_unit,36419,36033,0806199,,,,
+2013-07,2026-12-23,create,zipcode_unit,36429,36014,1115099,,,,
+2013-07,2026-12-23,create,zipcode_unit,37147,37360,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,39178,39037,0002204,,,,
+2013-07,2026-12-23,create,zipcode_unit,39507,39090,0007599,,,,
+2013-07,2026-12-23,create,zipcode_unit,39520,39024,0007501,,,,
+2013-07,2026-12-23,create,zipcode_unit,40175,40125,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,40184,40163,0001799,,,,
+2013-07,2026-12-23,create,zipcode_unit,41350,41099,0008101,,,,
+2013-07,2026-12-23,create,zipcode_unit,41500,41091,0002201,,,,
+2013-07,2026-12-23,create,zipcode_unit,41570,41014,0003801,,,,
+2013-07,2026-12-23,create,zipcode_unit,42190,42095,0006902,,,,
+2013-07,2026-12-23,create,zipcode_unit,43392,43042,0009401,,,,
+2013-07,2026-12-23,create,zipcode_unit,43392,43042,0010801,,,,
+2013-07,2026-12-23,create,zipcode_unit,43392,43042,0011501,,,,
+2013-07,2026-12-23,create,zipcode_unit,43420,43139,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,43700,43163,0008101,,,,
+2013-07,2026-12-23,create,zipcode_unit,43700,43163,0009401,,,,
+2013-07,2026-12-23,create,zipcode_unit,43880,43163,0008101,,,,
+2013-07,2026-12-23,create,zipcode_unit,43880,43163,0010801,,,,
+2013-07,2026-12-23,create,zipcode_unit,44121,44216,0002299,,,,
+2013-07,2026-12-23,create,zipcode_unit,44192,44216,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,46119,46178,0001721,,,,
+2013-07,2026-12-23,create,zipcode_unit,46171,46089,0001702,,,,
+2013-07,2026-12-23,create,zipcode_unit,46909,46244,0002299,,,,
+2013-07,2026-12-23,create,zipcode_unit,46909,46244,0004301,,,,
+2013-07,2026-12-23,create,zipcode_unit,46909,46244,0004399,,,,
+2013-07,2026-12-23,create,zipcode_unit,49172,49152,0004399,,,,
+2013-07,2026-12-23,create,zipcode_unit,49271,49152,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,49272,49152,0005699,,,,
+2013-07,2026-12-23,create,zipcode_unit,49525,49209,0003899,,,,
+2013-07,2026-12-23,create,zipcode_unit,70702,07032,0010801,,,,
+2013-07,2026-12-23,delete,zipcode_unit,04149,04032,0021301,,,,
+2013-07,2026-12-23,delete,zipcode_unit,04700,04902,0001701,,,,
+2013-07,2026-12-23,delete,zipcode_unit,04700,04902,0006901,,,,
+2013-07,2026-12-23,delete,zipcode_unit,04738,04102,0006902,,,,
+2013-07,2026-12-23,delete,zipcode_unit,07010,07010,0002201,,,,
+2013-07,2026-12-23,delete,zipcode_unit,07638,07013,0003801,,,,
+2013-07,2026-12-23,delete,zipcode_unit,07638,07013,0003899,,,,
+2013-07,2026-12-23,delete,zipcode_unit,07650,07057,0005699,,,,
+2013-07,2026-12-23,delete,zipcode_unit,07712,07032,0010802,,,,
+2013-07,2026-12-23,delete,zipcode_unit,07819,07054,0002202,,,,
+2013-07,2026-12-23,delete,zipcode_unit,08318,08075,0001704,,,,
+2013-07,2026-12-23,delete,zipcode_unit,08319,08075,0002202,,,,
+2013-07,2026-12-23,delete,zipcode_unit,08319,08075,0002299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,08589,08131,0001701,,,,
+2013-07,2026-12-23,delete,zipcode_unit,08589,08131,0001799,,,,
+2013-07,2026-12-23,delete,zipcode_unit,08589,08131,0002201,,,,
+2013-07,2026-12-23,delete,zipcode_unit,11393,11007,0008199,,,,
+2013-07,2026-12-23,delete,zipcode_unit,12520,12082,0001701,,,,
+2013-07,2026-12-23,delete,zipcode_unit,12520,12082,0002299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,12520,12082,0003801,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14120,14030,0008101,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14120,14030,0008199,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14199,14038,0009401,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14210,14030,0003801,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14500,14056,0002201,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14500,14056,0013699,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14709,14049,0003801,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14709,14049,0003802,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14709,14049,0003899,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14709,14049,0008199,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14709,14049,0012001,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14709,14049,0012099,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14709,14049,0014199,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14730,14049,0007501,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14730,14049,0007599,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14749,14049,0004301,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14749,14049,0004399,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14850,14038,0002299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14911,14038,0006999,,,,
+2013-07,2026-12-23,delete,zipcode_unit,14913,14038,0010899,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15105,15041,0205401,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,0408701,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,0415001,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,0417901,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,0506401,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,0513101,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,0710101,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,0808301,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,0924001,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,1047401,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15145,15041,1106501,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15146,15041,0119101,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15146,15041,0120501,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15146,15041,0606301,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15240,15053,0204199,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15560,15076,0704601,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15560,15076,0705999,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15560,15076,0715799,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15562,15076,0426199,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15562,15076,0437501,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15562,15076,0438101,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15576,15076,0610299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15580,15076,0319999,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15580,15076,0321099,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15598,15076,0201599,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15598,15076,0230299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15707,15078,2103901,,,,
+2013-07,2026-12-23,delete,zipcode_unit,15968,15073,0903999,,,,
+2013-07,2026-12-23,delete,zipcode_unit,17135,17195,0004301,,,,
+2013-07,2026-12-23,delete,zipcode_unit,17135,17195,0004399,,,,
+2013-07,2026-12-23,delete,zipcode_unit,17185,17233,0002201,,,,
+2013-07,2026-12-23,delete,zipcode_unit,17460,17049,0002299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,23200,23024,0005699,,,,
+2013-07,2026-12-23,delete,zipcode_unit,23392,23037,0002299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,23760,23006,0001799,,,,
+2013-07,2026-12-23,delete,zipcode_unit,23760,23006,0003899,,,,
+2013-07,2026-12-23,delete,zipcode_unit,23760,23006,0004399,,,,
+2013-07,2026-12-23,delete,zipcode_unit,28292,28054,0006999,,,,
+2013-07,2026-12-23,delete,zipcode_unit,28409,28010,0018901,,,,
+2013-07,2026-12-23,delete,zipcode_unit,28430,28068,0001701,,,,
+2013-07,2026-12-23,delete,zipcode_unit,28521,28123,0010801,,,,
+2013-07,2026-12-23,delete,zipcode_unit,28529,28123,0007501,,,,
+2013-07,2026-12-23,delete,zipcode_unit,28529,28123,0018901,,,,
+2013-07,2026-12-23,delete,zipcode_unit,28761,28903,0001702,,,,
+2013-07,2026-12-23,delete,zipcode_unit,28820,28049,0001701,,,,
+2013-07,2026-12-23,delete,zipcode_unit,28980,28106,0001702,,,,
+2013-07,2026-12-23,delete,zipcode_unit,29190,29067,0001702,,,,
+2013-07,2026-12-23,delete,zipcode_unit,29620,29076,0001799,,,,
+2013-07,2026-12-23,delete,zipcode_unit,30000,30030,4601499,,,,
+2013-07,2026-12-23,delete,zipcode_unit,30850,30030,4302299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,34439,34180,0001799,,,,
+2013-07,2026-12-23,delete,zipcode_unit,35612,35017,0009401,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36311,36033,0103799,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36311,36033,0104299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36311,36033,0105599,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36311,36033,0106899,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36311,36033,0107499,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36311,36033,0108099,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36311,36033,0109399,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36418,36033,0801999,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36418,36033,0802401,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36418,36033,0802499,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36418,36033,0803099,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36418,36033,0804501,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36418,36033,0804502,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36418,36033,0804599,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36418,36033,0805899,,,,
+2013-07,2026-12-23,delete,zipcode_unit,36418,36033,0806199,,,,
+2013-07,2026-12-23,delete,zipcode_unit,43007,43148,0014104,,,,
+2013-07,2026-12-23,delete,zipcode_unit,43700,43163,0007501,,,,
+2013-07,2026-12-23,delete,zipcode_unit,43820,43037,0004301,,,,
+2013-07,2026-12-23,delete,zipcode_unit,43880,43163,0006901,,,,
+2013-07,2026-12-23,delete,zipcode_unit,43891,43118,0001701,,,,
+2013-07,2026-12-23,delete,zipcode_unit,43900,46244,0003801,,,,
+2013-07,2026-12-23,delete,zipcode_unit,46185,46244,0004301,,,,
+2013-07,2026-12-23,delete,zipcode_unit,46480,46244,0002299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,46480,46244,0003899,,,,
+2013-07,2026-12-23,delete,zipcode_unit,46480,46244,0004301,,,,
+2013-07,2026-12-23,delete,zipcode_unit,46840,46244,0002299,,,,
+2013-07,2026-12-23,delete,zipcode_unit,46840,46244,0003899,,,,
+2013-07,2026-12-23,delete,zipcode_unit,46840,46244,0004301,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,07010,07010,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,07638,07013,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,08589,08131,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,14199,14038,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,14709,14049,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,14730,14049,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,14749,14049,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,14850,14038,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,14913,14038,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,17135,17195,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,28409,28010,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,28430,28068,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,28529,28123,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,28761,28903,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,28820,28049,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,28980,28106,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,29620,29076,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,30000,30030,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,36418,36033,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,43891,43118,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,43900,46244,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,46185,46244,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,46480,46244,,,,,
+2013-07,2026-12-23,delete,zipcode_municipality,46840,46244,,,,,
+2013-07,2026-12-23,delete,unit,,11007,0008199,*Diseminado*,Zahara de Los Atunes,,
+2013-07,2026-12-23,delete,unit,,15041,0119101,Geriz,Geriz,,
+2013-07,2026-12-23,delete,unit,,15041,0120501,Iglesario,Iglesario,,
+2013-07,2026-12-23,delete,unit,,15041,0205401,Germaña,Germaña,,
+2013-07,2026-12-23,delete,unit,,15041,0408701,Iglesario,Iglesario,,
+2013-07,2026-12-23,delete,unit,,15041,0415001,Sampayo,Sampayo,,
+2013-07,2026-12-23,delete,unit,,15041,0417901,Vilarmayor,Vilarmayor,,
+2013-07,2026-12-23,delete,unit,,15041,0506401,Iglesario,Iglesario,,
+2013-07,2026-12-23,delete,unit,,15041,0513101,Sampantayon,Sampantayon,,
+2013-07,2026-12-23,delete,unit,,15041,0606301,Iglesario,Iglesario,,
+2013-07,2026-12-23,delete,unit,,15041,0710101,Iglesario,Iglesario,,
+2013-07,2026-12-23,delete,unit,,15041,0808301,Iglesario,Iglesario,,
+2013-07,2026-12-23,delete,unit,,15041,0924001,Iglesario,Iglesario,,
+2013-07,2026-12-23,delete,unit,,15041,1047401,Santabaya,Santabaya,,
+2013-07,2026-12-23,delete,unit,,15041,1106501,Iglesario,Iglesario,,
+2013-07,2026-12-23,delete,unit,,15053,0204199,*Diseminado*,Marselle,,
+2013-07,2026-12-23,delete,unit,,15073,0903999,*Diseminado*,Cubeliño,,
+2013-07,2026-12-23,delete,unit,,15076,0201599,*Diseminado*,Borreiros,,
+2013-07,2026-12-23,delete,unit,,15076,0230299,*Diseminado*,Tarambelo (O),,
+2013-07,2026-12-23,delete,unit,,15076,0319999,*Diseminado*,Navallo (O),,
+2013-07,2026-12-23,delete,unit,,15076,0321099,*Diseminado*,Pallota (A),,
+2013-07,2026-12-23,delete,unit,,15076,0426199,*Diseminado*,Randulfe,,
+2013-07,2026-12-23,delete,unit,,15076,0437501,Camiño-Arriba,Camiño-Arriba,,
+2013-07,2026-12-23,delete,unit,,15076,0438101,Couto (O),Couto (O),,
+2013-07,2026-12-23,delete,unit,,15076,0610299,*Diseminado*,Cortella,,
+2013-07,2026-12-23,delete,unit,,15076,0704601,"Marques de Figueroa, Aven","Marques de Figueroa, Aven",,
+2013-07,2026-12-23,delete,unit,,15076,0705999,*Diseminado*,"Marques de San Sadurniño,",,
+2013-07,2026-12-23,delete,unit,,15076,0715799,*Diseminado*,Praza Dos Duques Da Conqu,,
+2013-07,2026-12-23,delete,unit,,17049,0002299,*Diseminado*,Congost,,
+2013-07,2026-12-23,delete,unit,,23006,0001799,*Diseminado*,Albaida,,
+2013-07,2026-12-23,delete,unit,,23006,0003899,*Diseminado*,Cotrufe,,
+2013-07,2026-12-23,delete,unit,,23006,0004399,*Diseminado*,Saltillo,,
+2013-07,2026-12-23,delete,unit,,23024,0005699,*Diseminado*,Ocho Casas,,
+2013-07,2026-12-23,delete,unit,,23037,0002299,*Diseminado*,Almohadilla,,
+2013-07,2026-12-23,delete,unit,,34180,0001799,*Diseminado*,Tamara de Campos,,

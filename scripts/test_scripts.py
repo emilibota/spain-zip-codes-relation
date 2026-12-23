@@ -10,6 +10,7 @@ from pathlib import Path
 from unittest import mock
 
 import export
+import rebuild
 import update
 
 
@@ -103,7 +104,7 @@ class Update(unittest.TestCase):
                 z.writestr("dir/VIAS.D251231", b"")
             self.assertEqual(update.read_zip(path), {("29610", "29076", "0001702"): ("Mairena (La)", "Ojén")})
 
-    def run_update(self, root, units, names, modified="v1"):
+    def run_update(self, root, units, names, modified="v1", period="2026-07"):
         """Run a whole update against fake INE files."""
         def download(url, path):
             with zipfile.ZipFile(path, "w") as z:
@@ -112,7 +113,7 @@ class Update(unittest.TestCase):
                         f"{mun:13}{unit:29}{zipcode:68}{entity:25}{name:25}\r\n"
                         for (zipcode, mun, unit), (name, entity) in units.items()).encode("cp1252"))
                     return
-                rows = [["Title"], ["CODAUTO", "CPRO", "CMUN", "DC", "NOMBRE"]]
+                rows = [["Title"], ["CODAUTO", "CPRO", "CMUN", "DC", "NOMBRE "]]
                 rows += [["01", mun[:2], mun[2:], "0", name] for mun, name in names.items()]
                 ns = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"'
                 cells = [v for r in rows for v in r]
@@ -124,6 +125,7 @@ class Update(unittest.TestCase):
 
         out = io.StringIO()
         with mock.patch.object(update, "last_modified", return_value=modified), \
+             mock.patch.object(update, "recent_periods", return_value=[period]), \
              mock.patch.object(update, "download", download), mock.patch.object(update, "MIN_MUNICIPALITIES", 1), \
              contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
             update.update(root)
@@ -145,7 +147,7 @@ class Update(unittest.TestCase):
         new = {**UNITS, ("29610", "29076", "0001702"): ("Mairena", "Ojen")}
         self.run_update(root, new, NAMES)
         self.assertEqual(update.read_tables(root / "data"), update.make_tables(new, NAMES))
-        log = export.read_csv(root / "CHANGELOG.csv")
+        log = export.read_csv(root / "data" / "changelog" / "2026.csv")
         self.assertEqual([(r["action"], r["record"], r["zipcode"], r["name"]) for r in log], [
             ("create", "unit", "", "Mairena"), ("create", "zipcode_municipality", "29610", ""),
             ("create", "zipcode_unit", "29610", "")])
@@ -155,10 +157,25 @@ class Update(unittest.TestCase):
         self.assertEqual(self.snapshot(root), before)
 
         self.run_update(root, new, {**NAMES, "29076": "Ojén Nuevo"}, modified="v2")
-        later = export.read_csv(root / "CHANGELOG.csv")
+        later = export.read_csv(root / "data" / "changelog" / "2026.csv")
         self.assertEqual(later[:3], log)
         self.assertEqual([(r["action"], r["previous_name"], r["name"]) for r in later[3:]], [("update", "Ojén", "Ojén Nuevo")])
         self.assertEqual(json.loads((root / "datapackage.json").read_text())["version"], "1.0.2")
+
+    def test_rebuild(self):
+        root = self.make_root()
+        second = {**UNITS, ("29610", "29099", "0001702"): ("Mairena", "Ojen")}
+        del second["01001", "01059", "0001701"]
+        second_names = {**NAMES, "29099": "Nuevo", "29076": "Ojén Nuevo"}
+        self.run_update(root, second, second_names, period="2026-07")
+        self.run_update(root, UNITS, NAMES, period="2027-01")
+        data = root / "data"
+        self.assertEqual(rebuild.rebuild(data, "2026-01"), update.make_tables(UNITS, NAMES))
+        self.assertEqual(rebuild.rebuild(data, "2026-07"), update.make_tables(second, second_names))
+        self.assertEqual(rebuild.rebuild(data, "2027-01"), update.make_tables(UNITS, NAMES))
+        (data / "changelog" / "2027.csv").unlink()
+        with self.assertRaisesRegex(ValueError, "does not match"):
+            rebuild.rebuild(data, "2026-01")
 
     def test_missing_names(self):
         root = self.make_root()

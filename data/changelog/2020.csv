@@ -1,0 +1,747 @@
+period,date,action,record,zipcode,municipality_code,unit_code,name,entity,previous_name,previous_entity
+2020-01,2026-12-23,update,municipality,,12040,,Castelló de la Plana,,Castellón de la Plana/Castelló de la Plana,
+2020-01,2026-12-23,update,municipality,,31167,,Mendigorria,,Mendigorría,
+2020-01,2026-12-23,create,unit,,01042,0007599,*Diseminado*,Aretxaga,,
+2020-01,2026-12-23,create,unit,,06080,0001702,Urb. Quinto Cecilio,Medellin,,
+2020-01,2026-12-23,create,unit,,08023,0018999,*Diseminado*,Manantials (Els),,
+2020-01,2026-12-23,create,unit,,12084,0029099,*Diseminado*,Partida Terrers,,
+2020-01,2026-12-23,create,unit,,14065,0003802,Aldea Quintana,Victoria (La),,
+2020-01,2026-12-23,create,unit,,15038,1216299,*Diseminado*,Fraga (A),,
+2020-01,2026-12-23,create,unit,,19155,0001799,*Diseminado*,Irueste,,
+2020-01,2026-12-23,create,unit,,21041,0002201,Alquería (La),Alquería (La),,
+2020-01,2026-12-23,create,unit,,21041,0003801,Peguerillas,Peguerillas,,
+2020-01,2026-12-23,create,unit,,21041,0004301,Ribera (La),Ribera (La),,
+2020-01,2026-12-23,create,unit,,21041,0004399,*Diseminado*,Ribera (La),,
+2020-01,2026-12-23,create,unit,,21041,0005601,Santa Isabel,Santa Isabel,,
+2020-01,2026-12-23,create,unit,,22035,0012099,*Diseminado*,Iscles,,
+2020-01,2026-12-23,create,unit,,22243,0005699,*Diseminado*,Esterún,,
+2020-01,2026-12-23,create,unit,,23087,0004399,*Diseminado*,Torredonjimeno,,
+2020-01,2026-12-23,create,unit,,24217,0002299,*Diseminado*,Villamoratiel de Las Mata,,
+2020-01,2026-12-23,create,unit,,27034,1306399,*Diseminado*,Louxas,,
+2020-01,2026-12-23,create,unit,,27051,0514699,*Diseminado*,Campana (A),,
+2020-01,2026-12-23,create,unit,,27051,0515999,*Diseminado*,Preixoana,,
+2020-01,2026-12-23,create,unit,,27051,0516299,*Diseminado*,Avesada (A),,
+2020-01,2026-12-23,create,unit,,27051,0636799,*Diseminado*,Fonte (A),,
+2020-01,2026-12-23,create,unit,,27051,1013301,Manzana (A),Manzana (A),,
+2020-01,2026-12-23,create,unit,,31050,0601199,*Diseminado*,Aitzano(Gartzain),,
+2020-01,2026-12-23,create,unit,,34027,0012001,Barrio Helechar,Barrio Helechar,,
+2020-01,2026-12-23,create,unit,,36036,0101699,*Diseminado*,Aldea,,
+2020-01,2026-12-23,create,unit,,36036,0102199,*Diseminado*,Bonaval,,
+2020-01,2026-12-23,create,unit,,36036,0104299,*Diseminado*,Mouta,,
+2020-01,2026-12-23,create,unit,,36036,0107499,*Diseminado*,Vilariño,,
+2020-01,2026-12-23,create,unit,,36036,0108099,*Diseminado*,Viso (O),,
+2020-01,2026-12-23,create,unit,,36036,0308801,Mata (A),Mata (A),,
+2020-01,2026-12-23,create,unit,,36036,0405201,Mariñas (As),Mariñas (As),,
+2020-01,2026-12-23,create,unit,,36036,0504801,Vilar de Arriba,Vilar de Arriba,,
+2020-01,2026-12-23,create,unit,,36036,0505101,Vilar de Abaixo,Vilar de Abaixo,,
+2020-01,2026-12-23,create,unit,,38038,0028799,*Diseminado*,Tablero (El),,
+2020-01,2026-12-23,create,unit,,48051,0001799,*Diseminado*,Lanestosa,,
+2020-01,2026-12-23,create,unit,,48090,0002201,Pandozales,Pandozales,,
+2020-01,2026-12-23,create,unit,,48913,0003899,*Diseminado*,Kardeo,,
+2020-01,2026-12-23,create,unit,,48913,0004399,*Diseminado*,El Puerto,,
+2020-01,2026-12-23,create,unit,,48913,0005699,*Diseminado*,San Mames,,
+2020-01,2026-12-23,create,unit,,48915,0001701,Arta,Arta,,
+2020-01,2026-12-23,create,unit,,48915,0003801,Zeinka-Zearregi,Zeinka-Zearregi,,
+2020-01,2026-12-23,create,unit,,50015,0001799,*Diseminado*,Alconchel de Ariza,,
+2020-01,2026-12-23,create,unit,,50065,0001799,*Diseminado*,Cabolafuente,,
+2020-01,2026-12-23,create,unit,,50902,0001799,*Diseminado*,Marracos,,
+2020-01,2026-12-23,update,unit,,01037,0002201,Apellániz/Apilaiz,Apellániz/Apilaiz,Apellaniz/Apinaiz,Apellaniz/Apinaiz
+2020-01,2026-12-23,update,unit,,01037,0002299,*Diseminado*,Apellániz/Apilaiz,*Diseminado*,Apellaniz/Apinaiz
+2020-01,2026-12-23,update,unit,,01047,0001701,Igai,Igai,Igay,Igay
+2020-01,2026-12-23,update,unit,,01063,0007501,Gillerna,Gillerna,Guillerna/Gilierna,Guillerna/Gilierna
+2020-01,2026-12-23,update,unit,,01902,0003801,Caicedo Yuso,Caicedo Yuso,Caicedo de Yuso,Caicedo de Yuso
+2020-01,2026-12-23,update,unit,,01902,0003899,*Diseminado*,Caicedo Yuso,*Diseminado*,Caicedo de Yuso
+2020-01,2026-12-23,update,unit,,03099,0011501,Desamparados,Desamparados,Desamparados (Los),Desamparados (Los)
+2020-01,2026-12-23,update,unit,,03099,0011502,Mansegal (El)-V.Buenavida,Desamparados,Mansegal (El)-V.Buenavida,Desamparados (Los)
+2020-01,2026-12-23,update,unit,,03099,0011599,*Diseminado*,Desamparados,*Diseminado*,Desamparados (Los)
+2020-01,2026-12-23,update,unit,,12029,0002201,Benlloc,Benlloc,Benlloch,Benlloch
+2020-01,2026-12-23,update,unit,,12029,0002299,*Diseminado*,Benlloc,*Diseminado*,Benlloch
+2020-01,2026-12-23,update,unit,,12129,0001701,Vilafranca/Villafranca de,Vilafranca/Villafranca de,Villafranca del Cid/Vilaf,Villafranca del Cid/Vilaf
+2020-01,2026-12-23,update,unit,,12129,0001799,*Diseminado*,Vilafranca/Villafranca de,*Diseminado*,Villafranca del Cid/Vilaf
+2020-01,2026-12-23,update,unit,,12139,0011501,Vistabella,Vistabella del Maestrat,Vistabella,Vistabella del Maestrazgo
+2020-01,2026-12-23,update,unit,,12139,0011599,*Diseminado*,Vistabella del Maestrat,*Diseminado*,Vistabella del Maestrazgo
+2020-01,2026-12-23,update,unit,,31131,0010801,Larumbe,Larunbe,Larumbe,Larumbe
+2020-01,2026-12-23,update,unit,,31131,0010899,*Diseminado*,Larunbe,*Diseminado*,Larumbe
+2020-01,2026-12-23,update,unit,,33056,0401301,Abéu,Abéu,Abeo,Abéu
+2020-01,2026-12-23,update,unit,,33056,0402801,Barréu,Barréu,Barredo,Barréu
+2020-01,2026-12-23,update,unit,,33056,0404901,Pandu,Pandu,Pando,Pandu
+2020-01,2026-12-23,update,unit,,33056,0406501,San Pedru,San Pedru,San Pedro,San Pedru
+2020-01,2026-12-23,update,unit,,33056,0503301,Llinares,Llinares,Linares,Llinares
+2020-01,2026-12-23,update,unit,,33056,0601101,Carmen (El)/Carme (El),Carmen (El)/Carme (El),Carmen (El),Carmen (El)/Carme (El)
+2020-01,2026-12-23,update,unit,,33056,0602601,Fresnu,Fresnu,Fresno,Fresnu
+2020-01,2026-12-23,update,unit,,33056,0606301,Sotu,Sotu,Soto,Sotu
+2020-01,2026-12-23,update,unit,,33056,0802401,Lloviu,Lloviu,Llovio,Lloviu
+2020-01,2026-12-23,update,unit,,33056,0904401,Sebreñu,Sebreñu,Sebreño,Sebreñu
+2020-01,2026-12-23,update,unit,,33063,0101601,Antigua (A),Antigua (A),Antigua (La),Antigua (La)
+2020-01,2026-12-23,update,unit,,33063,0102101,Carretera (A),Carretera (A),Carretera (La),Carretera (La)
+2020-01,2026-12-23,update,unit,,33063,0103799,*Diseminado*,Castro (O),*Diseminado*,Castros (Los)
+2020-01,2026-12-23,update,unit,,33063,0106899,*Diseminado*,Foxas,*Diseminado*,Fojas
+2020-01,2026-12-23,update,unit,,33063,0107499,*Diseminado*,Goxe,*Diseminado*,Goje
+2020-01,2026-12-23,update,unit,,33063,0108099,*Diseminado*,Grandela (A),*Diseminado*,Grandela
+2020-01,2026-12-23,update,unit,,33063,0110799,*Diseminado*,Louredal (O),*Diseminado*,Louredal
+2020-01,2026-12-23,update,unit,,33063,0112901,Chao (O),Chao (O),Llano (El),Llano (El)
+2020-01,2026-12-23,update,unit,,33063,0114099,*Diseminado*,Naraído,*Diseminado*,Naraido
+2020-01,2026-12-23,update,unit,,33063,0118899,*Diseminado*,Sobredaveiga,*Diseminado*,Sobrelavega
+2020-01,2026-12-23,update,unit,,33063,0122701,Veigas (As),Veigas (As),Vegas,Vegas
+2020-01,2026-12-23,update,unit,,33063,0125199,*Diseminado*,Mourela (A),*Diseminado*,Mourela
+2020-01,2026-12-23,update,unit,,36013,0505101,Covelo,Covelo,Covelo (O),Covelo (O)
+2020-01,2026-12-23,update,unit,,36036,0307201,Porto (O),Porto (O),Pedra Rubia,Porto (O)
+2020-01,2026-12-23,update,unit,,37185,0007501,Urb Camino de la Mata,Urb Camino de la Mata,Urb Camino de la Mata,Urb Camnino de la Mata
+2020-01,2026-12-23,update,unit,,37287,0001701,San Miguel de Valero,San Miguel de Valero,S Miguel de Valero,San Miguel de Valero
+2020-01,2026-12-23,update,unit,,43028,0001701,Bisbal del Penedès (La),Bisbal del Penedès (La),Bisbal del Penedes (La),Bisbal del Penedes (La)
+2020-01,2026-12-23,update,unit,,43028,0001799,*Diseminado*,Bisbal del Penedès (La),*Diseminado*,Bisbal del Penedes (La)
+2020-01,2026-12-23,update,unit,,43028,0003801,Esplai del Penedès (L'),Esplai del Penedès (L'),Esplai del Penedes (L'),Esplai del Penedes (L')
+2020-01,2026-12-23,update,unit,,43028,0005601,Ortigós (L'),Ortigós (L'),Ortigos (L'),Ortigos (L')
+2020-01,2026-12-23,update,unit,,43028,0005699,*Diseminado*,Ortigós (L'),*Diseminado*,Ortigos (L')
+2020-01,2026-12-23,update,unit,,43034,0001701,Bràfim,Bràfim,Brafim,Brafim
+2020-01,2026-12-23,update,unit,,43034,0001799,*Diseminado*,Bràfim,*Diseminado*,Brafim
+2020-01,2026-12-23,update,unit,,43035,0001701,Cabacés,Cabacés,Cabaces,Cabaces
+2020-01,2026-12-23,update,unit,,43035,0001799,*Diseminado*,Cabacés,*Diseminado*,Cabaces
+2020-01,2026-12-23,update,unit,,43043,0007501,Esplai Tarragoní,Esplai Tarragoní,Esplai Tarragoni,Esplai Tarragoni
+2020-01,2026-12-23,update,unit,,43043,0011501,Mèdol (El),Mèdol (El),Medol (El),Medol (El)
+2020-01,2026-12-23,update,unit,,43043,0016701,Mas de Gerembí,Mas de Gerembí,Mas de Gerembi,Mas de Gerembi
+2020-01,2026-12-23,update,unit,,43043,0021301,Urb Parc de Llevant,Urb Parc de Llevant,Urbanitzacio Parc de Llev,Urbanitzacio Parc de Llev
+2020-01,2026-12-23,update,unit,,43044,0001701,Sénia (La),Sénia (La),Senia (La),Senia (La)
+2020-01,2026-12-23,update,unit,,43044,0001799,*Diseminado*,Sénia (La),*Diseminado*,Senia (La)
+2020-01,2026-12-23,update,unit,,43047,0001701,Constantí,Constantí,Constanti,Constanti
+2020-01,2026-12-23,update,unit,,43047,0001799,*Diseminado*,Constantí,*Diseminado*,Constanti
+2020-01,2026-12-23,update,unit,,43050,0006901,Massó (La),Massó (La),Masso (La),Masso (La)
+2020-01,2026-12-23,update,unit,,43050,0009401,Port-Romà,Port-Romà,Port-Roma,Port-Roma
+2020-01,2026-12-23,update,unit,,43050,0010801,Racó del Cèsar,Racó del Cèsar,Raco del Cesar,Raco del Cesar
+2020-01,2026-12-23,update,unit,,43050,0011501,Sínies (Les),Sínies (Les),Sinies (Les),Sinies (Les)
+2020-01,2026-12-23,update,unit,,43054,0002201,Espluga de Francolí (L'),Espluga de Francolí (L'),Espluga de Francoli (L'),Espluga de Francoli (L')
+2020-01,2026-12-23,update,unit,,43054,0002299,*Diseminado*,Espluga de Francolí (L'),*Diseminado*,Espluga de Francoli (L')
+2020-01,2026-12-23,update,unit,,43054,0003801,Estació (L'),Estació (L'),Estacio (L'),Estacio (L')
+2020-01,2026-12-23,update,unit,,43054,0004399,*Diseminado*,Santíssima Trinitat,*Diseminado*,Santissima Trinitat
+2020-01,2026-12-23,update,unit,,43060,0001701,Colònia Fàbrica,Colònia Fàbrica,Colonia Fabrica,Colonia Fabrica
+2020-01,2026-12-23,update,unit,,43061,0001701,Forès,Forès,Fores,Fores
+2020-01,2026-12-23,update,unit,,43073,0002201,Albió,Albió,Albio,Albio
+2020-01,2026-12-23,update,unit,,43076,0002201,Marçà,Marçà,Marça,Marça
+2020-01,2026-12-23,update,unit,,43079,0001701,Masarbonès,Masarbonès,Masarbones,Masarbones
+2020-01,2026-12-23,update,unit,,43079,0001799,*Diseminado*,Masarbonès,*Diseminado*,Masarbones
+2020-01,2026-12-23,update,unit,,43079,0003899,*Diseminado*,Font D'En Talló,*Diseminado*,Font D'En Tallo
+2020-01,2026-12-23,update,unit,,43080,0001701,Masó (La),Masó (La),Maso (La),Maso (La)
+2020-01,2026-12-23,update,unit,,43080,0001799,*Diseminado*,Masó (La),*Diseminado*,Maso (La)
+2020-01,2026-12-23,update,unit,,43086,0001701,Guàrdia Dels Prats,Guàrdia Dels Prats,Guardia Dels Prats,Guardia Dels Prats
+2020-01,2026-12-23,update,unit,,43086,0001799,*Diseminado*,Guàrdia Dels Prats,*Diseminado*,Guardia Dels Prats
+2020-01,2026-12-23,update,unit,,46132,0002201,"Genovés, El","Genovés, El",Genoves,Genoves
+2020-01,2026-12-23,update,unit,,46132,0002299,*Diseminado*,"Genovés, El",*Diseminado*,Genoves
+2020-01,2026-12-23,create,zipcode_municipality,00140,18193,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,02241,22110,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,03185,03103,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,06650,06127,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,08569,08254,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,09427,09427,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,14035,14035,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,18230,18135,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,31147,31052,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,33584,33002,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,34468,34146,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,34487,34904,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,35214,35011,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,42180,42013,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,42180,42024,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,42213,42008,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,42316,42043,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,42350,42043,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,43712,43020,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,50090,50297,,,,,
+2020-01,2026-12-23,create,zipcode_municipality,72318,42043,,,,,
+2020-01,2026-12-23,create,zipcode_unit,00140,18193,0003801,,,,
+2020-01,2026-12-23,create,zipcode_unit,01130,01063,0002201,,,,
+2020-01,2026-12-23,create,zipcode_unit,01409,01042,0007599,,,,
+2020-01,2026-12-23,create,zipcode_unit,02241,22110,0001701,,,,
+2020-01,2026-12-23,create,zipcode_unit,03185,03103,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,04617,04035,1001499,,,,
+2020-01,2026-12-23,create,zipcode_unit,05540,05247,0001701,,,,
+2020-01,2026-12-23,create,zipcode_unit,06411,06080,0001702,,,,
+2020-01,2026-12-23,create,zipcode_unit,06650,06127,0002299,,,,
+2020-01,2026-12-23,create,zipcode_unit,08415,08023,0018999,,,,
+2020-01,2026-12-23,create,zipcode_unit,08569,08254,0001701,,,,
+2020-01,2026-12-23,create,zipcode_unit,08569,08254,0002201,,,,
+2020-01,2026-12-23,create,zipcode_unit,08569,08254,0004399,,,,
+2020-01,2026-12-23,create,zipcode_unit,09219,09219,0011501,,,,
+2020-01,2026-12-23,create,zipcode_unit,09427,09427,0022801,,,,
+2020-01,2026-12-23,create,zipcode_unit,11130,11015,0006999,,,,
+2020-01,2026-12-23,create,zipcode_unit,12127,12048,0008101,,,,
+2020-01,2026-12-23,create,zipcode_unit,12200,12084,0029099,,,,
+2020-01,2026-12-23,create,zipcode_unit,13120,13065,0005601,,,,
+2020-01,2026-12-23,create,zipcode_unit,14035,14035,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,14140,14065,0003802,,,,
+2020-01,2026-12-23,create,zipcode_unit,14880,14039,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,15686,15038,1216299,,,,
+2020-01,2026-12-23,create,zipcode_unit,17473,17210,0002202,,,,
+2020-01,2026-12-23,create,zipcode_unit,17473,17210,0002299,,,,
+2020-01,2026-12-23,create,zipcode_unit,17473,17210,0008199,,,,
+2020-01,2026-12-23,create,zipcode_unit,18008,18087,0001701,,,,
+2020-01,2026-12-23,create,zipcode_unit,18230,18135,0013699,,,,
+2020-01,2026-12-23,create,zipcode_unit,19143,19155,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,21002,21041,0003801,,,,
+2020-01,2026-12-23,create,zipcode_unit,21005,21041,0002201,,,,
+2020-01,2026-12-23,create,zipcode_unit,21005,21041,0003801,,,,
+2020-01,2026-12-23,create,zipcode_unit,21005,21041,0004301,,,,
+2020-01,2026-12-23,create,zipcode_unit,21005,21041,0004399,,,,
+2020-01,2026-12-23,create,zipcode_unit,21005,21041,0005601,,,,
+2020-01,2026-12-23,create,zipcode_unit,21007,21041,0004301,,,,
+2020-01,2026-12-23,create,zipcode_unit,21007,21041,0004399,,,,
+2020-01,2026-12-23,create,zipcode_unit,21350,21004,0008199,,,,
+2020-01,2026-12-23,create,zipcode_unit,22400,22158,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,22451,22243,0005699,,,,
+2020-01,2026-12-23,create,zipcode_unit,22583,22035,0012099,,,,
+2020-01,2026-12-23,create,zipcode_unit,22666,22199,0047799,,,,
+2020-01,2026-12-23,create,zipcode_unit,23150,23093,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,23650,23087,0004399,,,,
+2020-01,2026-12-23,create,zipcode_unit,24170,24004,0006901,,,,
+2020-01,2026-12-23,create,zipcode_unit,24230,24187,0006999,,,,
+2020-01,2026-12-23,create,zipcode_unit,24339,24217,0002299,,,,
+2020-01,2026-12-23,create,zipcode_unit,25652,25001,0002299,,,,
+2020-01,2026-12-23,create,zipcode_unit,27651,27034,1306399,,,,
+2020-01,2026-12-23,create,zipcode_unit,27713,27051,0636799,,,,
+2020-01,2026-12-23,create,zipcode_unit,27796,27051,0514699,,,,
+2020-01,2026-12-23,create,zipcode_unit,27796,27051,0515999,,,,
+2020-01,2026-12-23,create,zipcode_unit,27796,27051,0516299,,,,
+2020-01,2026-12-23,create,zipcode_unit,27797,27051,1013301,,,,
+2020-01,2026-12-23,create,zipcode_unit,28260,28061,0007599,,,,
+2020-01,2026-12-23,create,zipcode_unit,29014,29067,0006999,,,,
+2020-01,2026-12-23,create,zipcode_unit,29315,29017,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,30169,30030,4304399,,,,
+2020-01,2026-12-23,create,zipcode_unit,30506,30027,0014106,,,,
+2020-01,2026-12-23,create,zipcode_unit,31147,31052,0001701,,,,
+2020-01,2026-12-23,create,zipcode_unit,31730,31050,0601199,,,,
+2020-01,2026-12-23,create,zipcode_unit,33509,33036,1104901,,,,
+2020-01,2026-12-23,create,zipcode_unit,33584,33002,1201299,,,,
+2020-01,2026-12-23,create,zipcode_unit,33726,33007,0709799,,,,
+2020-01,2026-12-23,create,zipcode_unit,33728,33007,0301499,,,,
+2020-01,2026-12-23,create,zipcode_unit,33877,33073,3503199,,,,
+2020-01,2026-12-23,create,zipcode_unit,33987,33032,0301401,,,,
+2020-01,2026-12-23,create,zipcode_unit,34468,34146,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,34487,34904,0010899,,,,
+2020-01,2026-12-23,create,zipcode_unit,34820,34027,0012001,,,,
+2020-01,2026-12-23,create,zipcode_unit,35214,35011,0001701,,,,
+2020-01,2026-12-23,create,zipcode_unit,35460,35009,0006901,,,,
+2020-01,2026-12-23,create,zipcode_unit,35460,35009,0006999,,,,
+2020-01,2026-12-23,create,zipcode_unit,35460,35009,0013602,,,,
+2020-01,2026-12-23,create,zipcode_unit,35629,35030,0003801,,,,
+2020-01,2026-12-23,create,zipcode_unit,35629,35030,0004303,,,,
+2020-01,2026-12-23,create,zipcode_unit,35629,35030,0013601,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0602601,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0603201,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0604799,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0605099,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0606301,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0610201,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0611901,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0612499,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0613099,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0614599,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0615899,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0618399,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0619699,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0620001,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0622299,,,,
+2020-01,2026-12-23,create,zipcode_unit,36470,36049,0623899,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0101699,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0102199,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0103701,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0104299,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0105501,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0106801,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0107499,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0108099,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0201501,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0202099,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0203601,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0204101,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0205401,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0206701,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0301401,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0302901,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0303599,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0304099,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0305301,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0306699,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0307201,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0308801,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0405201,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0501299,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0502701,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0504801,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0505101,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0601199,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0602699,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0603299,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0604701,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0605001,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0606301,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0607999,,,,
+2020-01,2026-12-23,create,zipcode_unit,36794,36036,0608599,,,,
+2020-01,2026-12-23,create,zipcode_unit,38107,38038,0028799,,,,
+2020-01,2026-12-23,create,zipcode_unit,42180,42013,0001701,,,,
+2020-01,2026-12-23,create,zipcode_unit,42180,42013,0002201,,,,
+2020-01,2026-12-23,create,zipcode_unit,42180,42024,0001701,,,,
+2020-01,2026-12-23,create,zipcode_unit,42180,42024,0002201,,,,
+2020-01,2026-12-23,create,zipcode_unit,42180,42024,0003801,,,,
+2020-01,2026-12-23,create,zipcode_unit,42180,42024,0004301,,,,
+2020-01,2026-12-23,create,zipcode_unit,42180,42024,0005601,,,,
+2020-01,2026-12-23,create,zipcode_unit,42180,42024,0006901,,,,
+2020-01,2026-12-23,create,zipcode_unit,42195,42043,0014101,,,,
+2020-01,2026-12-23,create,zipcode_unit,42213,42008,0002201,,,,
+2020-01,2026-12-23,create,zipcode_unit,42213,42008,0003801,,,,
+2020-01,2026-12-23,create,zipcode_unit,42269,50015,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,42294,42090,0003801,,,,
+2020-01,2026-12-23,create,zipcode_unit,42316,42043,0006901,,,,
+2020-01,2026-12-23,create,zipcode_unit,42350,42043,0004301,,,,
+2020-01,2026-12-23,create,zipcode_unit,43201,43123,0006999,,,,
+2020-01,2026-12-23,create,zipcode_unit,43712,43020,0006901,,,,
+2020-01,2026-12-23,create,zipcode_unit,43712,43020,0006999,,,,
+2020-01,2026-12-23,create,zipcode_unit,45671,45162,0004301,,,,
+2020-01,2026-12-23,create,zipcode_unit,48278,48915,0001701,,,,
+2020-01,2026-12-23,create,zipcode_unit,48278,48915,0003801,,,,
+2020-01,2026-12-23,create,zipcode_unit,48508,48913,0003899,,,,
+2020-01,2026-12-23,create,zipcode_unit,48508,48913,0004399,,,,
+2020-01,2026-12-23,create,zipcode_unit,48508,48913,0005699,,,,
+2020-01,2026-12-23,create,zipcode_unit,48800,48090,0002201,,,,
+2020-01,2026-12-23,create,zipcode_unit,48895,48051,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,50090,50297,0005602,,,,
+2020-01,2026-12-23,create,zipcode_unit,50228,50065,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,50300,50067,0005601,,,,
+2020-01,2026-12-23,create,zipcode_unit,50616,50902,0001799,,,,
+2020-01,2026-12-23,create,zipcode_unit,72318,42043,0013601,,,,
+2020-01,2026-12-23,delete,zipcode_unit,01409,01042,0002299,,,,
+2020-01,2026-12-23,delete,zipcode_unit,01409,01042,0003899,,,,
+2020-01,2026-12-23,delete,zipcode_unit,01409,01042,0006999,,,,
+2020-01,2026-12-23,delete,zipcode_unit,04618,04035,1001401,,,,
+2020-01,2026-12-23,delete,zipcode_unit,04618,04035,1001499,,,,
+2020-01,2026-12-23,delete,zipcode_unit,05340,05017,0001701,,,,
+2020-01,2026-12-23,delete,zipcode_unit,08511,08254,0001701,,,,
+2020-01,2026-12-23,delete,zipcode_unit,08511,08254,0002201,,,,
+2020-01,2026-12-23,delete,zipcode_unit,08511,08254,0004399,,,,
+2020-01,2026-12-23,delete,zipcode_unit,09192,09059,0005601,,,,
+2020-01,2026-12-23,delete,zipcode_unit,09197,09906,0021399,,,,
+2020-01,2026-12-23,delete,zipcode_unit,12400,12040,0001702,,,,
+2020-01,2026-12-23,delete,zipcode_unit,14889,14039,0001701,,,,
+2020-01,2026-12-23,delete,zipcode_unit,14889,14039,0001799,,,,
+2020-01,2026-12-23,delete,zipcode_unit,14889,14039,0004399,,,,
+2020-01,2026-12-23,delete,zipcode_unit,14940,14066,0001799,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17137,17210,0002201,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17137,17210,0002202,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17137,17210,0002299,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17472,17210,0001701,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17472,17210,0001799,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17472,17210,0003801,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17472,17210,0003802,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17473,17210,0005699,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17475,17210,0008101,,,,
+2020-01,2026-12-23,delete,zipcode_unit,17475,17210,0008199,,,,
+2020-01,2026-12-23,delete,zipcode_unit,21002,21041,0001799,,,,
+2020-01,2026-12-23,delete,zipcode_unit,21005,21041,0001799,,,,
+2020-01,2026-12-23,delete,zipcode_unit,21340,21001,0006999,,,,
+2020-01,2026-12-23,delete,zipcode_unit,24223,24098,0101601,,,,
+2020-01,2026-12-23,delete,zipcode_unit,24836,24098,0005601,,,,
+2020-01,2026-12-23,delete,zipcode_unit,29630,29025,0002203,,,,
+2020-01,2026-12-23,delete,zipcode_unit,30814,30024,3102999,,,,
+2020-01,2026-12-23,delete,zipcode_unit,33728,33007,0307299,,,,
+2020-01,2026-12-23,delete,zipcode_unit,35620,35030,0004303,,,,
+2020-01,2026-12-23,delete,zipcode_unit,35620,35030,0013601,,,,
+2020-01,2026-12-23,delete,zipcode_unit,35660,35030,0004301,,,,
+2020-01,2026-12-23,delete,zipcode_unit,35660,35030,0004303,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0602601,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0603201,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0604799,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0605099,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0606301,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0610201,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0611901,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0612499,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0613099,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0614599,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0615899,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0618399,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0619699,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0620001,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0622299,,,,
+2020-01,2026-12-23,delete,zipcode_unit,36472,36049,0623899,,,,
+2020-01,2026-12-23,delete,zipcode_unit,43360,43049,0002201,,,,
+2020-01,2026-12-23,delete,zipcode_unit,43711,43020,0006901,,,,
+2020-01,2026-12-23,delete,zipcode_unit,43711,43020,0006999,,,,
+2020-01,2026-12-23,delete,zipcode_unit,50015,50297,0005602,,,,
+2020-01,2026-12-23,delete,zipcode_unit,50059,50297,0010899,,,,
+2020-01,2026-12-23,delete,zipcode_unit,50190,50297,0014107,,,,
+2020-01,2026-12-23,delete,zipcode_municipality,05340,05017,,,,,
+2020-01,2026-12-23,delete,zipcode_municipality,12400,12040,,,,,
+2020-01,2026-12-23,delete,zipcode_municipality,14889,14039,,,,,
+2020-01,2026-12-23,delete,zipcode_municipality,14940,14066,,,,,
+2020-01,2026-12-23,delete,zipcode_municipality,17137,17210,,,,,
+2020-01,2026-12-23,delete,zipcode_municipality,17472,17210,,,,,
+2020-01,2026-12-23,delete,zipcode_municipality,24223,24098,,,,,
+2020-01,2026-12-23,delete,zipcode_municipality,35660,35030,,,,,
+2020-01,2026-12-23,delete,unit,,01042,0002299,*Diseminado*,Jandiola,,
+2020-01,2026-12-23,delete,unit,,01042,0003899,*Diseminado*,San Roman,,
+2020-01,2026-12-23,delete,unit,,01042,0006999,*Diseminado*,Zudubiarte,,
+2020-01,2026-12-23,delete,unit,,09906,0021399,*Diseminado*,Villanueva Rio Ubierna,,
+2020-01,2026-12-23,delete,unit,,21001,0006999,*Diseminado*,San Bartolome,,
+2020-01,2026-12-23,delete,unit,,30024,3102999,*Diseminado*,Tiemblos (Los) Y Cañadas,,
+2020-07,2026-12-23,create,unit,,08009,0002201,Veïnat de Clarà,Veïnat de Clarà,,
+2020-07,2026-12-23,create,unit,,09113,0001702,Camping,Covarrubias,,
+2020-07,2026-12-23,create,unit,,09216,0011599,*Diseminado*,Rozas,,
+2020-07,2026-12-23,create,unit,,12008,0001799,Diseminado,Algimia de Almonacid,,
+2020-07,2026-12-23,create,unit,,12093,0001799,*Diseminado*,Ballestar,,
+2020-07,2026-12-23,create,unit,,15032,0155401,Outeiro (O),Outeiro (O),,
+2020-07,2026-12-23,create,unit,,15041,0201599,*Diseminado*,Alvite,,
+2020-07,2026-12-23,create,unit,,15041,0204199,*Diseminado*,Cima de Vila,,
+2020-07,2026-12-23,create,unit,,15041,0208999,*Diseminado*,Pazo (O),,
+2020-07,2026-12-23,create,unit,,15041,0309199,*Diseminado*,Corredoira (A),,
+2020-07,2026-12-23,create,unit,,16029,0001799,*Diseminado*,Barchin del Hoyo,,
+2020-07,2026-12-23,create,unit,,19037,0001799,*Diseminado*,Arbancon,,
+2020-07,2026-12-23,create,unit,,19255,0001799,*Diseminado*,Setiles,,
+2020-07,2026-12-23,create,unit,,25161,0001799,*Diseminado*,Aramunt,,
+2020-07,2026-12-23,create,unit,,25161,0003899,*Diseminado*,Erinya,,
+2020-07,2026-12-23,create,unit,,25161,0005699,*Diseminado*,Hortoneda,,
+2020-07,2026-12-23,create,unit,,25161,0006999,*Diseminado*,Pessonada,,
+2020-07,2026-12-23,create,unit,,25161,0007599,*Diseminado*,Pont de Claverol (El),,
+2020-07,2026-12-23,create,unit,,25161,0008199,*Diseminado*,Rivert,,
+2020-07,2026-12-23,create,unit,,25161,0009499,*Diseminado*,Sant Marti de Canals,,
+2020-07,2026-12-23,create,unit,,25161,0010899,*Diseminado*,Serradell,,
+2020-07,2026-12-23,create,unit,,25161,0011599,*Diseminado*,Sossis,,
+2020-07,2026-12-23,create,unit,,25161,0012099,*Diseminado*,Toralla,,
+2020-07,2026-12-23,create,unit,,25161,0013699,*Diseminado*,Torallola,,
+2020-07,2026-12-23,create,unit,,25212,0001799,*Diseminado*,Sunyer,,
+2020-07,2026-12-23,create,unit,,27051,0421999,*Diseminado*,Barreiros,,
+2020-07,2026-12-23,create,unit,,28183,0001799,*Diseminado*,Estacion Y Pajares (La),,
+2020-07,2026-12-23,create,unit,,31052,0001799,*Diseminado*,Belascoain,,
+2020-07,2026-12-23,create,unit,,33074,0310501,Trabas (As),Trabas (As),,
+2020-07,2026-12-23,create,unit,,41069,0002299,*Diseminado*,Maribañez,,
+2020-07,2026-12-23,create,unit,,45122,0002299,*Diseminado*,Beato (El),,
+2020-07,2026-12-23,create,unit,,45148,0003899,*Diseminado*,Piedraescrita,,
+2020-07,2026-12-23,create,unit,,48002,0101699,*Diseminado*,Abanto,,
+2020-07,2026-12-23,create,unit,,48002,0103701,Calizas (Las),Calizas (Las),,
+2020-07,2026-12-23,create,unit,,48002,0201599,*Diseminado*,Carreras (Las),,
+2020-07,2026-12-23,create,unit,,48002,0204101,Cotorrio,Cotorrio,,
+2020-07,2026-12-23,create,unit,,48002,0205499,*Diseminado*,Murrieta,,
+2020-07,2026-12-23,create,unit,,48002,0206799,*Diseminado*,Putxeta,,
+2020-07,2026-12-23,create,unit,,48002,0208999,*Diseminado*,Sanfuentes,,
+2020-07,2026-12-23,create,unit,,48045,0002299,*Diseminado*,La Quadra,,
+2020-07,2026-12-23,create,unit,,48045,0004399,*Diseminado*,Sodupe,,
+2020-07,2026-12-23,create,unit,,48045,0005699,*Diseminado*,Zaramillo,,
+2020-07,2026-12-23,create,unit,,48065,0002201,Markio,Markio,,
+2020-07,2026-12-23,create,unit,,48094,0001701,Basauntz,Basauntz,,
+2020-07,2026-12-23,create,unit,,48094,0004301,Santa Lutzia,Santa Lutzia,,
+2020-07,2026-12-23,create,unit,,48094,0007599,*Diseminado*,Olabarri,,
+2020-07,2026-12-23,create,unit,,50289,0001799,*Diseminado*,Villanueva de Jiloca,,
+2020-07,2026-12-23,update,unit,,06903,0001701,Guadiana,Guadiana,Guadiana del Caudillo,Guadiana del Caudillo
+2020-07,2026-12-23,update,unit,,06903,0001799,*Diseminado*,Guadiana,*Diseminado*,Guadiana del Caudillo
+2020-07,2026-12-23,update,unit,,08025,0004301,Montserrat Parc,Montserrat Parc,Montserrat Park,Montserrat Park
+2020-07,2026-12-23,update,unit,,12009,0001701,Almassora,Almassora,Almazora,Almazora
+2020-07,2026-12-23,update,unit,,12009,0001799,*Diseminado*,Almassora,*Diseminado*,Almazora
+2020-07,2026-12-23,update,unit,,14008,0004399,*Diseminado*,Dehesa de Las Alcantarill,*Diseminado*,Dehesa Las Alcantarillas
+2020-07,2026-12-23,update,unit,,31101,0004301,Zildotz-Cildoz,Zildotz-Cildoz,Cildoz,Cildoz
+2020-07,2026-12-23,update,unit,,33043,0101601,Boviabaxu,Boviabaxu,Bobia de Abajo,Bobia de Abajo
+2020-07,2026-12-23,update,unit,,33043,0102101,Boviarriba,Boviarriba,Bobia de Arriba,Bobia de Arriba
+2020-07,2026-12-23,update,unit,,33043,0104201,Gamonéu,Gamonéu,Gamonedo,Gamonedo
+2020-07,2026-12-23,update,unit,,33043,0202001,Benia,Benia,Benia de Onis,Benia de Onis
+2020-07,2026-12-23,update,unit,,33043,0203699,*Diseminado*,Castru,*Diseminado*,Castro (El)
+2020-07,2026-12-23,update,unit,,33043,0205401,Talaveru,Talaveru,Talavero,Talavero
+2020-07,2026-12-23,update,unit,,33043,0301499,*Diseminado*,Pedrosu (El),*Diseminado*,Pedroso (El)
+2020-07,2026-12-23,update,unit,,36038,1001401,Agrovello (O),Agrovello (O),Agrovello,Agrovello
+2020-07,2026-12-23,update,unit,,36038,1003599,*Diseminado*,Caritel (O),*Diseminado*,Caritel
+2020-07,2026-12-23,update,unit,,36038,1004001,Comboa (A),Comboa (A),Camboa (A),Camboa (A)
+2020-07,2026-12-23,update,unit,,36038,1008801,Mean (O),Mean (O),Mean (A),Mean (A)
+2020-07,2026-12-23,update,unit,,36038,1015101,Roris (O),Roris (O),Roris,Roris
+2020-07,2026-12-23,update,unit,,36038,1018699,*Diseminado*,Freixeiro (O),*Diseminado*,Freixeiro
+2020-07,2026-12-23,update,unit,,36038,1019999,*Diseminado*,Gandarela (A),*Diseminado*,Gandarela
+2020-07,2026-12-23,update,unit,,36038,1023199,*Diseminado*,Sartan (A),*Diseminado*,Sartan (O)
+2020-07,2026-12-23,update,unit,,43074,0001702,Llorenç del Penedès,Llorenç del Penedès,Llorenç del Penedes,Llorenç del Penedes
+2020-07,2026-12-23,update,unit,,43074,0001799,*Diseminado*,Llorenç del Penedès,*Diseminado*,Llorenç del Penedes
+2020-07,2026-12-23,update,unit,,43088,0001701,Montbrió del Camp,Montbrió del Camp,Montbrio del Camp,Montbrio del Camp
+2020-07,2026-12-23,update,unit,,43088,0001799,*Diseminado*,Montbrió del Camp,*Diseminado*,Montbrio del Camp
+2020-07,2026-12-23,update,unit,,43089,0001702,Urbanització L'Alzineta,Montferri,Urbanitzacio L'Alzineta,Montferri
+2020-07,2026-12-23,update,unit,,43089,0001703,Urbanització la Planeta,Montferri,Urbanitzacio la Planeta,Montferri
+2020-07,2026-12-23,update,unit,,43090,0007501,Urbanització la Moixeta,Urbanització la Moixeta,Urbanitzacio la Moixeta,Urbanitzacio la Moixeta
+2020-07,2026-12-23,update,unit,,43090,0007599,*Diseminado*,Urbanització la Moixeta,*Diseminado*,Urbanitzacio la Moixeta
+2020-07,2026-12-23,update,unit,,43090,0009401,Urb Mirador del Penedès,Urb Mirador del Penedès,Urb Mirador del Penedes,Urb Mirador del Penedes
+2020-07,2026-12-23,update,unit,,43091,0001701,Aixàbiga (L'),Aixàbiga (L'),Aixabiga (L'),Aixabiga (L')
+2020-07,2026-12-23,update,unit,,43091,0001799,*Diseminado*,Aixàbiga (L'),*Diseminado*,Aixabiga (L')
+2020-07,2026-12-23,update,unit,,43093,0001701,Móra D'Ebre,Móra D'Ebre,Mora D'Ebre,Mora D'Ebre
+2020-07,2026-12-23,update,unit,,43093,0001799,*Diseminado*,Móra D'Ebre,*Diseminado*,Mora D'Ebre
+2020-07,2026-12-23,update,unit,,43094,0001701,Móra la Nova,Móra la Nova,Mora la Nova,Mora la Nova
+2020-07,2026-12-23,update,unit,,43094,0001799,*Diseminado*,Móra la Nova,*Diseminado*,Mora la Nova
+2020-07,2026-12-23,update,unit,,43097,0001701,Nou de Gaià (La),Nou de Gaià (La),Nou de Gaia (La),Nou de Gaia (La)
+2020-07,2026-12-23,update,unit,,43097,0001799,*Diseminado*,Nou de Gaià (La),*Diseminado*,Nou de Gaia (La)
+2020-07,2026-12-23,update,unit,,43103,0002201,Puigdelfí,Puigdelfí,Puigdelfi,Puigdelfi
+2020-07,2026-12-23,update,unit,,43105,0001701,Biure de Gaià,Biure de Gaià,Biure de Gaia,Biure de Gaia
+2020-07,2026-12-23,update,unit,,43105,0001799,*Diseminado*,Biure de Gaià,*Diseminado*,Biure de Gaia
+2020-07,2026-12-23,update,unit,,43111,0001701,Pobla de Montornès (La),Pobla de Montornès (La),Pobla de Montornes (La),Pobla de Montornes (La)
+2020-07,2026-12-23,update,unit,,43111,0001799,*Diseminado*,Pobla de Montornès (La),*Diseminado*,Pobla de Montornes (La)
+2020-07,2026-12-23,update,unit,,43111,0002201,Urb Castell de Montornès,Urb Castell de Montornès,Urb Castell de Montornes,Urb Castell de Montornes
+2020-07,2026-12-23,update,unit,,43111,0003801,Urbanització Poblamar,Urbanització Poblamar,Urbanitzacio Poblamar,Urbanitzacio Poblamar
+2020-07,2026-12-23,update,unit,,43111,0004301,Urb Flor de Almendro,Urb Flor de Almendro,Flor de Almendro (Urb),Flor de Almendro (Urb)
+2020-07,2026-12-23,update,unit,,43115,0001799,*Diseminado*,Estación (La),*Diseminado*,Estacion (La)
+2020-07,2026-12-23,update,unit,,43119,0003801,Urbanització Els Arcs,Urbanització Els Arcs,Urbanitzacio Els Arcs,Urbanitzacio Els Arcs
+2020-07,2026-12-23,update,unit,,43119,0004301,Urbanització la Planella,Urbanització la Planella,Urbanitzacio la Planella,Urbanitzacio la Planella
+2020-07,2026-12-23,update,unit,,43119,0005601,Urbanització Les Boveres,Urbanització Les Boveres,Urbanitzacio Les Boveres,Urbanitzacio Les Boveres
+2020-07,2026-12-23,update,unit,,43119,0006901,Urbanització la Sínia,Urbanització la Sínia,Urbanitzacio la Sinia,Urbanitzacio la Sinia
+2020-07,2026-12-23,update,unit,,43119,0007501,Urbanització Puignou,Urbanització Puignou,Urbanitzacio Puignou,Urbanitzacio Puignou
+2020-07,2026-12-23,update,unit,,43126,0002201,Riera de Gaià (La),Riera de Gaià (La),Riera de Gaia (La),Riera de Gaia (La)
+2020-07,2026-12-23,update,unit,,43126,0002299,*Diseminado*,Riera de Gaià (La),*Diseminado*,Riera de Gaia (La)
+2020-07,2026-12-23,update,unit,,43128,0004301,Urbanización Riu-Club,Urbanización Riu-Club,Urbanizacion Riu-Club,Urbanizacion Riu-Club
+2020-07,2026-12-23,update,unit,,43132,0001701,Rodonyà,Rodonyà,Rodonya,Rodonya
+2020-07,2026-12-23,update,unit,,43132,0001702,Urb Pineda Santa Cristina,Rodonyà,Urb Pineda Sta Cristina,Rodonya
+2020-07,2026-12-23,update,unit,,43132,0001703,Alzineta (L'),Rodonyà,Alzineta (L'),Rodonya
+2020-07,2026-12-23,update,unit,,43132,0001799,*Diseminado*,Rodonyà,*Diseminado*,Rodonya
+2020-07,2026-12-23,update,unit,,43135,0001701,Salomó,Salomó,Salomo,Salomo
+2020-07,2026-12-23,update,unit,,43135,0001799,*Diseminado*,Salomó,*Diseminado*,Salomo
+2020-07,2026-12-23,update,unit,,43138,0001701,Santa Bàrbara,Santa Bàrbara,Santa Barbara,Santa Barbara
+2020-07,2026-12-23,update,unit,,43138,0001799,*Diseminado*,Santa Bàrbara,*Diseminado*,Santa Barbara
+2020-07,2026-12-23,update,unit,,43139,0001701,Aguiló,Aguiló,Aguilo,Aguilo
+2020-07,2026-12-23,update,unit,,43139,0001799,*Diseminado*,Aguiló,*Diseminado*,Aguilo
+2020-07,2026-12-23,update,unit,,43140,0001701,Camí Molins,Camí Molins,Cami Molins,Cami Molins
+2020-07,2026-12-23,update,unit,,43140,0005602,Urb Molí Blanquillo,Pedreres (Les),Urb Moli Blanquillo,Pedreres (Les)
+2020-07,2026-12-23,update,unit,,43140,0009401,Pol Molí D'En Serra,Molí D'En Serra,Poligono Moli D'En Serra,Moli D'En Serra
+2020-07,2026-12-23,update,unit,,43140,0009402,Torrent del Lluch,Molí D'En Serra,Torrent del Lluch,Moli D'En Serra
+2020-07,2026-12-23,update,unit,,43141,0002201,Sant Magí de Rocamora,Sant Magí de Rocamora,Sant Magi de Rocamora,Sant Magi de Rocamora
+2020-07,2026-12-23,update,unit,,43141,0002299,*Diseminado*,Sant Magí de Rocamora,*Diseminado*,Sant Magi de Rocamora
+2020-07,2026-12-23,update,unit,,43141,0003801,Santa Perpètua de Gaià,Santa Perpètua de Gaià,Santa Perpetua de Gaia,Santa Perpetua de Gaia
+2020-07,2026-12-23,update,unit,,43141,0003899,*Diseminado*,Santa Perpètua de Gaià,*Diseminado*,Santa Perpetua de Gaia
+2020-07,2026-12-23,update,unit,,43142,0001701,Montbrió de la Marca,Montbrió de la Marca,Montbrio de la Marca,Montbrio de la Marca
+2020-07,2026-12-23,update,unit,,43142,0001799,*Diseminado*,Montbrió de la Marca,*Diseminado*,Montbrio de la Marca
+2020-07,2026-12-23,update,unit,,43143,0002201,Savallà del Comtat,Savallà del Comtat,Savalla del Comtat,Savalla del Comtat
+2020-07,2026-12-23,update,unit,,43150,0001701,Darmós,Darmós,Darmos,Darmos
+2020-07,2026-12-23,update,unit,,43160,0002201,Urbanització Bogatell,Urb Vallmoll-Paradís,Urbanitzacio Bogatell,Urb Vallmoll-Paradis
+2020-07,2026-12-23,update,unit,,43160,0002202,Urbanització Calders,Urb Vallmoll-Paradís,Urbanitzacio Calders,Urb Vallmoll-Paradis
+2020-07,2026-12-23,update,unit,,43160,0002203,Urbanització Les Planas,Urb Vallmoll-Paradís,Urbanitzacio Les Planas,Urb Vallmoll-Paradis
+2020-07,2026-12-23,update,unit,,43160,0002204,Urb Vallmoll-Paradís,Urb Vallmoll-Paradís,Urb Vallmoll-Paradis,Urb Vallmoll-Paradis
+2020-07,2026-12-23,update,unit,,43160,0002205,Urb Calders-Escaldes,Urb Vallmoll-Paradís,Urb Calders-Escaldes,Urb Vallmoll-Paradis
+2020-07,2026-12-23,update,unit,,43160,0002207,Urbanització Pinares,Urb Vallmoll-Paradís,Urbanitzacio Pinares,Urb Vallmoll-Paradis
+2020-07,2026-12-23,update,unit,,43903,0002201,Ligallo del Gànguil,Ligallo del Gànguil,Ligallo del Ganguil,Ligallo del Ganguil
+2020-07,2026-12-23,update,unit,,43903,0002299,*Diseminado*,Ligallo del Gànguil,*Diseminado*,Ligallo del Ganguil
+2020-07,2026-12-23,update,unit,,46162,0001701,Massalavés,Massalavés,Masalaves,Masalaves
+2020-07,2026-12-23,update,unit,,46162,0001799,*Diseminado*,Massalavés,*Diseminado*,Masalaves
+2020-07,2026-12-23,update,unit,,46172,0001703,Urbanització L'Alt,Montserrat,Colonia El Alt,Montserrat
+2020-07,2026-12-23,create,zipcode_municipality,15178,15054,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,16673,16150,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,17198,07040,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,21307,21005,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,25526,25161,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,25693,25161,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,25718,25140,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,28296,28183,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,30309,36036,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,32419,32040,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,36936,33066,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,42365,42177,,,,,
+2020-07,2026-12-23,create,zipcode_municipality,50540,50292,,,,,
+2020-07,2026-12-23,create,zipcode_unit,01211,01006,0001701,,,,
+2020-07,2026-12-23,create,zipcode_unit,04619,04035,0705901,,,,
+2020-07,2026-12-23,create,zipcode_unit,04619,04035,0901801,,,,
+2020-07,2026-12-23,create,zipcode_unit,08223,08279,0004399,,,,
+2020-07,2026-12-23,create,zipcode_unit,08310,08009,0002201,,,,
+2020-07,2026-12-23,create,zipcode_unit,08569,08254,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,09346,09113,0001702,,,,
+2020-07,2026-12-23,create,zipcode_unit,09574,09216,0011599,,,,
+2020-07,2026-12-23,create,zipcode_unit,12316,12080,0004399,,,,
+2020-07,2026-12-23,create,zipcode_unit,12414,12008,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,12599,12093,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,15145,15041,0201599,,,,
+2020-07,2026-12-23,create,zipcode_unit,15145,15041,0204199,,,,
+2020-07,2026-12-23,create,zipcode_unit,15145,15041,0208999,,,,
+2020-07,2026-12-23,create,zipcode_unit,15145,15041,0309199,,,,
+2020-07,2026-12-23,create,zipcode_unit,15178,15054,0906099,,,,
+2020-07,2026-12-23,create,zipcode_unit,15178,15054,0908201,,,,
+2020-07,2026-12-23,create,zipcode_unit,15179,15058,0611901,,,,
+2020-07,2026-12-23,create,zipcode_unit,15310,15032,0155401,,,,
+2020-07,2026-12-23,create,zipcode_unit,16118,16029,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,16673,16150,0002201,,,,
+2020-07,2026-12-23,create,zipcode_unit,17198,07040,0005699,,,,
+2020-07,2026-12-23,create,zipcode_unit,19237,19037,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,19324,19255,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,21307,21005,0001701,,,,
+2020-07,2026-12-23,create,zipcode_unit,21420,21042,0003899,,,,
+2020-07,2026-12-23,create,zipcode_unit,25174,25212,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,25516,25161,0010899,,,,
+2020-07,2026-12-23,create,zipcode_unit,25516,25161,0012099,,,,
+2020-07,2026-12-23,create,zipcode_unit,25516,25161,0013601,,,,
+2020-07,2026-12-23,create,zipcode_unit,25516,25161,0013699,,,,
+2020-07,2026-12-23,create,zipcode_unit,25517,25161,0003801,,,,
+2020-07,2026-12-23,create,zipcode_unit,25517,25161,0003899,,,,
+2020-07,2026-12-23,create,zipcode_unit,25517,25161,0005699,,,,
+2020-07,2026-12-23,create,zipcode_unit,25517,25161,0007599,,,,
+2020-07,2026-12-23,create,zipcode_unit,25517,25161,0011599,,,,
+2020-07,2026-12-23,create,zipcode_unit,25518,25161,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,25518,25161,0006999,,,,
+2020-07,2026-12-23,create,zipcode_unit,25518,25161,0009499,,,,
+2020-07,2026-12-23,create,zipcode_unit,25526,25161,0010801,,,,
+2020-07,2026-12-23,create,zipcode_unit,25693,25161,0008101,,,,
+2020-07,2026-12-23,create,zipcode_unit,25693,25161,0008199,,,,
+2020-07,2026-12-23,create,zipcode_unit,25714,25140,0006901,,,,
+2020-07,2026-12-23,create,zipcode_unit,25714,25140,0006999,,,,
+2020-07,2026-12-23,create,zipcode_unit,25718,25140,0006901,,,,
+2020-07,2026-12-23,create,zipcode_unit,27714,27051,0421999,,,,
+2020-07,2026-12-23,create,zipcode_unit,28293,28183,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,28296,28183,0005699,,,,
+2020-07,2026-12-23,create,zipcode_unit,30157,30030,0003899,,,,
+2020-07,2026-12-23,create,zipcode_unit,30309,36036,0504801,,,,
+2020-07,2026-12-23,create,zipcode_unit,30570,30030,0006999,,,,
+2020-07,2026-12-23,create,zipcode_unit,31174,31052,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,32419,32040,0902301,,,,
+2020-07,2026-12-23,create,zipcode_unit,33329,33019,0201501,,,,
+2020-07,2026-12-23,create,zipcode_unit,33330,33019,0502701,,,,
+2020-07,2026-12-23,create,zipcode_unit,33591,33036,2101801,,,,
+2020-07,2026-12-23,create,zipcode_unit,33719,33018,0303501,,,,
+2020-07,2026-12-23,create,zipcode_unit,33779,33074,0310501,,,,
+2020-07,2026-12-23,create,zipcode_unit,33919,33044,0101601,,,,
+2020-07,2026-12-23,create,zipcode_unit,35626,35015,0011599,,,,
+2020-07,2026-12-23,create,zipcode_unit,36309,36036,0308801,,,,
+2020-07,2026-12-23,create,zipcode_unit,36309,36036,0504801,,,,
+2020-07,2026-12-23,create,zipcode_unit,36309,36036,0505101,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0701099,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0702599,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0703199,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0704601,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0705999,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0706299,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0707899,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0708499,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0709799,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0710199,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0711801,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0713999,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0715799,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0716099,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0717699,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0718299,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0719501,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0720999,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0721699,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0722101,,,,
+2020-07,2026-12-23,create,zipcode_unit,36370,36035,0723701,,,,
+2020-07,2026-12-23,create,zipcode_unit,36393,36003,0607901,,,,
+2020-07,2026-12-23,create,zipcode_unit,36779,36036,0101699,,,,
+2020-07,2026-12-23,create,zipcode_unit,36779,36036,0102199,,,,
+2020-07,2026-12-23,create,zipcode_unit,36779,36036,0104299,,,,
+2020-07,2026-12-23,create,zipcode_unit,36779,36036,0107499,,,,
+2020-07,2026-12-23,create,zipcode_unit,36779,36036,0108099,,,,
+2020-07,2026-12-23,create,zipcode_unit,36936,33066,2908401,,,,
+2020-07,2026-12-23,create,zipcode_unit,37115,37342,0006901,,,,
+2020-07,2026-12-23,create,zipcode_unit,41567,41039,0010801,,,,
+2020-07,2026-12-23,create,zipcode_unit,41720,41069,0002299,,,,
+2020-07,2026-12-23,create,zipcode_unit,42365,42177,0001701,,,,
+2020-07,2026-12-23,create,zipcode_unit,43300,43092,0003801,,,,
+2020-07,2026-12-23,create,zipcode_unit,45280,45122,0002299,,,,
+2020-07,2026-12-23,create,zipcode_unit,45674,45148,0002299,,,,
+2020-07,2026-12-23,create,zipcode_unit,45674,45148,0003899,,,,
+2020-07,2026-12-23,create,zipcode_unit,48140,48094,0001701,,,,
+2020-07,2026-12-23,create,zipcode_unit,48140,48094,0004301,,,,
+2020-07,2026-12-23,create,zipcode_unit,48140,48094,0007599,,,,
+2020-07,2026-12-23,create,zipcode_unit,48480,48011,0004301,,,,
+2020-07,2026-12-23,create,zipcode_unit,48490,48065,0002201,,,,
+2020-07,2026-12-23,create,zipcode_unit,48500,48002,0101699,,,,
+2020-07,2026-12-23,create,zipcode_unit,48500,48002,0103701,,,,
+2020-07,2026-12-23,create,zipcode_unit,48500,48002,0208999,,,,
+2020-07,2026-12-23,create,zipcode_unit,48540,48002,0201599,,,,
+2020-07,2026-12-23,create,zipcode_unit,48540,48002,0204101,,,,
+2020-07,2026-12-23,create,zipcode_unit,48540,48002,0205499,,,,
+2020-07,2026-12-23,create,zipcode_unit,48540,48002,0206799,,,,
+2020-07,2026-12-23,create,zipcode_unit,48820,48045,0002299,,,,
+2020-07,2026-12-23,create,zipcode_unit,48820,48045,0005699,,,,
+2020-07,2026-12-23,create,zipcode_unit,48830,48045,0004399,,,,
+2020-07,2026-12-23,create,zipcode_unit,50011,50297,0008101,,,,
+2020-07,2026-12-23,create,zipcode_unit,50300,50067,0010899,,,,
+2020-07,2026-12-23,create,zipcode_unit,50370,50289,0001799,,,,
+2020-07,2026-12-23,create,zipcode_unit,50540,50292,0001701,,,,
+2020-07,2026-12-23,delete,zipcode_unit,00005,17079,0005601,,,,
+2020-07,2026-12-23,delete,zipcode_unit,03083,30024,0202099,,,,
+2020-07,2026-12-23,delete,zipcode_unit,08511,08254,0001799,,,,
+2020-07,2026-12-23,delete,zipcode_unit,14006,14021,0009499,,,,
+2020-07,2026-12-23,delete,zipcode_unit,14011,14021,0009499,,,,
+2020-07,2026-12-23,delete,zipcode_unit,18011,18087,0004399,,,,
+2020-07,2026-12-23,delete,zipcode_unit,18750,18177,0004399,,,,
+2020-07,2026-12-23,delete,zipcode_unit,23219,23904,0013601,,,,
+2020-07,2026-12-23,delete,zipcode_unit,23290,23904,0033299,,,,
+2020-07,2026-12-23,delete,zipcode_unit,24313,24083,0010801,,,,
+2020-07,2026-12-23,delete,zipcode_unit,24313,24083,0011501,,,,
+2020-07,2026-12-23,delete,zipcode_unit,29680,29051,0006999,,,,
+2020-07,2026-12-23,delete,zipcode_unit,30006,30030,3506299,,,,
+2020-07,2026-12-23,delete,zipcode_unit,30420,30017,0005699,,,,
+2020-07,2026-12-23,delete,zipcode_unit,30430,30017,0012099,,,,
+2020-07,2026-12-23,delete,zipcode_unit,30740,30036,0026599,,,,
+2020-07,2026-12-23,delete,zipcode_unit,30749,30036,0007502,,,,
+2020-07,2026-12-23,delete,zipcode_unit,30749,30036,0013601,,,,
+2020-07,2026-12-23,delete,zipcode_unit,30749,30036,0018901,,,,
+2020-07,2026-12-23,delete,zipcode_unit,30830,30030,3202899,,,,
+2020-07,2026-12-23,delete,zipcode_unit,33391,33024,0901801,,,,
+2020-07,2026-12-23,delete,zipcode_unit,35629,35015,0006901,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36370,36003,0607901,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0701099,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0702599,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0704601,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0705999,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0706299,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0707899,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0708499,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0709799,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0710199,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0711801,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0712301,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0713999,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0715799,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0716099,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0717699,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0718299,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0719501,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0720999,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0721699,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0722101,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36379,36035,0723701,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0101699,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0102199,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0103701,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0104299,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0105501,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0106801,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0107499,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0108099,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0201501,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0202099,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0203601,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0204101,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0205401,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0206701,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0301401,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0302901,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0303599,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0304099,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0305301,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0306699,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0307201,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0308801,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0501299,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0502701,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0504801,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0505101,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0601199,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0602699,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0603299,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0604701,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0605001,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0606301,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0607999,,,,
+2020-07,2026-12-23,delete,zipcode_unit,36794,36036,0608599,,,,
+2020-07,2026-12-23,delete,zipcode_unit,43201,43148,0013601,,,,
+2020-07,2026-12-23,delete,zipcode_unit,43892,43092,0003801,,,,
+2020-07,2026-12-23,delete,zipcode_unit,45130,45113,0001701,,,,
+2020-07,2026-12-23,delete,zipcode_unit,45130,45113,0004301,,,,
+2020-07,2026-12-23,delete,zipcode_unit,45674,45148,0002201,,,,
+2020-07,2026-12-23,delete,zipcode_municipality,00005,17079,,,,,
+2020-07,2026-12-23,delete,zipcode_municipality,03083,30024,,,,,
+2020-07,2026-12-23,delete,zipcode_municipality,23219,23904,,,,,
+2020-07,2026-12-23,delete,zipcode_municipality,30749,30036,,,,,
+2020-07,2026-12-23,delete,zipcode_municipality,35629,35015,,,,,
+2020-07,2026-12-23,delete,zipcode_municipality,43201,43148,,,,,
+2020-07,2026-12-23,delete,unit,,18177,0004399,*Diseminado*,Yesos (Los),,
+2020-07,2026-12-23,delete,unit,,23904,0033299,*Diseminado*,Teatinos (Los),,
+2020-07,2026-12-23,delete,unit,,24083,0010801,Montes de la Ermita (Los),Montes de la Ermita (Los),,
+2020-07,2026-12-23,delete,unit,,24083,0011501,Urdiales de Colinas,Urdiales de Colinas,,
+2020-07,2026-12-23,delete,unit,,29051,0006999,*Diseminado*,Estepona,,
+2020-07,2026-12-23,delete,unit,,30030,3202899,*Diseminado*,Ñora (La),,
+2020-07,2026-12-23,delete,unit,,30030,3506299,*Diseminado*,Molino del Nelva,,
+2020-07,2026-12-23,delete,unit,,30036,0026599,*Diseminado*,Tarragas (Los),,

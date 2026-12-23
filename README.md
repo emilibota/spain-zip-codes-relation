@@ -20,6 +20,7 @@ The files in [data/](data/) are uncompressed, so you can use them straight from 
 | `spain_provinces.csv` | `province_code`, `ccaa_code`, `name`, `iso` |
 | `spain_municipalities.csv` | `municipality_code`, `name` |
 | `spain_units.csv` | `municipality_code`, `unit_code`, `name` (nucleus), `entity` (singular entity) |
+| `changelog/YYYY.csv` | Every change since January 2012, one file per year ([format](#changelog)) |
 
 Good to know:
 
@@ -34,7 +35,7 @@ Good to know:
 
 Requires Python 3.11 or later, with no dependencies.
 
-    python scripts/export.py --levels LEVEL,... [--info LEVEL=FIELD,...] [--format json|csv] [--gzip] [-o FILE]
+    python scripts/export.py --levels LEVEL,... [--info LEVEL=FIELD,...] [--format json|csv] [--gzip] [--data DIR] [-o FILE]
 
 `--levels` sets the levels, nested in the order given:
 
@@ -76,17 +77,20 @@ The [update-data.yml](.github/workflows/update-data.yml) workflow checks INE eve
 
     python scripts/update.py [--force]
 
-It finds the latest period published by INE. If it is new, or INE has reissued it, the script rewrites `data/` (except `spain_ccaa.csv` and `spain_provinces.csv`, which are fixed), adds the changes to `CHANGELOG.csv` and updates `datapackage.json`. Otherwise it changes nothing. It never commits.
+It finds the latest period published by INE. If it is new, or INE has reissued it, the script rewrites `data/` (except `spain_ccaa.csv` and `spain_provinces.csv`, which are fixed), adds the changes to `data/changelog/` and updates `datapackage.json`. Otherwise it changes nothing. It never commits.
 
-`--force` updates even if there is nothing new. On failure it exits with a non-zero code and leaves the files as they were. If the machine is cut off in the middle of an update, run `git checkout -- data CHANGELOG.csv datapackage.json` and try again.
+`--force` updates even if there is nothing new. On failure it exits with a non-zero code and leaves the files as they were. If the machine is cut off in the middle of an update, run `git checkout -- data datapackage.json` and try again.
 
 ## Changelog
 
-[CHANGELOG.csv](CHANGELOG.csv) has one row per change, so other processes can update their own records. New periods are added at the end. Apply the rows in order: records are created before anything that depends on them, and deleted after it.
+[data/changelog/](data/changelog/) has one CSV per year, from 2012 (which starts with the changes of July), with one row per change. New periods are added at the end of their year's file.
+
+- **To keep your own records up to date,** apply the new rows in order: records are created before anything that depends on them, and deleted after it.
+- **To rebuild an older period,** use `rebuild.py` (next section). To do it with your own tools, start from the current files in `data/` and undo the rows from the newest to the oldest: a `create` by deleting the record, a `delete` by adding it back with its values, and an `update` by restoring the `previous_` values.
 
 | Column | Contents |
 |---|---|
-| `period`, `date` | INE period and date of the update |
+| `period`, `date` | INE period, and date the row was added here (2012 to 2026-07 were added together) |
 | `action` | `create`, `update` or `delete` |
 | `record` | What kind of record changed (next table) |
 | `zipcode`, `municipality_code`, `unit_code` | Key of the record |
@@ -101,6 +105,16 @@ It finds the latest period published by INE. If it is new, or INE has reissued i
 | `zipcode_unit` | `zipcode`, `municipality_code`, `unit_code` | |
 
 Columns that do not apply to a record are empty. INE can reissue a period, so the same `period` may appear with several dates.
+
+Not every change happened on the ground. INE renamed many units to their official names, and two large jumps probably come from changes in its source file: July 2021 removes about 3,500 units, and July 2023 about 700 zip code–municipality pairs.
+
+## Rebuild an older period
+
+    python scripts/rebuild.py 2015-07 -o data-2015-07
+
+This writes the same files as `data/`, as they were in that period, to a new folder. Any period from `2012-01` works (month `01` or `07`). To export from it, add `--data`:
+
+    python scripts/export.py --data data-2015-07 --levels municipality,zipcode
 
 ## Matching other INE datasets
 

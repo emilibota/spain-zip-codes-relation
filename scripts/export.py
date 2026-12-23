@@ -104,6 +104,7 @@ def parse_args(argv=None):
                         help="extra info for a level (repeatable)")
     parser.add_argument("--format", choices=("json", "csv"), default="json", help="default: json")
     parser.add_argument("--gzip", action="store_true", help="gzip the output")
+    parser.add_argument("--data", type=Path, default=DATA, help="folder to read, such as one made by rebuild.py")
     parser.add_argument("-o", "--output", type=Path, help="output file (default: stdout)")
     args = parser.parse_args(argv)
 
@@ -134,8 +135,8 @@ def parse_args(argv=None):
 
 def main(argv=None):
     args = parse_args(argv)
-    tables = {level: read_info(DATA, level) for level in args.info}
-    content = render(read_csv(DATA / STRUCTURE), tables, args.levels, args.info, args.format).encode()
+    tables = {level: read_info(args.data, level) for level in args.info}
+    content = render(read_csv(args.data / STRUCTURE), tables, args.levels, args.info, args.format).encode()
     if args.gzip:
         content = gzip.compress(content, mtime=0)
     if args.output:
